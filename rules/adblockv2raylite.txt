@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261129002818
-# Last modified: 2026/11/29 00:28:18
-# Blocked domains: 5421
+# Version: 20261129121818
+# Last modified: 2026/11/29 12:18:18
+# Blocked domains: 5419
 #
 kwflvcdn.000dn.com @ads
 img.0279.net @ads
@@ -20,7 +20,6 @@ o.027eat.com @ads
 0otmh22aj2.com @ads
 0wk6gdkg8r.com @ads
 0xr7ii3df.com @ads
-10000xing.cn @ads
 smartad.10010.com @ads
 1.1010pic.com @ads
 adm.10jqka.com.cn @ads
@@ -285,7 +284,6 @@ stat-58home.58che.com @ads
 5ipifco2tf.com @ads
 adjb.5nd.com @ads
 5pub.com @ads
-5qzone.net @ads
 shrek.6.cn @ads
 simba.6.cn @ads
 union.6.cn @ads
