@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261201204215
-! Last modified: 2026/12/01 20:42:15
-! Blocked domains: 5305
+! Version: 20261202212005
+! Last modified: 2026/12/02 21:20:05
+! Blocked domains: 5308
 ! unBlocked domains: 15
 !
 ||kwflvcdn.000dn.com^
@@ -110,7 +110,6 @@
 ||1nevsf92q.com^
 ||d1.1ppt.com^
 ||1rtb.com^
-||sdk.1rtb.net^
 ||1s8zfj6p4.com^
 ||1tvg524vih.com^
 ||www.wowjs.1www.cn^
@@ -157,6 +156,7 @@
 ||mclean.f.360.cn^
 ||msch.f.360.cn^
 ||mvconf.f.360.cn^
+||openbox.mobilem.360.cn^
 ||papi.look.360.cn^
 ||pscan.f.360.cn^
 ||pub.se.360.cn^
@@ -359,9 +359,6 @@
 ||sifa.aak7.cn^
 ||aaoffice.cn^
 ||aapz.com^
-||www.ab7898962261.net^
-||www.ab8965471225.net^
-||www.ab8965471225.vip^
 ||metrics.abercrombie.cn^
 ||smetrics.abercrombie.cn^
 ||apilog-web.acfun.cn^
@@ -398,6 +395,7 @@
 ||adn-plus.com.cn^
 ||adquan.com^
 ||adreal.cn^
+||ads234.com^
 ||ads360.cn^
 ||adsage.cn^
 ||adsame.com^
@@ -452,6 +450,7 @@
 ||webcollector-rtm.agora.io^
 ||ahui123.cn^
 ||ai-kit.cn^
+||ai-youdao.com.cn^
 ||brc.aigrammar.net^
 ||brc2.aigrammar.net^
 ||aihaoduo.cn^
@@ -602,6 +601,7 @@
 ||metrics.americanairlines.cn^
 ||user-event-log.aminer.cn^
 ||aa.analog.com^
+||abtest.analog.com^
 ||images.h.analog.com^
 ||analysys.cn^
 ||analytics-api-external-alb-222534322.cn-north-1.elb.amazonaws.com.cn^
@@ -896,7 +896,6 @@
 ||union-mlog.bigda.com^
 ||go.bigo.tv^
 ||bigwww.com^
-||jnt.bild.de^
 ||dataflow.biliapi.com^
 ||ali-web-player-tracker.biliapi.net^
 ||hw-v2-web-player-tracker.biliapi.net^
@@ -970,7 +969,6 @@
 ||tracking.cat898.com^
 ||cb07whvmx.com^
 ||cbhzxctgm.com^
-||www.cc4008001935.cn^
 ||adv.ccb.com^
 ||ad.ccement.com^
 ||btrace.ysp.cctv.cn^
@@ -982,7 +980,6 @@
 ||tracker.cdnbye.com^
 ||analytics.emqx.com.w.cdngslb.com^
 ||analytics.oceanengine.com.w.cdngslb.com^
-||app-posthog.bi-sage.site.w.cdngslb.com^
 ||matomo.meldingcloud.com.w.cdngslb.com^
 ||v2-feed-ad.ap4r.com.w.cdngslb.com^
 ||sgtm.dhgate.com.cdngtm.com^
@@ -1061,6 +1058,7 @@
 ||log-api.cli.im^
 ||bd1.click.com.cn^
 ||clicki.cn^
+||clkads.com^
 ||bkt.clouddn.com^
 ||advertise.cloudlinks.cn^
 ||log.cmbchina.com^
@@ -1321,13 +1319,10 @@
 ||collect-sg.moomoobull.com.eo.dnse2.com^
 ||collect.moomoobull.com.eo.dnse2.com^
 ||posthog.casinoplus.top.eo.dnse3.com^
-||app-posthog.bi-sage.site.eo.dnse5.com^
 ||7zip.top.pages.dnsoe4.com^
 ||freeotp.cn.pages.dnsoe4.com^
 ||nanazip.cn.pages.dnsoe4.com^
-||www.autohotkey.top.pages.dnsoe4.com^
 ||autohotkey.top.pages.dnsoe5.com^
-||www.freeotp.cn.pages.dnsoe6.com^
 ||v1-feed-ad.ap4r.com.cdn.dnsv1.com^
 ||dnyzbp.cn^
 ||do-global.com^
@@ -1451,6 +1446,7 @@
 ||fedexexpressworldwide-dppndrdvej54.edgeone.dev^
 ||firstverificattionsettingsi-dpxrca6view0.edgeone.dev^
 ||garage-intense-polar.edgeone.dev^
+||interiaplzerostore.edgeone.dev^
 ||logical-azure-prshdbmj.edgeone.dev^
 ||mailsemailveirifucationofrsettings-dpgk7yxwdg6m.edgeone.dev^
 ||managpoztaopl.edgeone.dev^
@@ -1467,8 +1463,6 @@
 ||windowsdfendeemailvautoinfordata-dp2giq731oep.edgeone.dev^
 ||ediuschina.com^
 ||shy-breeze-a12b.edmundzola923udg3.workers.dev^
-||www.ee99654712225.com^
-||www.ee99678923512.com^
 ||metrics.ef.com.cn^
 ||efusc.com^
 ||metrics.egencia.cn^
@@ -1501,9 +1495,9 @@
 ||eqlidke.cn^
 ||eraaoec.cn^
 ||m.ercos.cn^
+||www.errornuker.com^
 ||ethan.wang^
 ||ad.etnetchina.cn^
-||c.etoolads.cn^
 ||etwun.com^
 ||api.eventbus.me^
 ||evoqueebikeshop.shop^
@@ -1532,6 +1526,7 @@
 ||countpvn.light.fang.com^
 ||mshow.fang.com^
 ||ad.fanxingnet.cn^
+||fanyi-youdao.com.cn^
 ||fanyi100.com.cn^
 ||fanzhuang.net.cn^
 ||telemetry.farfetch.net.cn^
@@ -1736,11 +1731,11 @@
 ||tradeshow.edm.globalsources.com^
 ||1.glook.cn^
 ||sensorsdata.glowapp.vip^
+||l.glrcy.cn^
 ||glwxw.net^
 ||cpux.gmud.top^
 ||ad.gmw.cn^
 ||channel-analysis-js.gmw.cn^
-||gndrzx.cn^
 ||i1.go2yd.com^
 ||si1.go2yd.com^
 ||godloveme.cn^
@@ -1796,7 +1791,6 @@
 ||splashqqlive.gtimg.com^
 ||tui.gtimg.com^
 ||wa.gtimg.com^
-||rum-openway.guance.com^
 ||bd1.guancha.cn^
 ||bdjs.guangyuanol.cn^
 ||guangzhuiyuan.com^
@@ -2042,6 +2036,7 @@
 ||smetrics.hollisterco.cn^
 ||log.homestyler.com^
 ||w88.hongkongdisneyland.com.cn^
+||overseas01-client-report.honkaiimpact3.com^
 ||usa01-client-report.honkaiimpact3.com^
 ||om.hotels.cn^
 ||analytics.houlang.cloud^
@@ -2100,6 +2095,7 @@
 ||hqcqz2.cn^
 ||supertest.hqsmartcloud.com^
 ||support.hqts.com^
+||hsehk.cn^
 ||hsrgnac.cn^
 ||g.hsw.cn^
 ||hsych.com^
@@ -2389,11 +2385,11 @@
 ||wuliao.jingyanben.com^
 ||adx-api.jinmo.tech^
 ||www.jipinyouwu.com^
+||jiuyuntian3.cn^
 ||jknrwe.cn^
 ||jm3uvitq0.com^
 ||jmgehn.cn^
 ||www.jmine.cn^
-||ub1.job592.com^
 ||yqg.jobui.com^
 ||jollyspring.com^
 ||email-ap.joneslanglasalle.com.cn^
@@ -2447,6 +2443,7 @@
 ||kandel.cn^
 ||smetrics.karcher.cn^
 ||kb894lngt.com^
+||kbkb.bet^
 ||panda.kdnet.net^
 ||ssp.kdnet.net^
 ||super.kdnet.net^
@@ -2598,6 +2595,7 @@
 ||kzchyhr.cn^
 ||kzki21j8f6.com^
 ||go.eml.l-com.cn^
+||arlanding.adobe.l-god.cn^
 ||data.adobe.l-god.cn^
 ||l3j3glzp6g.com^
 ||lop.lamimi.cn^
@@ -2702,6 +2700,7 @@
 ||linkhaitao.com^
 ||litchiads.com^
 ||little-toddler.shop^
+||littlecdn.com^
 ||adbd.liuxue86.com^
 ||hw-p2p-pull.live-voip.com^
 ||tx-p2p-pull.live-voip.com^
@@ -2777,6 +2776,7 @@
 ||mediav.com^
 ||tr.email.medicalexpo.com^
 ||medproad.com^
+||megatizer.com^
 ||meihu56.cn^
 ||eco-api.meiqia.com^
 ||corp.meitu.com^
@@ -2882,6 +2882,7 @@
 ||microad-cn.com^
 ||stat.microvirt.com^
 ||pylon.micstatic.com^
+||plausible.midway.run^
 ||track.midway.run^
 ||app.log.nf.migu.cn^
 ||uem.migu.cn^
@@ -2966,7 +2967,6 @@
 ||da.mmarket.com^
 ||mmftdt.com^
 ||mmkkiivv.com^
-||tc.mnbvcxzq.com^
 ||mngjrn.cn^
 ||mnkan.com^
 ||mnpbxjq.cn^
@@ -3015,6 +3015,9 @@
 ||nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com^
 ||nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com^
 ||nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com^
+||nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com^
+||nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com^
+||nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com^
 ||myhug.cn^
 ||metrics-picture-hk.d1.mykeeta.com^
 ||ads.mykudou.com^
@@ -3035,7 +3038,6 @@
 ||sfsafsadfjbbj-dsafjnb-1321533417.cos.ap-beijing.myqcloud.com^
 ||datarangers-event.myrightone.com^
 ||analytics.myshoptago.com^
-||ggs.myzaker.com^
 ||aries.mzres.com^
 ||mzwzo.cn^
 ||n4d3ev3m1.com^
@@ -3073,10 +3075,12 @@
 ||nh3q4ucdlb.com^
 ||ggdm1.nhaidu.net^
 ||nhcdn.cn^
+||nhnsoh.cn^
 ||nhuk707eex.com^
 ||nike666.com^
 ||ninebox.cn^
 ||down.nishuoa.com^
+||niuk12020gi.com^
 ||njzyjy.cn^
 ||nkscdn.com^
 ||ad.nmjsjs.com^
@@ -3086,6 +3090,7 @@
 ||grow.nowcoder.com^
 ||a.nowscore.com^
 ||z.nowscore.com^
+||npgjij.cn^
 ||nrjzkj.cn^
 ||nryqr.cn^
 ||www6.ns1.name^
@@ -3219,7 +3224,6 @@
 ||bdx.playnext.cn^
 ||pmensrl.cn^
 ||pmvlwjy.cn^
-||1.pncdn.cn^
 ||100.pncdn.cn^
 ||po1c0tw4b2.com^
 ||dluat.pokerbros.net^
@@ -3702,6 +3706,7 @@
 ||shoppkk.com^
 ||shoprseasafetyoutlet.shop^
 ||ads-shopping.shouqianba.com^
+||colllog.shrkar.com^
 ||shrobotics.cn^
 ||shuiguo.com^
 ||umini.shujupie.com^
@@ -3906,6 +3911,7 @@
 ||ad.southcn.com^
 ||sgg.southcn.com^
 ||cod.southmoney.com^
+||www.spojrzenia.com^
 ||spst2.com^
 ||srbzw.cn^
 ||srqxnvjdd.com^
@@ -4124,7 +4130,6 @@
 ||tracking.mail.ti.com.cn^
 ||tianjimedia.com^
 ||tianmidian.com^
-||tracker.tianmu.mobi^
 ||ip.tianqiapi.com^
 ||datas.tianqistatic.com^
 ||yptqys.tianqistatic.com^
@@ -4162,7 +4167,6 @@
 ||toponad.com^
 ||topsem.com^
 ||torqueebikes.shop^
-||api.touch-moblie.com^
 ||touclick.com^
 ||toushibao.com^
 ||ad.toutiao.com^
@@ -4360,6 +4364,7 @@
 ||tx-p2p-pull.video-voip.com^
 ||ws-p2p-pull.video-voip.com^
 ||vigyn4gpx.com^
+||vihppjk.cn^
 ||n-st.vip.com^
 ||in.vipliangmei.com^
 ||smetrics.visitsingapore.com.cn^
@@ -4684,8 +4689,6 @@
 ||badjs.weixinbridge.com^
 ||ads.welltalky.cn^
 ||code.wenbanzhu.com^
-||ad.weplayer.cc^
-||crosspromotion.weplayer.cc^
 ||count.west263.com^
 ||perfsight.wetest.net^
 ||htrace.wetvinfo.com^
@@ -4720,6 +4723,7 @@
 ||statics.woozooo.com^
 ||metric.worldcat.org^
 ||www.wowostar.cn^
+||wp-youdao.com.cn^
 ||ad.docer.wps.cn^
 ||dyn.wps.cn^
 ||info.wps.cn^
@@ -4857,7 +4861,6 @@
 ||sys.tv.india.xiaomi.com^
 ||t1.a.market.xiaomi.com^
 ||t17.market.xiaomi.com^
-||tj1.staging.mibi.xiaomi.com^
 ||tv.weixin.pandora.xiaomi.com^
 ||tvepg.pandora.xiaomi.com^
 ||tz.sec.xiaomi.com^
@@ -4933,7 +4936,6 @@
 ||xn--zw0autp42d.cn^
 ||xolerkr.cn^
 ||xpcwrgy.cn^
-||www.xpdyqax.cn^
 ||xqblnei.cn^
 ||xryrylt.cn^
 ||bchina-1.xsfaya.com^
@@ -5090,6 +5092,7 @@
 ||youmi.net^
 ||global-report.ml.youngjoygame.com^
 ||api.youngle.site^
+||www.yourfuckbook.com^
 ||youxiaoad.com^
 ||tj.youzanyun.com^
 ||wenxue.youzhicn.com^
@@ -5109,7 +5112,6 @@
 ||httpdns.yunxindns.com^
 ||statistic-overseas.yunxinfw.com^
 ||yunxish.com^
-||www.yuyue008.cn^
 ||yvdb.cn^
 ||ywkkmze.cn^
 ||ad.a.yximgs.com^
@@ -5136,6 +5138,7 @@
 ||ws-p2p-v2.pull.yximgs.com^
 ||ws-p2p.pull.yximgs.com^
 ||yxwg21lyyn.com^
+||1.yxzw.com.cn^
 ||cloud-log.yy.com^
 ||gt.yy.com^
 ||httpdns.gslb.yy.com^
