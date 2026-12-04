@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261204013706
-! Last modified: 2026/12/04 01:37:06
-! Blocked domains: 5299
+! Version: 20261204195240
+! Last modified: 2026/12/04 19:52:40
+! Blocked domains: 5319
 ! unBlocked domains: 15
 !
 ||kwflvcdn.000dn.com^
@@ -46,6 +46,7 @@
 ||iadmusicmatvideo.music.126.net^
 ||img1.126.net^
 ||img3.126.net^
+||imgsize.ph.126.net^
 ||mimg.126.net^
 ||stat.ws.126.net^
 ||statistic.live.126.net^
@@ -86,6 +87,7 @@
 ||nex.163.com^
 ||online-logger.webapp.163.com^
 ||r.mail.163.com^
+||sentry.music.163.com^
 ||temp.163.com^
 ||timejs.game.163.com^
 ||yaolu.mh.163.com^
@@ -265,7 +267,6 @@
 ||uvimage.56.com^
 ||v16.56.com^
 ||www.56.com^
-||5646.cn^
 ||matomo.5688.cn^
 ||57573zubo36833.com^
 ||adshow.58.com^
@@ -363,6 +364,7 @@
 ||ab7898962261.net^
 ||ab8965471225.net^
 ||ab8965471225.vip^
+||metrics.abercrombie.cn^
 ||smetrics.abercrombie.cn^
 ||apilog-web.acfun.cn^
 ||jscode.acg68.com^
@@ -375,6 +377,7 @@
 ||ad-plus.cn^
 ||ad-scope.com.cn^
 ||ad7.com^
+||adbxb.com^
 ||adcome.cn^
 ||ads.adfunlink.com^
 ||adtracker.adfunlink.com^
@@ -644,6 +647,7 @@
 ||trk.arozone.cn^
 ||arpun.com^
 ||aspwg.cn^
+||atessera.buzz^
 ||aiseet.aa.atianqi.com^
 ||atpanel.com^
 ||ad.api.attribuly.com^
@@ -681,6 +685,8 @@
 ||sdkconf.avlyun.com^
 ||awyyzx.com^
 ||axbdlox.cn^
+||axvrtzk.top^
+||azdxypf.cn^
 ||azu0jytzgm.com^
 ||b1.b2b168.com^
 ||b1.b2b168.net^
@@ -931,6 +937,7 @@
 ||bsccdn.net^
 ||s.btime.com^
 ||btyou.com^
+||bid.buluken.com^
 ||buyalwansolar.shop^
 ||buynaturium.shop^
 ||bvmlt.top^
@@ -1010,7 +1017,6 @@
 ||yong.chazidian.com^
 ||load.data.chcnav.com^
 ||bdasd.chdbook.cn^
-||che.com^
 ||www.checkpics.com^
 ||logs.chelaile.net.cn^
 ||analytics.cherry-ai.com^
@@ -1170,7 +1176,6 @@
 ||kunpeng-sc.csdnimg.cn^
 ||csjplatform.com^
 ||ctags.cn^
-||ads-marketing-vivofs.vivo.com.cn.ctdns.cn^
 ||doubleclick.ctfile.com^
 ||mydisplay.ctfile.com^
 ||v5-se-bjtc-reading-ad.qznovelvod.com.ctlcdn.cn^
@@ -1529,7 +1534,6 @@
 ||ad.fanxingnet.cn^
 ||fanyi-youdao.com.cn^
 ||fanyi100.com.cn^
-||fanzhuang.net.cn^
 ||telemetry.farfetch.net.cn^
 ||fastapi.net^
 ||matomo.fatda.cn^
@@ -2052,6 +2056,7 @@
 ||log-upload-os.hoyoverse.com^
 ||sdk-log-upload-os.hoyoverse.com^
 ||sdk-os-static.hoyoverse.com^
+||sentry.eks.hoyoverse.com^
 ||sg-public-data-api.hoyoverse.com^
 ||ys-log-upload-os.hoyoverse.com^
 ||ecommhpi.ext.hp.com^
@@ -2234,6 +2239,7 @@
 ||analytics.infility.cn^
 ||link.infineon.cn^
 ||wol-user-analytics.infoplaza.workers.dev^
+||trk.ingersollrandproducts.cn^
 ||umami.ikxin.com.a1.initdd.com^
 ||trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com^
 ||apidns.kwd.inkuai.com^
@@ -2388,6 +2394,7 @@
 ||jm3uvitq0.com^
 ||jmgehn.cn^
 ||www.jmine.cn^
+||job592.com^
 ||yqg.jobui.com^
 ||jollyspring.com^
 ||email-ap.joneslanglasalle.com.cn^
@@ -2657,6 +2664,7 @@
 ||metrics.qira.lenovo.com^
 ||o.lenovo.com^
 ||s.lenovo.com^
+||track.lenovo.com.cn^
 ||fsr.lenovomm.com^
 ||prw.lenovomm.com^
 ||pushapi.lenovomm.com^
@@ -3256,7 +3264,6 @@
 ||ptmabek.cn^
 ||ptzpaxq7bu.com^
 ||pufhzpt.cn^
-||puma-france.fr^
 ||pig.pupuapi.com^
 ||purpose36.com^
 ||smetrics.pwccn.com^
@@ -3299,6 +3306,7 @@
 ||js.passport.qihucdn.com^
 ||qijpaih.cn^
 ||roibest-report-sdk.qiliangjia.com^
+||miniapp.qiluyidian.mobi^
 ||up.qingdaonews.com^
 ||bdcode.qinglue.com^
 ||ad.qingting.fm^
@@ -3370,6 +3378,7 @@
 ||cc.map.qq.com^
 ||cfg.imtt.qq.com^
 ||commdata.v.qq.com^
+||dmplog.qq.com^
 ||dnet.mb.qq.com^
 ||dns.weixin.qq.com^
 ||dp3.qq.com^
@@ -3822,6 +3831,7 @@
 ||bds.snssdk.com^
 ||extlog.snssdk.com^
 ||gecko.snssdk.com^
+||i.snssdk.com^
 ||ib.snssdk.com^
 ||log.snssdk.com^
 ||log-hl.snssdk.com^
@@ -3915,6 +3925,7 @@
 ||3.ssqzj.com^
 ||sssxwsry.com^
 ||star8.net^
+||static-resources.workers.dev^
 ||staticfile.net^
 ||staticfile.org^
 ||trackmarketing.staubli.cn^
@@ -3949,6 +3960,7 @@
 ||taboola.com.cn^
 ||mxana.tacool.com^
 ||tagmanager.cn^
+||tagt-cl.lat^
 ||tagtic.cn^
 ||takjttz.cn^
 ||talk99.cn^
@@ -4012,6 +4024,7 @@
 ||hybrid.miniapp.taobao.com^
 ||m-adash.m.taobao.com^
 ||m.simba.taobao.com^
+||mclick.simba.taobao.com^
 ||nbsdk-baichuan.taobao.com^
 ||openjmacs.m.taobao.com^
 ||pcookie.taobao.com^
@@ -4142,6 +4155,7 @@
 ||tlsgq.cn^
 ||site-p2p-ads.tngdigital.com.my^
 ||tnjvz.cn^
+||hbv.tobeacon.cn^
 ||tobapplog.tobsnssdk.com^
 ||toblog.tobsnssdk.com^
 ||abtest.todesk.com^
@@ -4197,6 +4211,7 @@
 ||trcakingapp.trnox.com^
 ||ta.trs.cn^
 ||ad.truerun.com^
+||truly0-nisi31.cfd^
 ||truly1-sit6.cfd^
 ||truly3-dolores2.cfd^
 ||truly4-perferendis49.cfd^
@@ -4204,6 +4219,7 @@
 ||truly4-totam99.cfd^
 ||truly6-sed84.cfd^
 ||truly7-rerum96.cfd^
+||truly8-alias34.cfd^
 ||truly8-explicabo4.cfd^
 ||truly9-blanditiis50.cfd^
 ||trumerholz-store.shop^
@@ -4353,6 +4369,7 @@
 ||goldbye.vicp.net^
 ||ns1.vicp.net^
 ||ns2.vicp.net^
+||vid12060hl.com^
 ||sttc-az-recommend-ui.vidaahub.com^
 ||hw-p2p-pull.video-voip.com^
 ||tx-p2p-pull.video-voip.com^
@@ -4524,6 +4541,7 @@
 ||kz-vcode-od.vivoglobal.com^
 ||kz-vcode-or.vivoglobal.com^
 ||mx-album-api.vivoglobal.com^
+||mx-cota.vivoglobal.com^
 ||mx-domaincfg.vivoglobal.com^
 ||mx-err-up.vivoglobal.com^
 ||mx-onrt-stsdk.vivoglobal.com^
@@ -4575,6 +4593,7 @@
 ||tr-gdpr-vgc-datacenter.vivoglobal.com^
 ||tr-onrt-stsdk.vivoglobal.com^
 ||tr-ort-stsdk.vivoglobal.com^
+||tr-p.vivoglobal.com^
 ||tr-pnrt-stsdk.vivoglobal.com^
 ||tr-romsp-unifyconfig.vivoglobal.com^
 ||tr-st-sl.vivoglobal.com^
@@ -4815,6 +4834,7 @@
 ||appstore.pandora.xiaomi.com^
 ||awssgp0-files.fds.api.xiaomi.com^
 ||bigdata-lbs-pri-c3.alb.xiaomi.com^
+||box.pandora.xiaomi.com^
 ||bss.pandora.xiaomi.com^
 ||cdn-exp-sg-recommend.pt.xiaomi.com^
 ||cdn.exp.xiaomi.com^
@@ -4830,6 +4850,7 @@
 ||id-miuilog.sms.intl.xiaomi.com^
 ||image.cdn.pandora.xiaomi.com^
 ||in-miuilog.sms.intl.xiaomi.com^
+||mibi.xiaomi.com^
 ||milink.pandora.xiaomi.com^
 ||misc.pandora.xiaomi.com^
 ||notice.game.xiaomi.com^
@@ -4863,13 +4884,13 @@
 ||lxcdn.dl.files.xiaomi.net^
 ||resolver.msg.global.xiaomi.net^
 ||sec-cdn.static.xiaomi.net^
+||sentry.d.xiaomi.net^
 ||us.api.micloud.xiaomi.net^
 ||xiaomifood.cn^
 ||statistic.xiaoxiezi886.cn^
 ||xiaoxiuapp.com^
 ||xiaoyange.cn^
 ||log.xiaoyi.com^
-||log.eu.xiaoyi.com^
 ||log.us.xiaoyi.com^
 ||ad-sdk.altamob.xiaoying.co^
 ||viva.api.xiaoying.co^
@@ -4935,7 +4956,6 @@
 ||xt8esrr.com^
 ||ad.xtdrug.com^
 ||xtianqi.com.cn^
-||xtjpdfr.cn^
 ||xtqpx.cn^
 ||ad.xuanheng03.cn^
 ||xueaaaw.cn^
