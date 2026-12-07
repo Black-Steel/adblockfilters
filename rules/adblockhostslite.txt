@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261207004055
-# Last modified: 2026/12/07 00:40:55
-# Blocked domains: 5440
+# Version: 20261207125542
+# Last modified: 2026/12/07 12:55:42
+# Blocked domains: 5393
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -971,7 +971,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	vstat.borderlessbd.com
 0.0.0.0	boryin.net
 0.0.0.0	noyvyv.bosonshop.com
-0.0.0.0	ap1-logs-app.botslab.com
 0.0.0.0	bowo666.com
 0.0.0.0	bs2site.at
 0.0.0.0	bsccdn.net
@@ -1119,7 +1118,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	advertise.cloudlinks.cn
 0.0.0.0	log.cmbchina.com
 0.0.0.0	cmbkgmx.cn
-0.0.0.0	cm-shushu.cmcm.com
 0.0.0.0	lcf.cmplay.cmcm.com
 0.0.0.0	config.cmpassport.com
 0.0.0.0	config1.cmpassport.com
@@ -1183,11 +1181,8 @@ ff02::3	ip6-allhosts
 0.0.0.0	logreport-global-dual.coolacloud.com
 0.0.0.0	weblogger-wss.coolacloud.com
 0.0.0.0	wslog-global-dual.coolacloud.com
-0.0.0.0	detaillog-global.coolbcloud.com
 0.0.0.0	detaillog-global-dual.coolbcloud.com
 0.0.0.0	logreport-global-dual.coolbcloud.com
-0.0.0.0	weblogger-wss.coolbcloud.com
-0.0.0.0	detaillog-global.coolccloud.com
 0.0.0.0	detaillog-global-dual.coolccloud.com
 0.0.0.0	logreport-global-dual.coolccloud.com
 0.0.0.0	weblogger-wss.coolccloud.com
@@ -1204,7 +1199,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	detaillog-global.coolzcloud.com
 0.0.0.0	detaillog-global-dual.coolzcloud.com
 0.0.0.0	logreport-global-dual.coolzcloud.com
-0.0.0.0	weblogger-wss.coolzcloud.com
 0.0.0.0	wslog-global-dual.coolzcloud.com
 0.0.0.0	bdu1.coozhi.cn
 0.0.0.0	coreldrawchina.com
@@ -1564,7 +1558,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	eqlidke.cn
 0.0.0.0	eraaoec.cn
 0.0.0.0	m.ercos.cn
-0.0.0.0	log.ergeduoduo.com
 0.0.0.0	www.errornuker.com
 0.0.0.0	ethan.wang
 0.0.0.0	ad.etnetchina.cn
@@ -1692,7 +1685,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	pv.funshion.com
 0.0.0.0	stat.funshion.com
 0.0.0.0	vs.funshion.com
-0.0.0.0	rt.funshion.net
 0.0.0.0	stat.funshion.net
 0.0.0.0	love.furenkeji.com
 0.0.0.0	myfuture.futureelectronics.cn
@@ -1737,7 +1729,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	getui.com
 0.0.0.0	biz.gexing.com
 0.0.0.0	ggmm777.com
-0.0.0.0	stats.dmp.ghac.cn
 0.0.0.0	ghsnhjk.cn
 0.0.0.0	ad.partner.gifshow.com
 0.0.0.0	gdfp.gifshow.com
@@ -2025,7 +2016,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	logservice1.hicloud.com
 0.0.0.0	apm-ap.yun.hihonor.com
 0.0.0.0	apm-eu.yun.hihonor.com
-0.0.0.0	apm-fr.yun.hihonor.com
 0.0.0.0	apm-ru.yun.hihonor.com
 0.0.0.0	apm-sg.yun.hihonor.com
 0.0.0.0	apm.yun.hihonor.com
@@ -2053,7 +2043,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad-cmp.hismarttv.com
 0.0.0.0	ad-download.hismarttv.com
 0.0.0.0	api-4know-em.hismarttv.com
-0.0.0.0	api-bos.hismarttv.com
 0.0.0.0	api-cloudfalcon.hismarttv.com
 0.0.0.0	api-dynhost.hismarttv.com
 0.0.0.0	api-gps.hismarttv.com
@@ -2461,18 +2450,15 @@ ff02::3	ip6-allhosts
 0.0.0.0	udiab1.jianshu.com
 0.0.0.0	jiaopei.com
 0.0.0.0	jiedaibao.com
-0.0.0.0	ad.jiemian.com
 0.0.0.0	api.jietuhb.com
 0.0.0.0	jiezoiq.cn
 0.0.0.0	jiguang.cn
 0.0.0.0	jihehuaban.com.cn
-0.0.0.0	ad.api.open.jihuoniao.com
 0.0.0.0	ad.open.api.jihuoniao.com
-0.0.0.0	ad.report.jihuoniao.com
 0.0.0.0	target.ads.jihuoniao.com
 0.0.0.0	wuliao.jingyanben.com
 0.0.0.0	adx-api.jinmo.tech
-0.0.0.0	jipinyouwu.com
+0.0.0.0	www.jipinyouwu.com
 0.0.0.0	jiuyuntian3.cn
 0.0.0.0	jknrwe.cn
 0.0.0.0	jm3uvitq0.com
@@ -2494,7 +2480,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	jsing.net
 0.0.0.0	jsmxkj.com
 0.0.0.0	jspcdn.cn
-0.0.0.0	countly.jspp.com
 0.0.0.0	fpb1.jsq886.com
 0.0.0.0	jsxqhr.com
 0.0.0.0	jszctech.com
@@ -2663,7 +2648,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	kuheju.com
 0.0.0.0	kuk8.com
 0.0.0.0	h1.kukuw.com
-0.0.0.0	lf3-analytics.bytescm.com.w.kunluncan.com
 0.0.0.0	img.adnyg.com.w.kunlungr.com
 0.0.0.0	log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
 0.0.0.0	log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
@@ -2676,7 +2660,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	kwpush.kuwo.cn
 0.0.0.0	log.kuwo.cn
 0.0.0.0	mobilead.kuwo.cn
-0.0.0.0	rich.kuwo.cn
 0.0.0.0	updatepage.kuwo.cn
 0.0.0.0	wa.kuwo.cn
 0.0.0.0	kuxkddg.cn
@@ -2796,14 +2779,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	lingd.cn
 0.0.0.0	ads.linkedin.cn
 0.0.0.0	linkhaitao.com
-0.0.0.0	tracking.io.linksfield.net
 0.0.0.0	litchiads.com
 0.0.0.0	littlecdn.com
 0.0.0.0	adbd.liuxue86.com
 0.0.0.0	hw-p2p-pull.live-voip.com
 0.0.0.0	tx-p2p-pull.live-voip.com
 0.0.0.0	ws-p2p-pull.live-voip.com
-0.0.0.0	ljrtb.cn
 0.0.0.0	lls11100ko.com
 0.0.0.0	a.llysc.cn
 0.0.0.0	lnhsjob.com
@@ -2823,7 +2804,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	game.loveota.com
 0.0.0.0	sdk.loveota.net
 0.0.0.0	lpmzt.cn
-0.0.0.0	adservice.lq-game.com
 0.0.0.0	lrswl.com
 0.0.0.0	a1.lshou.com
 0.0.0.0	ltdzz.com
@@ -2949,7 +2929,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	fr.tv.global.mi.com
 0.0.0.0	gb.tv.global.mi.com
 0.0.0.0	gr.tv.global.mi.com
-0.0.0.0	h5.tv.mi.com
 0.0.0.0	hk.tv.global.mi.com
 0.0.0.0	hr.tv.global.mi.com
 0.0.0.0	hu.tv.global.mi.com
@@ -2959,7 +2938,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	iq.tv.global.mi.com
 0.0.0.0	it.tv.global.mi.com
 0.0.0.0	migc.g.mi.com
-0.0.0.0	mis.g.mi.com
 0.0.0.0	mm.tv.global.mi.com
 0.0.0.0	mx.tv.global.mi.com
 0.0.0.0	nl.tv.global.mi.com
@@ -2967,7 +2945,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	pl.tv.global.mi.com
 0.0.0.0	pt.tv.global.mi.com
 0.0.0.0	ru.tv.global.mi.com
-0.0.0.0	sa.tv.global.mi.com
 0.0.0.0	se.tv.global.mi.com
 0.0.0.0	stat.youpin.mi.com
 0.0.0.0	th.tv.global.mi.com
@@ -3001,7 +2978,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	log-upload-os.mihoyo.com
 0.0.0.0	reksaidnslog.security.mihoyo.com
 0.0.0.0	trk.miltonroy.com.cn
-0.0.0.0	mimeihui.com
 0.0.0.0	mintegral.com
 0.0.0.0	insight.mintel.com
 0.0.0.0	wm.mipcdn.com
@@ -3011,7 +2987,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	activity.browser.intl.miui.com
 0.0.0.0	adv.sec.miui.com
 0.0.0.0	adv.sec.intl.miui.com
-0.0.0.0	api-rec.stellar.intl.miui.com
 0.0.0.0	api.accelerator.intl.miui.com
 0.0.0.0	api.aurogon.intl.miui.com
 0.0.0.0	api.browser.intl.miui.com
@@ -3042,7 +3017,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	gamebox.sec.miui.com
 0.0.0.0	geofence.sys.miui.com
 0.0.0.0	gtglobal.intl.miui.com
-0.0.0.0	hot.browser.intl.miui.com
 0.0.0.0	httpdns.browser.miui.com
 0.0.0.0	inf.miui.com
 0.0.0.0	jupiter.intl.sys.miui.com
@@ -3057,7 +3031,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	port.sec.intl.miui.com
 0.0.0.0	privacy.miui.com
 0.0.0.0	r.browser.miui.com
-0.0.0.0	r.browser.intl.miui.com
 0.0.0.0	r.sg.sec.miui.com
 0.0.0.0	security.browser.miui.com
 0.0.0.0	tracking.miui.com
@@ -3095,7 +3068,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ugc.moji001.com
 0.0.0.0	cdn.moji002.com
 0.0.0.0	cdn2.moji002.com
-0.0.0.0	collect.th.moomoo.com
 0.0.0.0	m.moomoo.com
 0.0.0.0	ad.moonton.cn
 0.0.0.0	moquanad.com
@@ -3123,7 +3095,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com
-0.0.0.0	nsp-logservice-hiview-p41-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0	nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
@@ -3155,7 +3126,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	tr.email.nauticexpo.com
 0.0.0.0	nb4ds7c13d.com
 0.0.0.0	fs.uc.nearme.com.cn
-0.0.0.0	i.stat.nearme.com.cn
 0.0.0.0	sdk.stat.foreign.nearme.com.cn
 0.0.0.0	stat.browser.nearme.com.cn
 0.0.0.0	storedl4f.nearme.com.cn
@@ -3469,7 +3439,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	api.youtu.qq.com
 0.0.0.0	apikey.map.qq.com
 0.0.0.0	appcfg.v.qq.com
-0.0.0.0	appchannel.html5.qq.com
 0.0.0.0	applog.reader.qq.com
 0.0.0.0	appsupport.qq.com
 0.0.0.0	beacon.qq.com
@@ -3737,7 +3706,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	abc.ruodian360.com
 0.0.0.0	rvbztg.cn
 0.0.0.0	rvzlobj.cn
-0.0.0.0	analytics.rwkv.cn
 0.0.0.0	rxys.cn
 0.0.0.0	ryd626moj.com
 0.0.0.0	rywnvzd.cn
@@ -3832,7 +3800,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.cj.sina.cn
 0.0.0.0	adblock.sina.cn
 0.0.0.0	adimg.mobile.sina.cn
-0.0.0.0	cre-dp.sina.cn
 0.0.0.0	cre.dp.sina.cn
 0.0.0.0	gk.sina.cn
 0.0.0.0	log.sina.cn
@@ -3948,7 +3915,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	mercury-sdk.snssdk.com
 0.0.0.0	mon.snssdk.com
 0.0.0.0	mssdk.snssdk.com
-0.0.0.0	mssdk-bu.snssdk.com
 0.0.0.0	open.snssdk.com
 0.0.0.0	pangolin.snssdk.com
 0.0.0.0	sdfp.snssdk.com
@@ -4052,7 +4018,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	sunriseoutdoor.cn
 0.0.0.0	superads.cn
 0.0.0.0	bdunion1.suxiazai.com
-0.0.0.0	sst.suzhou.gov.cn
 0.0.0.0	analytics.sve.cc
 0.0.0.0	api.sve.cc
 0.0.0.0	api.taboola.sve.cc
@@ -4417,9 +4382,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uibjh29vqc.com
 0.0.0.0	bdjs.uimg.cn
 0.0.0.0	ujian.cc
-0.0.0.0	countly.ulanzistudio.com
 0.0.0.0	ultrapay.net
-0.0.0.0	umami-sigma-beige.vercel.app
 0.0.0.0	umeng.com
 0.0.0.0	gf.umenglog.com
 0.0.0.0	analytics.umetrip.com
@@ -4610,7 +4573,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	in-adlog.vivoglobal.com
 0.0.0.0	in-adreq.vivoglobal.com
 0.0.0.0	in-adsjssdk.vivoglobal.com
-0.0.0.0	in-analyzer-appstore.vivoglobal.com
 0.0.0.0	in-api-stsdk.vivoglobal.com
 0.0.0.0	in-apponrt-stsdk.vivoglobal.com
 0.0.0.0	in-apport-stsdk.vivoglobal.com
@@ -4634,8 +4596,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	in-pnrt-stsdk.vivoglobal.com
 0.0.0.0	in-prt-stsdk.vivoglobal.com
 0.0.0.0	in-rt-stsdk.vivoglobal.com
-0.0.0.0	in-st-exappupgrade.vivoglobal.com
-0.0.0.0	in-stsdk.vivoglobal.com
 0.0.0.0	in-third-appstore.vivoglobal.com
 0.0.0.0	in-timesync.vivoglobal.com
 0.0.0.0	in-vcode-api.vivoglobal.com
@@ -4714,7 +4674,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	tr-ort-stsdk.vivoglobal.com
 0.0.0.0	tr-p.vivoglobal.com
 0.0.0.0	tr-pnrt-stsdk.vivoglobal.com
-0.0.0.0	tr-prt-stsdk.vivoglobal.com
 0.0.0.0	tr-romsp-unifyconfig.vivoglobal.com
 0.0.0.0	tr-st-sl.vivoglobal.com
 0.0.0.0	tr-stsdk.vivoglobal.com
@@ -4956,11 +4915,9 @@ ff02::3	ip6-allhosts
 0.0.0.0	awssgp0-files.fds.api.xiaomi.com
 0.0.0.0	bigdata-lbs-pri-c3.alb.xiaomi.com
 0.0.0.0	box.pandora.xiaomi.com
-0.0.0.0	br-miuilog.sms.intl.xiaomi.com
 0.0.0.0	bss.pandora.xiaomi.com
 0.0.0.0	cdn-exp-sg-recommend.pt.xiaomi.com
 0.0.0.0	cdn.exp.xiaomi.com
-0.0.0.0	cdn.fds-ssl.api.xiaomi.com
 0.0.0.0	cdn.fds.api.xiaomi.com
 0.0.0.0	data.game.xiaomi.com
 0.0.0.0	data.mistat.intl.xiaomi.com
@@ -5123,7 +5080,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	advertising.yahoo.com
 0.0.0.0	yahoo.com.cn
 0.0.0.0	adtech.yahooinc.com
-0.0.0.0	cmta.yangkeduo.com
 0.0.0.0	ta.yangkeduo.com
 0.0.0.0	img.yangshengtang123.com
 0.0.0.0	ca.yangshengtv.com
@@ -5201,7 +5157,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	dsp-impr2.youdao.com
 0.0.0.0	fanyiegg.youdao.com
 0.0.0.0	gorgon.youdao.com
-0.0.0.0	impservice.youdao.com
 0.0.0.0	sdk-log-inter.youdao.com
 0.0.0.0	union.youdao.com
 0.0.0.0	ydpushserver.youdao.com
@@ -5430,7 +5385,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	dynamic.zol.com.cn
 0.0.0.0	imp.zol.com.cn
 0.0.0.0	pv.zol.com.cn
-0.0.0.0	pvm.zol.com.cn
 0.0.0.0	pvnwap.zol.com.cn
 0.0.0.0	pvtest.zol.com.cn
 0.0.0.0	stat.zol.com.cn
@@ -5443,7 +5397,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	zsjxwj.com
 0.0.0.0	zu9srbxg0t.com
 0.0.0.0	ad.zui.com
-0.0.0.0	lds.zui.com
 0.0.0.0	ad.zuimeitianqi.com
 0.0.0.0	bd1.zuimeitianqi.com
 0.0.0.0	log2.zuimeitianqi.com
