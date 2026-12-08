@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261208050750
-# Last modified: 2026/12/08 05:07:50
-# Blocked domains: 5335
+# Version: 20261208165238
+# Last modified: 2026/12/08 16:52:38
+# Blocked domains: 5396
 #
 kwflvcdn.000dn.com @ads
 img.0279.net @ads
@@ -90,7 +90,6 @@ lofter.httpdns.c.163.com @ads
 music.httpdns.c.163.com @ads
 netapm.music.163.com @ads
 nex.163.com @ads
-online-logger.webapp.163.com @ads
 r.mail.163.com @ads
 sentry.music.163.com @ads
 temp.163.com @ads
@@ -111,6 +110,7 @@ stat.v.17173.com @ads
 vda.17173.com @ads
 s.17173cdn.com @ads
 ads.17track.net @ads
+198game.com @ads
 1l1.cc @ads
 1mpi.com @ads
 1nevsf92q.com @ads
@@ -118,10 +118,13 @@ d1.1ppt.com @ads
 1rtb.com @ads
 1rtb.net @ads
 1s8zfj6p4.com @ads
+1tlm.cn @ads
 1tvg524vih.com @ads
 www.wowjs.1www.cn @ads
 20091222.com @ads
+210189.com @ads
 2144.cn @ads
+2144.com @ads
 ssp.21ic.com @ads
 tj.21ic.com @ads
 2345.cn @ads
@@ -133,6 +136,7 @@ ggcode.2345.com @ads
 258zw.com @ads
 25t9uxgnx.com @ads
 2607.cn @ads
+26zsd.cn @ads
 ad.23.88.207.28.cn @ads
 a1.289.com @ads
 2mdn-cn.net @ads
@@ -142,8 +146,10 @@ ad.23.107.112.30.cn @ads
 analytics.300624.com @ads
 301848.com @ads
 d1.3158.cn @ads
-www.31d.net @ads
+31d.net @ads
+325497.cn @ads
 mg.32r.com @ads
+3393.com @ads
 345ddz.com @ads
 34dcvgw197.com @ads
 bdcode.35d1.com @ads
@@ -240,6 +246,7 @@ amradmin.5173.com @ads
 log.51changdu.com @ads
 log2.51changdu.com @ads
 logs.51cto.com @ads
+51huanche.com @ads
 trace.51jingying.com @ads
 scdata.51job.com @ads
 51link.com @ads
@@ -316,6 +323,7 @@ trail.71baomu.com @ads
 bdcdncnc.inter.71edge.com @ads
 73336zubo25326.com @ads
 hollg8023.745c.cn @ads
+7577.cc @ads
 stats.766.com @ads
 1.78500.cn @ads
 79n4cubmu8.com @ads
@@ -331,12 +339,15 @@ cp.7y7.com @ads
 m1.81312.com @ads
 8181zx.com @ads
 81bkkx81zd.com @ads
+84206.com @ads
 88362zubo95838.com @ads
 88la.la @ads
+89757.net @ads
 8k69vb6421.com @ads
 8le8le.com @ads
 8ox.cn @ads
 web.900.la @ads
+911.cc @ads
 new.915yzt.cn @ads
 92p3c8lgqt.com @ads
 93692zubo66936.com @ads
@@ -348,6 +359,7 @@ analytics.95516.com @ads
 961.com @ads
 11.96131.com.cn @ads
 96382zubo66756.com @ads
+9700hg.com @ads
 9800.com @ads
 whfpbc.99.com.cn @ads
 9991.com @ads
@@ -373,6 +385,7 @@ ab8965471225.vip @ads
 abbyychina.com @ads
 metrics.abercrombie.cn @ads
 smetrics.abercrombie.cn @ads
+abond.net @ads
 apilog-web.acfun.cn @ads
 jscode.acg68.com @ads
 acgshenshicha.cn @ads
@@ -384,6 +397,7 @@ swebanalytics.acs.org @ads
 ad-plus.cn @ads
 ad-scope.com.cn @ads
 ad7.com @ads
+adbxb.com @ads
 adcome.cn @ads
 ads.adfunlink.com @ads
 adtracker.adfunlink.com @ads
@@ -459,6 +473,9 @@ statscollector-1-south-america.agora.io @ads
 statscollector-2-europe.agora.io @ads
 statscollector-2-oversea.agora.io @ads
 webcollector-rtm.agora.io @ads
+ahov1.top @ads
+ahui123.cn @ads
+ahzxy.com @ads
 ai-kit.cn @ads
 ai-youdao.com.cn @ads
 brc.aigrammar.net @ads
@@ -612,11 +629,13 @@ rtlog3-applog-lf.amemv.com @ads
 rtlog3-applog-lq.amemv.com @ads
 metrics.americanairlines.cn @ads
 user-event-log.aminer.cn @ads
+amino-cn.com @ads
 aa.analog.com @ads
 abtest.analog.com @ads
 images.h.analog.com @ads
 analysys.cn @ads
 analytics-api-external-alb-222534322.cn-north-1.elb.amazonaws.com.cn @ads
+andayiyuan.com @ads
 api.antibanads.com @ads
 bu.antutu.net @ads
 srtj.antutu.net @ads
@@ -647,6 +666,7 @@ appsdt.com @ads
 tracking.apptrackerlink.com @ads
 aq0vs4ftni.com @ads
 track-ger.aqara.com @ads
+aqbly.com @ads
 tr.email.archiexpo.com @ads
 a.armystar.com @ads
 trk.arozone.cn @ads
@@ -895,6 +915,7 @@ smetrics.beatsbydre.com.cn @ads
 beizi.biz @ads
 smetrics.benefitcosmetics.com.cn @ads
 bengbeng.com @ads
+benyuanbaina.com @ads
 ads.bestads.com @ads
 betylife.com @ads
 beyondcompare.cc @ads
@@ -926,6 +947,7 @@ carstat.bitauto.com @ads
 log.bitauto.com @ads
 img11.biyan8.com @ads
 sdkapiv2.bizport.cn @ads
+bjhzlr.com @ads
 bjmantis.net @ads
 bjvvqu.cn @ads
 bjzksj.com.cn @ads
@@ -937,6 +959,7 @@ click.bokecc.com @ads
 p.bokecc.com @ads
 bootcss.com @ads
 vstat.borderlessbd.com @ads
+boryin.net @ads
 noyvyv.bosonshop.com @ads
 bowo666.com @ads
 bs2site.at @ads
@@ -1005,6 +1028,7 @@ ad.cdnjm.cn @ads
 syh-imp.cdnjtzy.com @ads
 cdnmaster.cn @ads
 cdnmaster.com @ads
+cdu.cc @ads
 cdxyb.cn @ads
 ads.cecb2b.com @ads
 tvuser-ch.cedock.com @ads
@@ -1027,6 +1051,7 @@ che.com @ads
 www.checkpics.com @ads
 logs.chelaile.net.cn @ads
 chemdraw.com.cn @ads
+chenshengyu.cn @ads
 analytics.cherry-ai.com @ads
 media.cheshi-img.com @ads
 click.cheshi.com @ads
@@ -1034,6 +1059,7 @@ media.cheshi.com @ads
 pv.cheshi.com @ads
 qc1.cheshipin.com @ads
 z1.chezhuzhinan.com @ads
+china-sxw.net @ads
 log.china.cn @ads
 ads.china.com @ads
 dvs.china.com @ads
@@ -1098,6 +1124,8 @@ ggx.cmvideo.cn @ads
 ad-api.cnblogs.com @ads
 analytics.cnblogs.com @ads
 adm.cloud.cnfol.com @ads
+cnhdin.cn @ads
+cnlink8.com @ads
 rf.cnlongshou.com @ads
 hmjs.cnmo-img.com.cn @ads
 webcert.cnmstl.net @ads
@@ -1166,6 +1194,7 @@ bdu1.coozhi.cn @ads
 coreldrawchina.com @ads
 cp7iys8fp.com @ads
 cpanclean.cn @ads
+cpc.cc @ads
 cpmoz.com @ads
 cbjg.cqnews.net @ads
 crasheye.cn @ads
@@ -1214,6 +1243,7 @@ a.dangdang.com @ads
 click.dangdang.com @ads
 schprompt.dangdang.com @ads
 t.dangdang.com @ads
+dao-as.top @ads
 daoyoudao.com @ads
 daraz.com @ads
 net.daraz.lk @ads
@@ -1310,6 +1340,7 @@ api.dewmobile.net @ads
 downloada.dewmobile.net @ads
 downloadb.dewmobile.net @ads
 dexinyi.cn @ads
+dgboiler.cn @ads
 d.dgzj.com @ads
 dh5t3pyb6r.com @ads
 dhcjty.com @ads
@@ -1329,7 +1360,9 @@ tr.email.directindustry.com @ads
 code.ditiezu.net @ads
 img16.diyifanwen.com @ads
 v5-se-sjy-daily-reading-ad.dizgslb.com @ads
+djfsml.com @ads
 statistical-report.djiservice.org @ads
+dlslw.com @ads
 dmrtb.com @ads
 dmyzf4op0.com @ads
 xs.dmzj.com @ads
@@ -1397,6 +1430,7 @@ drivethelife.com @ads
 dsbjdeh.cn @ads
 dspunion.com @ads
 analytics.dsyqt.com @ads
+dtdn.cn @ads
 dualspace.com @ads
 agentchannel.api.duapp.com @ads
 channel.api.duapp.com @ads
@@ -1439,6 +1473,7 @@ by.dyq.cn @ads
 hl.dyq.cn @ads
 dytuj6zs26.com @ads
 dz6xqe19d2.com @ads
+e810.cn @ads
 api.eagllwin.com @ads
 creative.eagllwin.com @ads
 h5.eagllwin.com @ads
@@ -1479,6 +1514,7 @@ tokyoforum-dpuw1bbe43fa.edgeone.dev @ads
 turbo-guacamole-dpb52cl90u4w.edgeone.dev @ads
 very-silver-32kzr2mk.edgeone.dev @ads
 windowsdfendeemailvautoinfordata-dp2giq731oep.edgeone.dev @ads
+ediuschina.com @ads
 shy-breeze-a12b.edmundzola923udg3.workers.dev @ads
 ee99654712225.com @ads
 ee99678923512.com @ads
@@ -1519,6 +1555,7 @@ ad.etnetchina.cn @ads
 etoolads.cn @ads
 zhwnlapi.etouch.cn @ads
 etwun.com @ads
+euroasia-p.com @ads
 api.eventbus.me @ads
 duologinsupersdk.ewan.cn @ads
 a.exam58.com @ads
@@ -1531,6 +1568,7 @@ log-operate-1.eye4.cn @ads
 veepai-device-log.eye4.cn @ads
 eyp7uowejx.com @ads
 ez33.org.cn @ads
+ez4q2.cn @ads
 analytics.f2b211.com @ads
 f8ejqxp.cn @ads
 z2.fakutownee.cn @ads
@@ -1538,6 +1576,7 @@ k6d.falang.net @ads
 api-ad-callback.falconnet.app @ads
 api-event.falconnet.app @ads
 config.ad.falconnet.app @ads
+faloge.com @ads
 kdewa111.familydoctor.com.cn @ads
 fancyapi.com @ads
 fancydsp.com @ads
@@ -1599,6 +1638,7 @@ t-flow.flyme.cn @ads
 cfgc.flysleep.cn @ads
 log-auth.flysleep.cn @ads
 upc.flysleep.cn @ads
+fm120.cn @ads
 tcdata.fnac.com @ads
 adv-sv-show.focus.cn @ads
 adv-sv-stat.focus.cn @ads
@@ -1627,6 +1667,7 @@ trace-v5.free-reels.com @ads
 fresh-kind.com @ads
 smetrics.frontline.com.cn @ads
 frp8r3le9c.com @ads
+fucnm.com @ads
 fugetech.com @ads
 adm.funshion.com @ads
 jobsfe.funshion.com @ads
@@ -1750,6 +1791,7 @@ channel-analysis-js.gmw.cn @ads
 gndrzx.cn @ads
 i1.go2yd.com @ads
 si1.go2yd.com @ads
+gocye.com @ads
 godloveme.cn @ads
 goforandroid.com @ads
 gojunkclean.cn @ads
@@ -1801,8 +1843,8 @@ csi.gstatic.com @ads
 gtags.net @ads
 pgdt.gtimg.cn @ads
 splashqqlive.gtimg.com @ads
-tui.gtimg.com @ads
 wa.gtimg.com @ads
+gtl-asia.com @ads
 rum-openway.guance.com @ads
 bd1.guancha.cn @ads
 bdjs.guangyuanol.cn @ads
@@ -1823,13 +1865,16 @@ gw7jpuouik.com @ads
 res.gwifi.com.cn @ads
 gwmrb.cn @ads
 gwrpceo.cn @ads
+gxdowell.cn @ads
 gxgbvmg.cn @ads
 gxhzv.cn @ads
 gz-data.com @ads
 gzcl999.com @ads
 gzpinda.com @ads
 gzqvd.cn @ads
+gztianfu.net @ads
 gzzkjdam.cn @ads
+h3806.cn @ads
 h45pmx1.cn @ads
 bm.h576.com @ads
 h57vpulpu.com @ads
@@ -1846,12 +1891,15 @@ mini.hao123.com @ads
 log.dc.cn.happyelements.com @ads
 hapying.com @ads
 hashnest.com @ads
+hbcbly.com @ads
 a.hbf23.cn @ads
 img1.hblds.com @ads
 ad.hbwxfwl.top @ads
 hbxhnqj.cn @ads
 hbzhenquan.cn @ads
 hcbmq.cn @ads
+hczzw.com @ads
+hdrhsy.cn @ads
 hechaocheng.cn @ads
 heheshield.com @ads
 heima8.com @ads
@@ -2027,6 +2075,7 @@ resource-cmp.hismarttv.com @ads
 unified-ter-na.hismarttv.com @ads
 upgrade-update.hismarttv.com @ads
 v2-api-channel-launcher.hismarttv.com @ads
+histar.com @ads
 stun.hitv.com @ads
 hivecn.cn @ads
 gentian-frd.hjapi.com @ads
@@ -2038,6 +2087,7 @@ live-api.hktvmall.com @ads
 hlstlyy.com @ads
 hly.com @ads
 ad.new.oe.hmgreat.com @ads
+hnliyin.com @ads
 hnltcw.com @ads
 online.hnoexpo.com @ads
 hnol.net @ads
@@ -2164,6 +2214,7 @@ statwup.huya.com @ads
 udblog.huya.com @ads
 va.huya.com @ads
 ylog.huya.com @ads
+hxgirl.cn @ads
 xuexi.hydcd.com @ads
 zuowen.hydcd.com @ads
 hypers.com @ads
@@ -2189,6 +2240,7 @@ goto.www.iciba.com @ads
 report.iciba.com @ads
 report2.iciba.com @ads
 ads.icloseli.cn @ads
+iconworkshop.cn @ads
 id6.me @ads
 idd1.com @ads
 idubwz.cn @ads
@@ -2261,6 +2313,7 @@ inping.com @ads
 libjs.inquirerjs.com @ads
 api-data-collection.insta360.cn @ads
 institution2.com @ads
+instreet.cn @ads
 cane.intel.cn @ads
 dogo.intel.cn @ads
 intely.cn @ads
@@ -2299,6 +2352,7 @@ subscription.iqiyi.com @ads
 t7z.cupid.iqiyi.com @ads
 tpa-hcdn.iqiyi.com @ads
 yuedu.iqiyi.com @ads
+irbazdid.com @ads
 trk.irco.com.cn @ads
 log.ireader.com @ads
 logv2.ireader.com @ads
@@ -2320,6 +2374,7 @@ stat.iteye.com @ads
 display.itmemo.cn @ads
 ad.itrwzs.cn @ads
 ityangstudy.cn @ads
+iulftx.com @ads
 ivqtrjt.cn @ads
 blog.ivup.cn @ads
 ad.iwhop.cn @ads
@@ -2388,6 +2443,7 @@ jiankongbao.com @ads
 tr.jianshu.com @ads
 udiab1.jianshu.com @ads
 jiaopei.com @ads
+jiedaibao.com @ads
 api.jietuhb.com @ads
 jiezoiq.cn @ads
 jiguang.cn @ads
@@ -2416,10 +2472,12 @@ ad.ah.jrgphq.cn @ads
 jrltdiu.cn @ads
 ad.jschina.com.cn @ads
 jsebmcv.cn @ads
+jshbbs.cn @ads
 jsing.net @ads
 jsmxkj.com @ads
 jspcdn.cn @ads
 fpb1.jsq886.com @ads
+jsxqhr.com @ads
 jszctech.com @ads
 app-analytics.jtexpress.com.cn @ads
 lm10111.jtrincc.cn @ads
@@ -2451,6 +2509,7 @@ res-ad.kajicam.com @ads
 res-ad-kr.kajicam.com @ads
 zjres-ad.kajicam.com @ads
 js.kalvinbg.cn @ads
+kandel.cn @ads
 smetrics.karcher.cn @ads
 kb894lngt.com @ads
 kbkb.bet @ads
@@ -2490,7 +2549,6 @@ knliylh.cn @ads
 ofkqiy.knowfashionstyle.com @ads
 knowsafe.com @ads
 koebpmhcce.com @ads
-kokojia.com @ads
 info.kollmorgen.cn @ads
 dpi.networkorder.komect.com @ads
 smetrics.kone.cn @ads
@@ -2531,9 +2589,11 @@ e.kuaishou.com @ads
 promotion-partner.kuaishou.com @ads
 wlog.kuaishou.com @ads
 open.kuaishouzt.com @ads
+kuaiyinren.cn @ads
 pv.kuaizhan.com @ads
 kuaizip.com @ads
 kuaizitech.com @ads
+kuangyuantrade.com @ads
 kuanxin.top @ads
 ads.service.kugou.com @ads
 adservice.kugou.com @ads
@@ -2586,8 +2646,6 @@ kuheju.com @ads
 kuk8.com @ads
 h1.kukuw.com @ads
 img.adnyg.com.w.kunlungr.com @ads
-log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com @ads
-log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com @ads
 qcloud-sg-datareceiver.kurogame.xyz @ads
 aki-gb-sdklog.kurogames.net @ads
 mp-gb-sdklog.kurogames.net @ads
@@ -2611,7 +2669,9 @@ go.eml.l-com.cn @ads
 arlanding.adobe.l-god.cn @ads
 data.adobe.l-god.cn @ads
 l3j3glzp6g.com @ads
+laiqukeji.com @ads
 lop.lamimi.cn @ads
+lamtinchina.com @ads
 brc.languageclass.cc @ads
 zq.lansedir.com @ads
 laomaotao.net @ads
@@ -2639,6 +2699,7 @@ jmacs-m.lazada.vn @ads
 msgacs-m.lazada.vn @ads
 cc.lbesec.com @ads
 lbprjdi.cn @ads
+lbsycw.com @ads
 lccfjszp.cn @ads
 ldhy.click @ads
 mnqlog.ldmnq.com @ads
@@ -2703,8 +2764,10 @@ lhippac.cn @ads
 ad.lhyghh.cn @ads
 ad.data.lianjia.com @ads
 dig.lianjia.com @ads
+lianka.cn @ads
 adimg.liba.com @ads
 track.libii.cn @ads
+lichaoliang.com @ads
 lidanzi.shop @ads
 liebaovip.com @ads
 log.liepin.com @ads
@@ -2732,6 +2795,7 @@ webanalytics.logitech.com.cn @ads
 webtarget.logitech.com.cn @ads
 webanalytics.logitechg.com.cn @ads
 webtarget.logitechg.com.cn @ads
+logoshejishi.com @ads
 lomark.cn @ads
 game.loveota.com @ads
 sdk.loveota.net @ads
@@ -2762,6 +2826,7 @@ usejj.makepolo.cn @ads
 adx.mala.cn @ads
 statis1.mama.cn @ads
 manage88.com @ads
+mangguo.info @ads
 mangomob.net @ads
 ads.manguoguo.com @ads
 adsapi.manhuaren.com @ads
@@ -2786,6 +2851,7 @@ mediation.goog @ads
 mediav.com @ads
 tr.email.medicalexpo.com @ads
 medproad.com @ads
+megatizer.com @ads
 meihu56.cn @ads
 eco-api.meiqia.com @ads
 corp.meitu.com @ads
@@ -2918,7 +2984,6 @@ adv.sec.miui.com @ads
 adv.sec.intl.miui.com @ads
 api.accelerator.intl.miui.com @ads
 api.aurogon.intl.miui.com @ads
-api.browser.intl.miui.com @ads
 api.brs.intl.miui.com @ads
 api.calendar.intl.miui.com @ads
 api.collect.data.intl.miui.com @ads
@@ -2931,7 +2996,6 @@ api.sec.intl.miui.com @ads
 api.setting.intl.miui.com @ads
 api.sms.intl.miui.com @ads
 app.miui.com @ads
-au.ff.avast.sec.miui.com @ads
 auth.be.sec.miui.com @ads
 authbe.sec.intl.miui.com @ads
 cc.sys.miui.com @ads
@@ -2960,7 +3024,6 @@ port.sec.miui.com @ads
 port.sec.intl.miui.com @ads
 privacy.miui.com @ads
 r.browser.miui.com @ads
-r.sg.sec.miui.com @ads
 security.browser.miui.com @ads
 tracking.miui.com @ads
 tracking.eu.miui.com @ads
@@ -2971,6 +3034,7 @@ mjmobi.com @ads
 trace.mjyx.com @ads
 mk0d5qbdj.com @ads
 emjs.mkzhan.com @ads
+mlkbjce.com @ads
 da.mmarket.com @ads
 mmftdt.com @ads
 mmkkiivv.com @ads
@@ -3151,7 +3215,6 @@ analytics.ooofoo.com @ads
 oozushirp.com @ads
 openinstall.io @ads
 statistic.openlabelplus.com @ads
-ums-telemetry.oppoer.me @ads
 adsfs.oppomobile.com @ads
 httpdns.ocloud.oppomobile.com @ads
 httpdns.push.oppomobile.com @ads
@@ -3377,6 +3440,7 @@ appsupport.qq.com @ads
 beacon.qq.com @ads
 beacon.cdn.qq.com @ads
 beaconcdn.qq.com @ads
+bkcommdata.v.qq.com @ads
 browsertdidticket.m.qq.com @ads
 bsrv.qq.com @ads
 btrace.qq.com @ads
@@ -3406,7 +3470,6 @@ info.3g.qq.com @ads
 iwan-s.video.qq.com @ads
 jpush.html5.qq.com @ads
 kde.qq.com @ads
-kuaibao.qq.com @ads
 l.qq.com @ads
 lcsdk.3g.qq.com @ads
 lives.l.ott.video.qq.com @ads
@@ -3432,7 +3495,6 @@ mw.app.qq.com @ads
 oimsgad.qq.com @ads
 omgid.qq.com @ads
 omgmta1.qq.com @ads
-openapi.guanjia.qq.com @ads
 oss.weread.qq.com @ads
 oth.str.mdt.qq.com @ads
 p.store.qq.com @ads
@@ -3442,7 +3504,6 @@ p2pupgrade.gamedl.qq.com @ads
 pcm-img.zhls.qq.com @ads
 pingjs.qq.com @ads
 pingma.qq.com @ads
-pingmid.qq.com @ads
 pingtas.qq.com @ads
 pmir.3g.qq.com @ads
 pms.mb.qq.com @ads
@@ -3459,7 +3520,6 @@ report.imtt.qq.com @ads
 report.kg.qq.com @ads
 report.nfa.qq.com @ads
 report.qqweb.qq.com @ads
-report.syzs.qq.com @ads
 report.trade.weixin.qq.com @ads
 report.tv.kohesport.qq.com @ads
 rh.qq.com @ads
@@ -3587,7 +3647,6 @@ v96-reading-ad.qznovelvod.com @ads
 tc.qzwxrtyk.com @ads
 rabuagc.cn @ads
 luaqxb.rainso.com @ads
-rawchat.cn @ads
 eventv1.leidong.rayenergytech.com @ads
 rayjump.com @ads
 bespoke-analytics.razerapi.com @ads
@@ -3608,6 +3667,7 @@ relish.com.cn @ads
 www2.info.renesas.cn @ads
 ebp.renren.com @ads
 jebe.renren.com @ads
+renwoxingcap.cn @ads
 renzhen8.cn @ads
 api.revenuads.com @ads
 info.revvity.cn @ads
@@ -3644,15 +3704,14 @@ rxys.cn @ads
 ryd626moj.com @ads
 rywnvzd.cn @ads
 s0p6s02x28.com @ads
+s11.cn @ads
 s1gr2198h.com @ads
 404.safedog.cn @ads
 saitef.cn @ads
 smetrics.samsung.com.cn @ads
 analytics-api.samsunghealthcn.com @ads
-biz4.sandai.net @ads
 biz5.sandai.net @ads
 com.down.sandai.net @ads
-dlresctrl.phub.sandai.net @ads
 etl-xlmc-ssl.sandai.net @ads
 etl.xlmc.sandai.net @ads
 game3.down.sandai.net @ads
@@ -3664,10 +3723,7 @@ hub5pnc.sandai.net @ads
 hub5u.sandai.net @ads
 hubstat.sandai.net @ads
 idx.m.hub.sandai.net @ads
-ipbase.phub.sandai.net @ads
-master.wap.dphub.sandai.net @ads
 mcfg.sandai.net @ads
-pubstat.sandai.net @ads
 images.edm.sangfor.cn @ads
 active.sangfor.com @ads
 sanghuangvip.com @ads
@@ -3721,6 +3777,7 @@ ad.shobo.cn @ads
 shoppkk.com @ads
 ads-shopping.shouqianba.com @ads
 colllog.shrkar.com @ads
+shrobotics.cn @ads
 shuiguo.com @ads
 umini.shujupie.com @ads
 ad.shunchangzhixing.com @ads
@@ -3770,7 +3827,6 @@ d9.sina.com.cn @ads
 dcads.sina.com.cn @ads
 dmp.sina.com.cn @ads
 emarketing.sina.com.cn @ads
-int.dpool.sina.com.cn @ads
 log.mix.sina.com.cn @ads
 matwbp.iask.sina.com.cn @ads
 mg.games.sina.com.cn @ads
@@ -3798,6 +3854,7 @@ static-us-img.skywork.ai @ads
 analytics.skywt.cn @ads
 fpa-events.slate.com @ads
 track.slideshare.net @ads
+sm-tc.cn @ads
 c.sm.cn @ads
 hc-ssp.sm.cn @ads
 huichuan.sm.cn @ads
@@ -4009,6 +4066,7 @@ adashx4sg.ut.taobao.com @ads
 adashx4yt.m.taobao.com @ads
 adashxgc.ut.taobao.com @ads
 ae-alimelog.taobao.com @ads
+agoodm.m.taobao.com @ads
 ai.taobao.com @ads
 ai.m.taobao.com @ads
 alimelog.taobao.com @ads
@@ -4136,6 +4194,7 @@ thinkingdata.cn @ads
 ad.thinkmedia.cn @ads
 trk.thomas-pump.cn @ads
 trail.thomsonreuters.cn @ads
+ad.thsi.cn @ads
 tracking.mail.ti.com.cn @ads
 tianjimedia.com @ads
 tianmidian.com @ads
@@ -4143,6 +4202,8 @@ tianmu.mobi @ads
 ip.tianqiapi.com @ads
 datas.tianqistatic.com @ads
 yptqys.tianqistatic.com @ads
+tiantiansoft.com @ads
+tiexing.com @ads
 smetrics.tiffany.cn @ads
 stats.tiffany.cn @ads
 log31-normal-no1a.tiktokv.eu @ads
@@ -4314,8 +4375,10 @@ ultrapay.net @ads
 umeng.com @ads
 gf.umenglog.com @ads
 analytics.umetrip.com @ads
+unionli.com @ads
 unionsy.com @ads
 cdp.cloud.unity.cn @ads
+metrics2.unity.cn @ads
 ads.unitychina.cn @ads
 cdn.iads.unitychina.cn @ads
 unityads.unitychina.cn @ads
@@ -4362,7 +4425,6 @@ ads.v3mh.com @ads
 www.v61.com @ads
 v84tz11w7.com @ads
 va3yq7si6w.com @ads
-vaeth.cn @ads
 vamaker.com @ads
 collect.vans.com.cn @ads
 sea-log-rcv.vansound.com @ads
@@ -4649,6 +4711,7 @@ vpsgu.cn @ads
 p.vq6nsu.cn @ads
 vrbrothers.com @ads
 vrr.name @ads
+vsnoon.com @ads
 vujzkkz.cn @ads
 vungle.cn @ads
 bu1.vvvdj.com @ads
@@ -4860,7 +4923,6 @@ id-miuilog.sms.intl.xiaomi.com @ads
 image.cdn.pandora.xiaomi.com @ads
 in-miuilog.sms.intl.xiaomi.com @ads
 mibi.xiaomi.com @ads
-milink.pandora.xiaomi.com @ads
 misc.pandora.xiaomi.com @ads
 notice.game.xiaomi.com @ads
 o2o.api.xiaomi.com @ads
@@ -5047,7 +5109,6 @@ yinghuadongman.hl.cn @ads
 yingkebao.top @ads
 data-track.yingxiong.com @ads
 data-track-global.yingxiong.com @ads
-yingyankantu.com @ads
 log.yinshantech.cn @ads
 analytics.yinxiang.com @ads
 yiqifa.com @ads
