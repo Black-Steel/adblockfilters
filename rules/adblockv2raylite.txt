@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261208165238
-# Last modified: 2026/12/08 16:52:38
-# Blocked domains: 5396
+# Version: 20261209093034
+# Last modified: 2026/12/09 09:30:34
+# Blocked domains: 5409
 #
 kwflvcdn.000dn.com @ads
 img.0279.net @ads
@@ -513,6 +513,7 @@ dsp.ali213.net @ads
 jpay.aliapp.com @ads
 cdn.ynuf.aliapp.org @ads
 umdc.aliapp.org @ads
+us.ynuf.aliapp.org @ads
 abtest.alibaba.com @ads
 adashx.ut.alibaba.com @ads
 aplus.alibaba.com @ads
@@ -971,6 +972,7 @@ bvmlt.top @ads
 ad.bwton.com @ads
 adimage.bwton.com @ads
 dlogs.bwton.com @ads
+matomo.bybanking.com @ads
 byscy.cn @ads
 dm.bytedance.com @ads
 mssdk.bytedance.com @ads
@@ -1651,6 +1653,7 @@ smetrics.ford.com @ads
 smetrics.sandbox.ford.com @ads
 forestseasons.com.cn @ads
 fotao9.com @ads
+ad.foxitreader.cn @ads
 frontier100-toutiao-lf.fqnovel.com @ads
 log0-applog-lf.fqnovel.com @ads
 log3-applog-lf.fqnovel.com @ads
@@ -1882,6 +1885,7 @@ h7ima6w5k.com @ads
 images.newsletter.hach.com.cn @ads
 hacker.com.cn @ads
 haejkmm.cn @ads
+countly-rel-usa.haimacloud.com @ads
 go.hangzhou.com.cn @ads
 hanlanad.com @ads
 s1.hanlinzhijia.com @ads
@@ -1901,6 +1905,7 @@ hcbmq.cn @ads
 hczzw.com @ads
 hdrhsy.cn @ads
 hechaocheng.cn @ads
+ad.hefei.cc @ads
 heheshield.com @ads
 heima8.com @ads
 fingerprint-upload.hellobike.com @ads
@@ -2712,6 +2717,7 @@ ld-analytics.ldycdn.com @ads
 banana.le.com @ads
 cherry.le.com @ads
 stat.le.com @ads
+ld-analytics.leadongcdn.com @ads
 ledger-nano.com @ads
 ledger.net.cn @ads
 ads-api-o.api.leiniao.com @ads
@@ -2841,6 +2847,7 @@ mathtype.cn @ads
 metrics.mathworks.cn @ads
 smetrics.mathworks.cn @ads
 mm.maxthon.cn @ads
+mazarine-ap.com @ads
 mbai.cn @ads
 mbaobao.com @ads
 bidder.mdspinc.com @ads
@@ -2851,6 +2858,7 @@ mediation.goog @ads
 mediav.com @ads
 tr.email.medicalexpo.com @ads
 medproad.com @ads
+megajoy.com @ads
 megatizer.com @ads
 meihu56.cn @ads
 eco-api.meiqia.com @ads
@@ -2925,6 +2933,7 @@ es.tv.global.mi.com @ads
 fr.tv.global.mi.com @ads
 gb.tv.global.mi.com @ads
 gr.tv.global.mi.com @ads
+h5.tv.mi.com @ads
 hk.tv.global.mi.com @ads
 hr.tv.global.mi.com @ads
 hu.tv.global.mi.com @ads
@@ -2957,6 +2966,7 @@ micro-xdb.com @ads
 microad-cn.com @ads
 stat.microvirt.com @ads
 pylon.micstatic.com @ads
+ld-analytics.micyjz.com @ads
 track.midway.run @ads
 app.log.nf.migu.cn @ads
 uem.migu.cn @ads
@@ -2973,6 +2983,7 @@ log-upload-eur.mihoyo.com @ads
 log-upload-os.mihoyo.com @ads
 reksaidnslog.security.mihoyo.com @ads
 trk.miltonroy.com.cn @ads
+ad.mingruidata.com @ads
 mintegral.com @ads
 insight.mintel.com @ads
 wm.mipcdn.com @ads
@@ -3201,7 +3212,6 @@ oj95rctd5.com @ads
 ojg8sflgl.com @ads
 analytics.okorder.com @ads
 oldulgk.cn @ads
-www.omega-performance.com.cn @ads
 oneapm.com @ads
 onelnk.com @ads
 click.oneplus.cn @ads
@@ -3220,6 +3230,7 @@ httpdns.ocloud.oppomobile.com @ads
 httpdns.push.oppomobile.com @ads
 optimix.asia @ads
 oqyiapj.cn @ads
+orcaslicer.cn @ads
 visit.oschina.net @ads
 ad.otomedream.com @ads
 cp.oupeng.com @ads
@@ -3450,6 +3461,7 @@ c.gj.qq.com @ads
 cc.map.qq.com @ads
 cfg.imtt.qq.com @ads
 commdata.v.qq.com @ads
+data.qq.com @ads
 dmplog.qq.com @ads
 dnet.mb.qq.com @ads
 dns.weixin.qq.com @ads
@@ -3637,6 +3649,7 @@ v5-se-yz-reading-ad.qznovelvod.com @ads
 v5-se-zjnbtc-reading-ad.qznovelvod.com @ads
 v5-se2-bjtc-reading-ad.qznovelvod.com @ads
 v5-se2-gddgtc-reading-ad.qznovelvod.com @ads
+v6-daily-reading-ad.qznovelvod.com @ads
 v6-reading-ad.qznovelvod.com @ads
 v9-reading-ad.qznovelvod.com @ads
 v95-aw-reading-ad.qznovelvod.com @ads
@@ -3671,6 +3684,7 @@ renwoxingcap.cn @ads
 renzhen8.cn @ads
 api.revenuads.com @ads
 info.revvity.cn @ads
+info.revvity.com.cn @ads
 track.msadcenter.rfjq.com @ads
 richh.cn @ads
 ad.richmob.cn @ads
@@ -3848,6 +3862,7 @@ mail.siom.ac.cn @ads
 sirsplajp.com @ads
 analytics.sixt.cn @ads
 1.sj33.net @ads
+sjds.net @ads
 sjoy7rq.cn @ads
 ads.skktec.com @ads
 static-us-img.skywork.ai @ads
@@ -3886,7 +3901,6 @@ smetrics.future.smart.com @ads
 sms.info.smart.com @ads
 smucdn.com @ads
 errortracking.snapp.site @ads
-ad.snappea.com @ads
 sensors.snappea.com @ads
 misc.api.snaptube.app @ads
 sensors.snaptube.app @ads
@@ -3907,6 +3921,7 @@ mon.snssdk.com @ads
 mssdk.snssdk.com @ads
 open.snssdk.com @ads
 pangolin.snssdk.com @ads
+pc-mon.snssdk.com @ads
 sdfp.snssdk.com @ads
 stream.snssdk.com @ads
 tbm.snssdk.com @ads
@@ -4162,9 +4177,7 @@ mstat.tpns.sh.tencent.com @ads
 sensors.cloud.tencent.com @ads
 stat.tpns.tencent.com @ads
 stat.tpns.gz2.tencent.com @ads
-stat.tpns.hk.tencent.com @ads
 stat.tpns.sgp.tencent.com @ads
-stat.tpns.sh.tencent.com @ads
 tpstelemetry.tencent.com @ads
 tencentapigw.com @ads
 gz.apigw.tencentcs.com @ads
@@ -4287,6 +4300,8 @@ truly7-rerum96.cfd @ads
 truly8-alias34.cfd @ads
 truly8-explicabo4.cfd @ads
 truly9-blanditiis50.cfd @ads
+truly9-est42.cfd @ads
+truly9-id80.cfd @ads
 truly9-ut41.cfd @ads
 trustutn.org @ads
 ts166.net @ads
@@ -4430,7 +4445,6 @@ collect.vans.com.cn @ads
 sea-log-rcv.vansound.com @ads
 tc.vbnmhjlp.com @ads
 log.vcgame.cn @ads
-analytiikka.verkkouutiset.fi @ads
 g.analytics.versa-ai.com @ads
 vhgu5ivtew.com @ads
 web.m182.vhostgo.com @ads
@@ -4453,6 +4467,7 @@ smetrics.visitsingapore.com.cn @ads
 adlog.vivo.com @ads
 ads-api.vivo.com @ads
 bhwkju.vivo.com @ads
+data-es.vivo.com @ads
 adlog.vivo.com.cn @ads
 adreq.vivo.com.cn @ads
 ads-marketing-vivofs.vivo.com.cn @ads
@@ -4629,6 +4644,7 @@ mx-vcode-or.vivoglobal.com @ads
 onrt-stsdk.vivoglobal.com @ads
 ru-album-api.vivoglobal.com @ads
 ru-analyzer-appstore.vivoglobal.com @ads
+ru-api-stsdk.vivoglobal.com @ads
 ru-commonitor-stsdk.vivoglobal.com @ads
 ru-comonrt-stsdk.vivoglobal.com @ads
 ru-comort-stsdk.vivoglobal.com @ads
@@ -5060,6 +5076,7 @@ xy-ad.cname.xyniubi.com @ads
 a.xywy.com @ads
 bdmjs.xywy.com @ads
 hao123.xywy.com @ads
+xznkjzx.cn @ads
 xzswn87hm.com @ads
 bmjs.xzw.com @ads
 y0764.cn @ads
@@ -5070,6 +5087,7 @@ yahekby.cn @ads
 advertising.yahoo.com @ads
 yahoo.com.cn @ads
 adtech.yahooinc.com @ads
+cmta.yangkeduo.com @ads
 ta.yangkeduo.com @ads
 img.yangshengtang123.com @ads
 ca.yangshengtv.com @ads
@@ -5091,7 +5109,6 @@ daima.yggk.net @ads
 ygwdai.cn @ads
 yhbsk.cn @ads
 yhcu.cn @ads
-yhdm.hl.cn @ads
 yhz18.com @ads
 ad.yicai.com @ads
 analytics.yicai.com @ads
@@ -5105,8 +5122,6 @@ yijfdsu.cn @ads
 yijifen.com @ads
 yijirecovery.com @ads
 fg.yilianqing.com @ads
-yinghuadongman.hl.cn @ads
-yingkebao.top @ads
 data-track.yingxiong.com @ads
 data-track-global.yingxiong.com @ads
 log.yinshantech.cn @ads
@@ -5305,11 +5320,9 @@ ads3-normal-xh.zijieapi.com @ads
 ads5-normal.zijieapi.com @ads
 ads5-normal-hj.zijieapi.com @ads
 ads5-normal-hl.zijieapi.com @ads
-ads5-normal-jj.zijieapi.com @ads
 ads5-normal-lf.zijieapi.com @ads
 ads5-normal-lq.zijieapi.com @ads
 ads5-normal-xh.zijieapi.com @ads
-ads5-normal-zjg.zijieapi.com @ads
 applog.zijieapi.com @ads
 feedback-c.zijieapi.com @ads
 gecko3-lf.zijieapi.com @ads
