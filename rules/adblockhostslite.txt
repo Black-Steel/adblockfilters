@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261214135834
-# Last modified: 2026/12/14 13:58:34
-# Blocked domains: 5377
+# Version: 20261215121138
+# Last modified: 2026/12/15 12:11:38
+# Blocked domains: 5424
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -132,7 +132,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	1o057bolbb.com
 0.0.0.0	d1.1ppt.com
 0.0.0.0	1rtb.com
-0.0.0.0	1rtb.net
 0.0.0.0	1s8zfj6p4.com
 0.0.0.0	1tlm.cn
 0.0.0.0	1tvg524vih.com
@@ -143,7 +142,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	2144.com
 0.0.0.0	ssp.21ic.com
 0.0.0.0	tj.21ic.com
-0.0.0.0	2345.cn
 0.0.0.0	2345.com
 0.0.0.0	25662zubo23739.com
 0.0.0.0	258zw.com
@@ -172,7 +170,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.life.360.cn
 0.0.0.0	agt.p.360.cn
 0.0.0.0	aicleaner.shouji.360.cn
-0.0.0.0	c.mse.360.cn
 0.0.0.0	c.sayhi.360.cn
 0.0.0.0	care.help.360.cn
 0.0.0.0	commercial.shouji.360.cn
@@ -183,7 +180,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	msch.f.360.cn
 0.0.0.0	msoftdl.360.cn
 0.0.0.0	mvconf.f.360.cn
-0.0.0.0	openbox.mobilem.360.cn
 0.0.0.0	papi.look.360.cn
 0.0.0.0	pscan.f.360.cn
 0.0.0.0	pub.se.360.cn
@@ -217,9 +213,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	adx.36kr.com
 0.0.0.0	ad.2ocx.60.37.cn
 0.0.0.0	mail1.371.net
-0.0.0.0	37cs.com
 0.0.0.0	37rk0rihje.com
-0.0.0.0	37wan.com
 0.0.0.0	abody.39.net
 0.0.0.0	d-test.39.net
 0.0.0.0	thetestpage.39.net
@@ -375,7 +369,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	96382zubo66756.com
 0.0.0.0	9800.com
 0.0.0.0	whfpbc.99.com.cn
-0.0.0.0	9991.com
 0.0.0.0	a1.99933.cn
 0.0.0.0	a1.99966.cn
 0.0.0.0	9ep0z3su1e.com
@@ -417,6 +410,8 @@ ff02::3	ip6-allhosts
 0.0.0.0	xadsmartget.adgain.cn
 0.0.0.0	adhdsb.cn
 0.0.0.0	sdk.adhuanxiao.com
+0.0.0.0	adidas-gazelle.fr
+0.0.0.0	adidas-spezial.at
 0.0.0.0	sa.adidas.cn
 0.0.0.0	adinall.com
 0.0.0.0	adintl.cn
@@ -462,15 +457,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.afirstsoft.cn
 0.0.0.0	app.aflink.com
 0.0.0.0	data-reporting.agora.io
-0.0.0.0	logservice.agora.io
 0.0.0.0	logservice-oversea.agora.io
-0.0.0.0	logservice-rtm.agora.io
 0.0.0.0	report-america.agora.io
 0.0.0.0	report-america2.agora.io
 0.0.0.0	report-asia.agora.io
 0.0.0.0	report-edge.agora.io
 0.0.0.0	report-europe.agora.io
-0.0.0.0	report-europe2.agora.io
 0.0.0.0	report-north-america.agora.io
 0.0.0.0	report-oversea.agora.io
 0.0.0.0	report-oversea2.agora.io
@@ -484,7 +476,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	statscollector-1-south-america.agora.io
 0.0.0.0	statscollector-2-europe.agora.io
 0.0.0.0	statscollector-2-oversea.agora.io
-0.0.0.0	webcollector-rtm.agora.io
 0.0.0.0	ahov1.top
 0.0.0.0	ahui123.cn
 0.0.0.0	ahzxy.com
@@ -649,10 +640,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	analysys.cn
 0.0.0.0	analytics-api-external-alb-222534322.cn-north-1.elb.amazonaws.com.cn
 0.0.0.0	andayiyuan.com
+0.0.0.0	anhaengershopstore.shop
 0.0.0.0	api.antibanads.com
 0.0.0.0	bu.antutu.net
 0.0.0.0	srtj.antutu.net
 0.0.0.0	yanjiapi.antutu.net
+0.0.0.0	anycubicworld.shop
 0.0.0.0	anysdk.com
 0.0.0.0	aoqinglv.cn
 0.0.0.0	wxhawk.aoscdn.com
@@ -683,12 +676,10 @@ ff02::3	ip6-allhosts
 0.0.0.0	tr.email.archiexpo.com
 0.0.0.0	a.armystar.com
 0.0.0.0	trk.arozone.cn
-0.0.0.0	arpun.com
 0.0.0.0	aspwg.cn
 0.0.0.0	atessera.buzz
 0.0.0.0	aiseet.aa.atianqi.com
 0.0.0.0	atpanel.com
-0.0.0.0	attribuly.com
 0.0.0.0	auroramerchs.shop
 0.0.0.0	somni.aussiespecialist.cn
 0.0.0.0	omni.australia.cn
@@ -736,6 +727,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tjinit-event.babybus.com
 0.0.0.0	tjinit-global-register.babybus.com
 0.0.0.0	qmlog.baertt.com
+0.0.0.0	bagatellevogue.shop
 0.0.0.0	events.baicizhan.com
 0.0.0.0	a.baidinet.com
 0.0.0.0	union.baidu.cn
@@ -892,6 +884,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a.baomihua.com
 0.0.0.0	djs.baomihua.com
 0.0.0.0	resource.baomihua.com
+0.0.0.0	bapefr.fr
 0.0.0.0	bartender.cc
 0.0.0.0	baycode.cn
 0.0.0.0	bbbazlp.cn
@@ -899,7 +892,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	event.bblmw.com
 0.0.0.0	perf.bblmw.com
 0.0.0.0	baiducom.bj.bcebos.com
-0.0.0.0	bjh-pixel.cdn.bcebos.com
 0.0.0.0	dingbu.bj.bcebos.com
 0.0.0.0	fc-feed.cdn.bcebos.com
 0.0.0.0	gg88.bj.bcebos.com
@@ -926,9 +918,11 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad1.beareyes.com.cn
 0.0.0.0	smetrics.beatsbydre.com
 0.0.0.0	smetrics.beatsbydre.com.cn
+0.0.0.0	becksondergaardstore.shop
 0.0.0.0	beizi.biz
 0.0.0.0	smetrics.benefitcosmetics.com.cn
 0.0.0.0	benyuanbaina.com
+0.0.0.0	berriesandcoshop.shop
 0.0.0.0	ads.bestads.com
 0.0.0.0	betylife.com
 0.0.0.0	beyondcompare.cc
@@ -968,6 +962,8 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.bluexad.ai
 0.0.0.0	bncqucpia.com
 0.0.0.0	smetrics.boehringer-ingelheim.cn
+0.0.0.0	bohemisoulhq.shop
+0.0.0.0	bohemisoulwear.shop
 0.0.0.0	click.bokecc.com
 0.0.0.0	p.bokecc.com
 0.0.0.0	bootcss.com
@@ -980,11 +976,15 @@ ff02::3	ip6-allhosts
 0.0.0.0	s.btime.com
 0.0.0.0	btyou.com
 0.0.0.0	bid.buluken.com
+0.0.0.0	buyalwansolar.shop
+0.0.0.0	buyjavacoffee.shop
+0.0.0.0	buylatwadziara.shop
 0.0.0.0	bvmlt.top
 0.0.0.0	ad.bwton.com
 0.0.0.0	adimage.bwton.com
 0.0.0.0	dlogs.bwton.com
 0.0.0.0	analytics1.bybanking.com
+0.0.0.0	opentelemetry.izzi1m3i.bybanking.com
 0.0.0.0	byscy.cn
 0.0.0.0	dm.bytedance.com
 0.0.0.0	mssdk.bytedance.com
@@ -1051,6 +1051,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ads.adagent.chacha.com
 0.0.0.0	metrics.chacha.com
 0.0.0.0	tracking.chacha.com
+0.0.0.0	champion.co.at
 0.0.0.0	chance-ad.com
 0.0.0.0	chanet.com.cn
 0.0.0.0	changyi21.cn
@@ -1167,31 +1168,28 @@ ff02::3	ip6-allhosts
 0.0.0.0	moa-upload-online-in.coloros.com
 0.0.0.0	smartcard.apps.coloros.com
 0.0.0.0	iadsdk.apple.com.akadns.net
-0.0.0.0	wangsu-smetrics.redhat.com.edgekey.net
 0.0.0.0	trk.compair.com.cn
 0.0.0.0	strack.concur.cn
 0.0.0.0	track.concur.cn
 0.0.0.0	cu-cn-north00001.gala.convection.cn
 0.0.0.0	cu-cn-north00002.gala.convection.cn
+0.0.0.0	conversefemmes.fr
 0.0.0.0	coocaatv.com
 0.0.0.0	analytics.coodesker.com
 0.0.0.0	12.cookcai.com
 0.0.0.0	detaillog-global.coolacloud.com
 0.0.0.0	detaillog-global-dual.coolacloud.com
 0.0.0.0	logreport-global-dual.coolacloud.com
-0.0.0.0	weblogger-wss.coolacloud.com
 0.0.0.0	wslog-global-dual.coolacloud.com
 0.0.0.0	detaillog-global-dual.coolbcloud.com
 0.0.0.0	logreport-global-dual.coolbcloud.com
 0.0.0.0	detaillog-global-dual.coolccloud.com
 0.0.0.0	logreport-global-dual.coolccloud.com
-0.0.0.0	weblogger-wss.coolccloud.com
 0.0.0.0	wslog-global-dual.coolccloud.com
 0.0.0.0	logreport-global-dual.coolfcloud.com
 0.0.0.0	wslog-global-dual.coolfcloud.com
 0.0.0.0	detaillog-global-dual.coolgcloud.com
 0.0.0.0	logreport-global-dual.coolgcloud.com
-0.0.0.0	weblogger-wss.coolgcloud.com
 0.0.0.0	detaillog-global-dual.coolhcloud.com
 0.0.0.0	logreport-global-dual.coolhcloud.com
 0.0.0.0	wslog-global-dual.coolhcloud.com
@@ -1211,6 +1209,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	crashlyticsreports-pa.googleapis.com
 0.0.0.0	crf999.cn
 0.0.0.0	crobotb.com
+0.0.0.0	crustbikesco.shop
 0.0.0.0	gg.cs090.com
 0.0.0.0	csaimall.com
 0.0.0.0	csbew.com
@@ -1255,6 +1254,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	t.dangdang.com
 0.0.0.0	dao-as.top
 0.0.0.0	daoyoudao.com
+0.0.0.0	darahome.shop
 0.0.0.0	daraz.com
 0.0.0.0	net.daraz.lk
 0.0.0.0	net.daraz.pk
@@ -1383,6 +1383,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	v5-se-sjy-daily-reading-ad.dizgslb.com
 0.0.0.0	djfsml.com
 0.0.0.0	statistical-report.djiservice.org
+0.0.0.0	dknys.com.pl
 0.0.0.0	dlslw.com
 0.0.0.0	dmrtb.com
 0.0.0.0	dmyzf4op0.com
@@ -1395,16 +1396,13 @@ ff02::3	ip6-allhosts
 0.0.0.0	collect-sg.moomoobull.com.eo.dnse2.com
 0.0.0.0	collect.moomoobull.com.eo.dnse2.com
 0.0.0.0	posthog.casinoplus.top.eo.dnse3.com
-0.0.0.0	7zip.top.pages.dnsoe4.com
 0.0.0.0	freeotp.cn.pages.dnsoe4.com
 0.0.0.0	nanazip.cn.pages.dnsoe4.com
-0.0.0.0	autohotkey.top.pages.dnsoe5.com
 0.0.0.0	v1-feed-ad.ap4r.com.cdn.dnsv1.com
 0.0.0.0	dnyzbp.cn
 0.0.0.0	do-global.com
 0.0.0.0	stat.doc88.com
 0.0.0.0	zx.docin.com
-0.0.0.0	doglobal.net
 0.0.0.0	ads.doit.com.cn
 0.0.0.0	activation.dolphin-browser.com
 0.0.0.0	dolphinpaper.com
@@ -1541,6 +1539,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	app-monitor.ele.me
 0.0.0.0	client-api.ele.me
 0.0.0.0	grand.ele.me
+0.0.0.0	advert-server.elecfans.com
 0.0.0.0	smetrics.element14.cn
 0.0.0.0	target.element14.cn
 0.0.0.0	metrics.ellechina.com
@@ -1553,6 +1552,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	brc.englishtimes.cc
 0.0.0.0	eap.enorth.com.cn
 0.0.0.0	eap.big5.enorth.com.cn
+0.0.0.0	enriquetomasshop.shop
 0.0.0.0	js.entm.top
 0.0.0.0	eoyqzzk.cn
 0.0.0.0	epaes.com.cn
@@ -1566,7 +1566,9 @@ ff02::3	ip6-allhosts
 0.0.0.0	zhwnlapi.etouch.cn
 0.0.0.0	etwun.com
 0.0.0.0	euroasia-p.com
+0.0.0.0	evamatshq.shop
 0.0.0.0	api.eventbus.me
+0.0.0.0	evoqueebikeshop.shop
 0.0.0.0	evzxcry.bond
 0.0.0.0	duologinsupersdk.ewan.cn
 0.0.0.0	a.exam58.com
@@ -1599,6 +1601,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.fanxingnet.cn
 0.0.0.0	fanyi-youdao.com.cn
 0.0.0.0	fanyi100.com.cn
+0.0.0.0	fanzhuang.net.cn
 0.0.0.0	telemetry.farfetch.net.cn
 0.0.0.0	fastapi.net
 0.0.0.0	matomo.fatda.cn
@@ -1607,6 +1610,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	dsp.fcbox.com
 0.0.0.0	hugelog.fcbox.com
 0.0.0.0	fdhvczd.cn
+0.0.0.0	feet-clasp.shop
 0.0.0.0	1.feihua.com
 0.0.0.0	wmeng.feihuadns.com
 0.0.0.0	feitian001.com
@@ -1626,6 +1630,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	stat.fengniao.com
 0.0.0.0	fengyixin.com
 0.0.0.0	fenxi.com
+0.0.0.0	ferlafamilybikesshop.shop
 0.0.0.0	img.ferlie.net
 0.0.0.0	ks.ferlytc.com
 0.0.0.0	21.fh21static.com
@@ -1725,6 +1730,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	gaoshouyou.com
 0.0.0.0	images8.gaotie.cn
 0.0.0.0	trk.gardnerdenver.com.cn
+0.0.0.0	gattafab.shop
 0.0.0.0	gcbflvx.cn
 0.0.0.0	a.gdfsnt.com
 0.0.0.0	gdtimg.com
@@ -1733,8 +1739,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	image.gentags.com
 0.0.0.0	code.geonamebase.com
 0.0.0.0	gepush.com
+0.0.0.0	getebikeshop.shop
+0.0.0.0	getsolarscooters.shop
+0.0.0.0	getsolarwarehousesa.shop
 0.0.0.0	getui.cn
 0.0.0.0	getui.com
+0.0.0.0	getwallart.shop
 0.0.0.0	biz.gexing.com
 0.0.0.0	ggmm777.com
 0.0.0.0	ghsnhjk.cn
@@ -1771,6 +1781,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	time.video.ptqy.gitv.tv
 0.0.0.0	50m.gkcyc.com
 0.0.0.0	gl0r6d2uyy.com
+0.0.0.0	glassybabyofficial.shop
 0.0.0.0	media.globalsign.com
 0.0.0.0	seal.globalsign.com
 0.0.0.0	africa.edm.globalsources.com
@@ -1907,6 +1918,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	log.dc.cn.happyelements.com
 0.0.0.0	hapying.com
 0.0.0.0	hashnest.com
+0.0.0.0	havaianasfr.fr
 0.0.0.0	hbcbly.com
 0.0.0.0	a.hbf23.cn
 0.0.0.0	img1.hblds.com
@@ -1964,12 +1976,14 @@ ff02::3	ip6-allhosts
 0.0.0.0	dc-dragate-cn.heytapmobi.com
 0.0.0.0	dcc-awareness-cn.heytapmobi.com
 0.0.0.0	dcintl.push.heytapmobi.com
+0.0.0.0	device-ups.push.heytapmobi.com
 0.0.0.0	dragate-cn.dc.heytapmobi.com
 0.0.0.0	dragate-in.dc.heytapmobi.com
 0.0.0.0	dragate-sg.dc.heytapmobi.com
 0.0.0.0	epoch-id.cdo.heytapmobi.com
 0.0.0.0	httpdns.ocloud.heytapmobi.com
 0.0.0.0	i-sg01a.ocloud.heytapmobi.com
+0.0.0.0	iot-earbuds-cn.heytapmobi.com
 0.0.0.0	mdp-usertrace-cn.heytapmobi.com
 0.0.0.0	obus-cn.dc.heytapmobi.com
 0.0.0.0	obus-conf-cn.heytapmobi.com
@@ -2201,6 +2215,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	udblog.huya.com
 0.0.0.0	va.huya.com
 0.0.0.0	ylog.huya.com
+0.0.0.0	huzarodesign.shop
 0.0.0.0	hxgirl.cn
 0.0.0.0	xuexi.hydcd.com
 0.0.0.0	zuowen.hydcd.com
@@ -2439,6 +2454,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	jihehuaban.com.cn
 0.0.0.0	ad.open.api.jihuoniao.com
 0.0.0.0	target.ads.jihuoniao.com
+0.0.0.0	jinbeideutschland.shop
 0.0.0.0	wuliao.jingyanben.com
 0.0.0.0	adx-api.jinmo.tech
 0.0.0.0	www.jipinyouwu.com
@@ -2725,6 +2741,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uss-pid.lenovomm.com
 0.0.0.0	hyl-zh.lentor.net
 0.0.0.0	lenzmx.com
+0.0.0.0	lepetittrou.shop
 0.0.0.0	leshu.com
 0.0.0.0	api.hdtv.letv.com
 0.0.0.0	api.platform.letv.com
@@ -2803,6 +2820,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.oasis.magictavern.com
 0.0.0.0	magicwindow.cn
 0.0.0.0	zc1.maillist-manage.com.cn
+0.0.0.0	makanigermanyshop.shop
 0.0.0.0	makeding.com
 0.0.0.0	usejj.makepolo.cn
 0.0.0.0	adx.mala.cn
@@ -2849,7 +2867,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	report.meituan.com
 0.0.0.0	analytics.meituan.net
 0.0.0.0	data-sdk-uuid-log.d.meituan.net
-0.0.0.0	dreport.meituan.net
 0.0.0.0	cloudcollect.meitudata.com
 0.0.0.0	meitubeauty.meitudata.com
 0.0.0.0	my-material.zone1.meitudata.com
@@ -2958,6 +2975,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	log-upload-os.mihoyo.com
 0.0.0.0	reksaidnslog.security.mihoyo.com
 0.0.0.0	trk.miltonroy.com.cn
+0.0.0.0	mindstatehq.shop
 0.0.0.0	ad.mingruidata.com
 0.0.0.0	mintegral.com
 0.0.0.0	insight.mintel.com
@@ -3122,6 +3140,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sigma-agentlog-mumusdk.proxima.nie.netease.com
 0.0.0.0	vmonitor.ws.netease.com
 0.0.0.0	networkbench.com
+0.0.0.0	neverenoughactive.shop
 0.0.0.0	t.home.news.cn
 0.0.0.0	191126-luna-rentisto.newsingermany.com
 0.0.0.0	al.newxue.com
@@ -3141,6 +3160,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.nmjsjs.com
 0.0.0.0	nnuc.cn
 0.0.0.0	analytics.notegen.top
+0.0.0.0	novestas.de
 0.0.0.0	web.novogene.com
 0.0.0.0	grow.nowcoder.com
 0.0.0.0	a.nowscore.com
@@ -3174,6 +3194,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.oceanengine.com
 0.0.0.0	lf-event-manager.oceanengine.com
 0.0.0.0	offerstrack.net
+0.0.0.0	officialdtspharmacy.shop
 0.0.0.0	offie-wps.com.cn
 0.0.0.0	ad.ofweek.com
 0.0.0.0	a.oh100.com
@@ -3219,6 +3240,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ouyaoxiazai.com
 0.0.0.0	overlay.top
 0.0.0.0	ovnrmvg.cn
+0.0.0.0	owalafr.fr
 0.0.0.0	oyz61nhz8.com
 0.0.0.0	p0yixb3wfv.com
 0.0.0.0	p2cdn.com
@@ -3261,6 +3283,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	pfqwbqs.cn
 0.0.0.0	smetrics.marketing.lighting.philips.com.cn
 0.0.0.0	phr3qfcmb.com
+0.0.0.0	piercingxxlstyle.shop
 0.0.0.0	adim.pinduoduo.com
 0.0.0.0	dspsdk.pinduoduo.com
 0.0.0.0	images.pinduoduo.com
@@ -3286,8 +3309,10 @@ ff02::3	ip6-allhosts
 0.0.0.0	i.pokerbros.net
 0.0.0.0	polyfill-js.cn
 0.0.0.0	stats-cdn.polyspeak.ai
+0.0.0.0	pooldayshop.shop
 0.0.0.0	i.popincdn.com
 0.0.0.0	fp-it-acc.portal101.cn
+0.0.0.0	poseidonbikeworld.shop
 0.0.0.0	webtrack.pospal.cn
 0.0.0.0	log.cs.pp.cn
 0.0.0.0	patriot.cs.pp.cn
@@ -3314,6 +3339,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ptmabek.cn
 0.0.0.0	ptzpaxq7bu.com
 0.0.0.0	pufhzpt.cn
+0.0.0.0	puma-france.fr
 0.0.0.0	pig.pupuapi.com
 0.0.0.0	purpose36.com
 0.0.0.0	smetrics.pwccn.com
@@ -3629,8 +3655,10 @@ ff02::3	ip6-allhosts
 0.0.0.0	tc.qzwxrtyk.com
 0.0.0.0	rabuagc.cn
 0.0.0.0	luaqxb.rainso.com
+0.0.0.0	ralphlaurenfr.fr
 0.0.0.0	eventv1.leidong.rayenergytech.com
 0.0.0.0	rayjump.com
+0.0.0.0	raypathcare.shop
 0.0.0.0	bespoke-analytics.razerapi.com
 0.0.0.0	rcqmvmq.cn
 0.0.0.0	rdbousn.cn
@@ -3638,10 +3666,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	iot-cn-logser.realme.com
 0.0.0.0	bdapi-ads.realmemobile.com
 0.0.0.0	bdapi-in-ads.realmemobile.com
+0.0.0.0	rebikesports.shop
 0.0.0.0	apm-native.redbascket.com
 0.0.0.0	smetrics.redhat.com
 0.0.0.0	ablink.em.redmart.com
 0.0.0.0	a8cv.jp.redodopower.com
+0.0.0.0	reeboks.fr
 0.0.0.0	images.response.reedexpo.com.cn
 0.0.0.0	news.reedexpo.com.cn
 0.0.0.0	solutions.refinitiv.cn
@@ -3657,6 +3687,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.msadcenter.rfjq.com
 0.0.0.0	richh.cn
 0.0.0.0	ad.richmob.cn
+0.0.0.0	rimowaoutlet.at
 0.0.0.0	bi-tracker-global.rivergame.net
 0.0.0.0	rkcfmfm97.com
 0.0.0.0	apm-fe.rnote.com
@@ -3670,6 +3701,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	stats.cn.ronghub.com
 0.0.0.0	o.rosettastone.cn
 0.0.0.0	rovz7ekw3r.com
+0.0.0.0	roxyfr.fr
 0.0.0.0	rpahyhn.cn
 0.0.0.0	rsturo.bond
 0.0.0.0	rsvqlz.cn
@@ -3691,6 +3723,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	s1gr2198h.com
 0.0.0.0	404.safedog.cn
 0.0.0.0	saitef.cn
+0.0.0.0	salussaunasonline.shop
 0.0.0.0	smetrics.samsung.com.cn
 0.0.0.0	analytics-api.samsunghealthcn.com
 0.0.0.0	biz5.sandai.net
@@ -3712,6 +3745,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sanghuangvip.com
 0.0.0.0	ta.sanook.com
 0.0.0.0	dm.sanwen.net
+0.0.0.0	saucony.co.at
 0.0.0.0	saxysec.com
 0.0.0.0	sbird.xyz
 0.0.0.0	mobile.sccom.cn
@@ -3751,8 +3785,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	shilian168.cn
 0.0.0.0	metrics-v1.shiyue.com
 0.0.0.0	ad.shobo.cn
+0.0.0.0	shopfreestylephoto.com
 0.0.0.0	1.shopit.cn
+0.0.0.0	shopmaxusersatzteile.shop
+0.0.0.0	shopnhype.shop
 0.0.0.0	shoppkk.com
+0.0.0.0	shoprseasafetyoutlet.shop
 0.0.0.0	ads-shopping.shouqianba.com
 0.0.0.0	colllog.shrkar.com
 0.0.0.0	shrobotics.cn
@@ -3820,7 +3858,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	rs.sinajs.cn
 0.0.0.0	tjs.sjs.sinajs.cn
 0.0.0.0	sinawap.com
-0.0.0.0	analytics.sinchew.com.my
 0.0.0.0	mail.siom.ac.cn
 0.0.0.0	sirsplajp.com
 0.0.0.0	analytics.sixt.cn
@@ -3892,7 +3929,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ug.snssdk.com
 0.0.0.0	vcl-brain.snssdk.com
 0.0.0.0	xlog.snssdk.com
-0.0.0.0	snzsb.com
 0.0.0.0	soarpower.com
 0.0.0.0	sobot.com
 0.0.0.0	social-touch.com
@@ -3931,7 +3967,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	reke.at.sohu.com
 0.0.0.0	track.sohu.com
 0.0.0.0	upgrade.m.tv.sohu.com
-0.0.0.0	vstat.my.tv.sohu.com
 0.0.0.0	vstat.v.blog.sohu.com
 0.0.0.0	wl.hd.sohu.com
 0.0.0.0	xls.go.sohu.com
@@ -3971,6 +4006,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ste000u5mk.com
 0.0.0.0	stg8.com
 0.0.0.0	app-analysislog.sto.cn
+0.0.0.0	stoertebekkerbeauty.shop
 0.0.0.0	studylabs.cn
 0.0.0.0	autotrack.studyquicks.com
 0.0.0.0	stats.studyquicks.com
@@ -3984,10 +4020,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.sve.cc
 0.0.0.0	api.sve.cc
 0.0.0.0	api.taboola.sve.cc
+0.0.0.0	swiatsaun.com
 0.0.0.0	sxk9m8x.cn
 0.0.0.0	sanalytics.sydneyuniversity.cn
 0.0.0.0	sydyqg.cn
 0.0.0.0	synacast.com
+0.0.0.0	synthagenpro.shop
 0.0.0.0	syzjxz2018.cn
 0.0.0.0	szbdyd.com
 0.0.0.0	bd1.szhk.com
@@ -4015,7 +4053,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	report.tantanapp.com
 0.0.0.0	seiya.tantanapp.com
 0.0.0.0	tanv.com
-0.0.0.0	cdn.tanx.com
 0.0.0.0	click.tanx.com
 0.0.0.0	cms.tanx.com
 0.0.0.0	df.tanx.com
@@ -4165,6 +4202,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	info.thermoscientific.cn
 0.0.0.0	sstats.thermoscientific.cn
 0.0.0.0	stats.thermoscientific.cn
+0.0.0.0	thewituka.shop
 0.0.0.0	analytics.thinkingcloud.net
 0.0.0.0	thinkingdata.cn
 0.0.0.0	ad.thinkmedia.cn
@@ -4210,6 +4248,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	toponad.com
 0.0.0.0	toppdf.co
 0.0.0.0	topsem.com
+0.0.0.0	torqueebikes.shop
 0.0.0.0	touch-moblie.com
 0.0.0.0	touclick.com
 0.0.0.0	toushibao.com
@@ -4263,6 +4302,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly9-est42.cfd
 0.0.0.0	truly9-id80.cfd
 0.0.0.0	truly9-ut41.cfd
+0.0.0.0	trumerholz-store.shop
 0.0.0.0	trustutn.org
 0.0.0.0	ts166.net
 0.0.0.0	ttdbh.com
@@ -4273,6 +4313,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tuia.cn
 0.0.0.0	lm1.tuliu.com
 0.0.0.0	tumeite.cn
+0.0.0.0	tumifr.fr
 0.0.0.0	analy.tuniu.cn
 0.0.0.0	api.tusdk.com
 0.0.0.0	asdkd.tutuapp.com
@@ -4340,15 +4381,16 @@ ff02::3	ip6-allhosts
 0.0.0.0	uerzyr.cn
 0.0.0.0	uevrhqra7u.com
 0.0.0.0	ugdtimg.com
+0.0.0.0	uggat.at
 0.0.0.0	uhabo.com
 0.0.0.0	uhwnrfu.cn
 0.0.0.0	uibjh29vqc.com
 0.0.0.0	bdjs.uimg.cn
 0.0.0.0	ujian.cc
 0.0.0.0	ultrapay.net
+0.0.0.0	umbros.fr
 0.0.0.0	umeng.com
 0.0.0.0	gf.umenglog.com
-0.0.0.0	analytics.umetrip.com
 0.0.0.0	unionli.com
 0.0.0.0	unionsy.com
 0.0.0.0	cdp.cloud.unity.cn
@@ -4368,6 +4410,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uraxvo.bond
 0.0.0.0	urlqh.cn
 0.0.0.0	stats.us-light-edge.com
+0.0.0.0	uschesssalesstore.shop
 0.0.0.0	ushaqi.com
 0.0.0.0	gyqpyr.utsource.net
 0.0.0.0	utywsi.cn
@@ -4400,6 +4443,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	www.v61.com
 0.0.0.0	v84tz11w7.com
 0.0.0.0	va3yq7si6w.com
+0.0.0.0	valettafashion.shop
 0.0.0.0	vamaker.com
 0.0.0.0	collect.vans.com.cn
 0.0.0.0	sea-log-rcv.vansound.com
@@ -4778,6 +4822,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	platform.wondershare.com
 0.0.0.0	irurng.wondershare.jp
 0.0.0.0	woniu.com
+0.0.0.0	woolrichfr.fr
 0.0.0.0	analytics.woozooo.com
 0.0.0.0	statics.woozooo.com
 0.0.0.0	www.wowostar.cn
@@ -4813,6 +4858,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	wtsvzm.click
 0.0.0.0	wtsvzn.click
 0.0.0.0	wtsvzq.click
+0.0.0.0	wtsvzt.click
 0.0.0.0	wtsvzv.click
 0.0.0.0	wtsvzw.click
 0.0.0.0	wtsvzx.click
@@ -5079,6 +5125,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ir.mail.yeah.net
 0.0.0.0	abc.yebaike.com
 0.0.0.0	logs-bigdata.yeehaw.com.cn
+0.0.0.0	yeezys.co.at
 0.0.0.0	a.yellowurl.cn
 0.0.0.0	yeql3hzbd.com
 0.0.0.0	bi.yeshen.com
