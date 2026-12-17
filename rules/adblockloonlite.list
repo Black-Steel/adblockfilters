@@ -7,8 +7,8 @@
 #!system=iOS, iPadOS
 #!system_version=
 #!loon_version=
-#!date=2026/12/17 11:44:48
-#!support=5407
+#!date=2026/12/17 22:43:43
+#!support=5406
 #!proxy-select=REJECT
 #
 DOMAIN-SUFFIX,kwflvcdn.000dn.com
@@ -1537,6 +1537,8 @@ DOMAIN-SUFFIX,grand.ele.me
 DOMAIN-SUFFIX,advert-server.elecfans.com
 DOMAIN-SUFFIX,smetrics.element14.cn
 DOMAIN-SUFFIX,target.element14.cn
+DOMAIN-SUFFIX,dp-collect.elementagames.com
+DOMAIN-SUFFIX,log.elementagames.com
 DOMAIN-SUFFIX,metrics.ellechina.com
 DOMAIN-SUFFIX,trk.elmorietschle.cn
 DOMAIN-SUFFIX,bl.emotionalworld.cn
@@ -2135,7 +2137,6 @@ DOMAIN-SUFFIX,hpiekt.cn
 DOMAIN-SUFFIX,hpplay.cn
 DOMAIN-SUFFIX,cdn.hpplay.com.cn
 DOMAIN-SUFFIX,h5.hpplay.com.cn
-DOMAIN-SUFFIX,leboapi.hpplay.com.cn
 DOMAIN-SUFFIX,hqcqz2.cn
 DOMAIN-SUFFIX,supertest.hqsmartcloud.com
 DOMAIN-SUFFIX,support.hqts.com
@@ -2285,7 +2286,6 @@ DOMAIN-SUFFIX,paas-push-api-log.immomo.com
 DOMAIN-SUFFIX,schedule-media.immomo.com
 DOMAIN-SUFFIX,sla-media.immomo.com
 DOMAIN-SUFFIX,atb-stats-api.imolive.tv
-DOMAIN-SUFFIX,imop.com
 DOMAIN-SUFFIX,inad.com
 DOMAIN-SUFFIX,analytics.infility.cn
 DOMAIN-SUFFIX,link.infineon.cn
@@ -3170,7 +3170,6 @@ DOMAIN-SUFFIX,anews7.nvwu.com
 DOMAIN-SUFFIX,target.nxp.com.cn
 DOMAIN-SUFFIX,eg.nytimes.com
 DOMAIN-SUFFIX,o5y2zd1lq8.com
-DOMAIN-SUFFIX,o8u3n4q7fe.com
 DOMAIN-SUFFIX,oaclrst.cn
 DOMAIN-SUFFIX,oadz.com
 DOMAIN-SUFFIX,gtm.oasisfeng.com
@@ -3699,7 +3698,6 @@ DOMAIN-SUFFIX,rywnvzd.cn
 DOMAIN-SUFFIX,s0p6s02x28.com
 DOMAIN-SUFFIX,s11.cn
 DOMAIN-SUFFIX,s1gr2198h.com
-DOMAIN-SUFFIX,deliberation-reasoning-0f66.s3416.workers.dev
 DOMAIN-SUFFIX,404.safedog.cn
 DOMAIN-SUFFIX,saitef.cn
 DOMAIN-SUFFIX,smetrics.samsung.com.cn
@@ -4070,7 +4068,6 @@ DOMAIN-SUFFIX,h-adashx.ut.taobao.com
 DOMAIN-SUFFIX,h-adashx4ae.ut.taobao.com
 DOMAIN-SUFFIX,h-adashx4id.ut.taobao.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
-DOMAIN-SUFFIX,huodong.m.taobao.com
 DOMAIN-SUFFIX,hybrid.miniapp.taobao.com
 DOMAIN-SUFFIX,m-adash.m.taobao.com
 DOMAIN-SUFFIX,m.simba.taobao.com
@@ -4258,9 +4255,11 @@ DOMAIN-SUFFIX,transplantation.org.cn
 DOMAIN-SUFFIX,ta.trs.cn
 DOMAIN-SUFFIX,truly0-nisi31.cfd
 DOMAIN-SUFFIX,truly1-aut11.cfd
+DOMAIN-SUFFIX,truly1-quam7.cfd
 DOMAIN-SUFFIX,truly2-est68.cfd
 DOMAIN-SUFFIX,truly3-dolores2.cfd
 DOMAIN-SUFFIX,truly3-tempore86.cfd
+DOMAIN-SUFFIX,truly4-enim72.cfd
 DOMAIN-SUFFIX,truly4-perferendis49.cfd
 DOMAIN-SUFFIX,truly4-sit45.cfd
 DOMAIN-SUFFIX,truly4-totam99.cfd

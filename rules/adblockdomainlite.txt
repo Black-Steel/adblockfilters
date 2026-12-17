@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261217114448
-! Last modified: 2026/12/17 11:44:48
-! Blocked domains: 5407
+! Version: 20261217224343
+! Last modified: 2026/12/17 22:43:43
+! Blocked domains: 5406
 !
 kwflvcdn.000dn.com
 img.0279.net
@@ -1533,6 +1533,8 @@ grand.ele.me
 advert-server.elecfans.com
 smetrics.element14.cn
 target.element14.cn
+dp-collect.elementagames.com
+log.elementagames.com
 metrics.ellechina.com
 trk.elmorietschle.cn
 bl.emotionalworld.cn
@@ -2131,7 +2133,6 @@ hpiekt.cn
 hpplay.cn
 cdn.hpplay.com.cn
 h5.hpplay.com.cn
-leboapi.hpplay.com.cn
 hqcqz2.cn
 supertest.hqsmartcloud.com
 support.hqts.com
@@ -2281,7 +2282,6 @@ paas-push-api-log.immomo.com
 schedule-media.immomo.com
 sla-media.immomo.com
 atb-stats-api.imolive.tv
-imop.com
 inad.com
 analytics.infility.cn
 link.infineon.cn
@@ -3166,7 +3166,6 @@ anews7.nvwu.com
 target.nxp.com.cn
 eg.nytimes.com
 o5y2zd1lq8.com
-o8u3n4q7fe.com
 oaclrst.cn
 oadz.com
 gtm.oasisfeng.com
@@ -3695,7 +3694,6 @@ rywnvzd.cn
 s0p6s02x28.com
 s11.cn
 s1gr2198h.com
-deliberation-reasoning-0f66.s3416.workers.dev
 404.safedog.cn
 saitef.cn
 smetrics.samsung.com.cn
@@ -4066,7 +4064,6 @@ h-adashx.ut.taobao.com
 h-adashx4ae.ut.taobao.com
 h-adashx4id.ut.taobao.com
 h-adashx4yt.ut.taobao.com
-huodong.m.taobao.com
 hybrid.miniapp.taobao.com
 m-adash.m.taobao.com
 m.simba.taobao.com
@@ -4254,9 +4251,11 @@ transplantation.org.cn
 ta.trs.cn
 truly0-nisi31.cfd
 truly1-aut11.cfd
+truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
 truly3-tempore86.cfd
+truly4-enim72.cfd
 truly4-perferendis49.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
