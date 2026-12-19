@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhosts.txt
-# Version: 20261219041400
-# Last modified: 2026/12/19 04:14:00
-# Blocked domains: 261371
+# Version: 20261219105437
+# Last modified: 2026/12/19 10:54:37
+# Blocked domains: 261483
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -776,6 +776,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	123564.com
 0.0.0.0	bda9ce6462.12360f311a.com
 0.0.0.0	12365chia.com
+0.0.0.0	123812.com
 0.0.0.0	1239tt.com
 0.0.0.0	123allergy.com
 0.0.0.0	123anyrd.com
@@ -1260,7 +1261,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.1909callegari.com
 0.0.0.0	sst.190a.de
 0.0.0.0	load.gcrfud.190cc.fr
-0.0.0.0	190redwin.com
 0.0.0.0	data.service.1913group.com
 0.0.0.0	1916sackvillestreet.com
 0.0.0.0	1916societies.com
@@ -5087,6 +5087,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	82d13cp.82d13c5026bec681fc4dc36a8a80e259ba8555ff.com
 0.0.0.0	82d36b5fc4.com
 0.0.0.0	api.82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com
+0.0.0.0	82f8030784.com
 0.0.0.0	82luxu4ocgiixbq1lu.cyou
 0.0.0.0	gtm.82marketing.ro
 0.0.0.0	82o9v830.com
@@ -5329,6 +5330,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.8t3.com
 0.0.0.0	8t421f.ru
 0.0.0.0	8tevgb2z2t2pf9.cyou
+0.0.0.0	8tfuvqyg24tinqu1eu5tib9fcenoh.cfd
 0.0.0.0	logs.8thwall.com
 0.0.0.0	8tjomzqlw.com
 0.0.0.0	app.8tracks.com
@@ -5596,6 +5598,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tj.9c9c.co
 0.0.0.0	9cbj41a5.de
 0.0.0.0	9ck9umcyvt.com
+0.0.0.0	9ckex7lxg.com
 0.0.0.0	stpgtm.9d.bet.br
 0.0.0.0	9d4a486df8.com
 0.0.0.0	9d5d98b241.com
@@ -6125,6 +6128,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.aampe.com
 0.0.0.0	t.aampere.com
 0.0.0.0	aamsitecertifier.com
+0.0.0.0	aamtsayh.com
 0.0.0.0	w548.aamuposti.fi
 0.0.0.0	aamuvrqoe.digital
 0.0.0.0	aamzn-amerburvs.s3.ap-southeast-2.amazonaws.com
@@ -6345,6 +6349,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	abberantextending.com
 0.0.0.0	abberantpawnpalette.com
 0.0.0.0	stape.abbeyalabi.com.br
+0.0.0.0	abbeybricks.com
 0.0.0.0	capi.abbeyhousedental.com
 0.0.0.0	gtm.abbeyneuropsychologyworkshop.com
 0.0.0.0	abbeyradicalshark.com
@@ -7339,6 +7344,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.accountinsight.cloud
 0.0.0.0	graph.accountkit.com
 0.0.0.0	accountly.pro
+0.0.0.0	accountlytic.com
 0.0.0.0	ads.market.accountnorton.com
 0.0.0.0	accountnotify.com
 0.0.0.0	pulse.accountone.io
@@ -7906,7 +7912,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	analyticsinhr.activehosted.com
 0.0.0.0	avworld.activehosted.com
 0.0.0.0	dk11863350763.activehosted.com
-0.0.0.0	kindbea48.activehosted.com
 0.0.0.0	rayjanikowski7199997.activehosted.com
 0.0.0.0	marketing.activehousing.co.uk
 0.0.0.0	activeideas.net
@@ -16785,6 +16790,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.alyassersolutions.com
 0.0.0.0	gtm.alyavelas.com
 0.0.0.0	alyfdrzipjquz.online
+0.0.0.0	alyhmndxphhal.website
 0.0.0.0	stape.alynnegustavo.com.br
 0.0.0.0	alypacqfieinz.website
 0.0.0.0	philoxenia.alys.nl
@@ -22381,6 +22387,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	aseanlegaltech.com
 0.0.0.0	asecv.xyz
 0.0.0.0	energy.aseelfoodbd.com
+0.0.0.0	aseemeui.com
 0.0.0.0	stape.aseitadosfios.com.br
 0.0.0.0	metrics.asejaera.fi
 0.0.0.0	sst.aselfguru.com
@@ -26708,6 +26715,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	qvid2.b-cdn.net
 0.0.0.0	sdads-img.b-cdn.net
 0.0.0.0	sp-wukong-tracker.b-cdn.net
+0.0.0.0	spicybox-generations.b-cdn.net
 0.0.0.0	spixel.b-cdn.net
 0.0.0.0	ss-mndsrv.b-cdn.net
 0.0.0.0	st-fly.b-cdn.net
@@ -27981,6 +27989,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	app.bandimere.com
 0.0.0.0	go.bandits.com
 0.0.0.0	tracking.info.bandits.com
+0.0.0.0	banditsdiallel.rest
 0.0.0.0	sst.bandjes.nl
 0.0.0.0	amplitude.bandlab.com
 0.0.0.0	amplitude-experiment.bandlab.com
@@ -30310,6 +30319,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	bekileti.top
 0.0.0.0	bekkercapital.click
 0.0.0.0	sgtm.bekkerdans.dk
+0.0.0.0	bekkowakenspantoon.cyou
 0.0.0.0	beklefkiom.com
 0.0.0.0	sgtm.beko.com.tr
 0.0.0.0	bekoluo.com
@@ -30915,7 +30925,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	load.collect.berden.nl
 0.0.0.0	load.collect.berdendesign.de
 0.0.0.0	beam.bereach.ai
-0.0.0.0	beready.org
 0.0.0.0	smetrics.bereadywith.com
 0.0.0.0	bereaveundresscrowded.com
 0.0.0.0	sst.bered.nu
@@ -32224,6 +32233,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.live.bhvrdarkest.com
 0.0.0.0	load.gegevens.bhvtotaal.nl
 0.0.0.0	mit.bhw.de
+0.0.0.0	bhweadgnbihej.space
 0.0.0.0	bhwgdvpavsfzw.site
 0.0.0.0	bhwkyiddqyole.space
 0.0.0.0	bhx4vpuit9.com
@@ -38355,6 +38365,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	brevaren.digital
 0.0.0.0	brevaxis-v240.com
 0.0.0.0	gtm.breveceramica.com.br
+0.0.0.0	brevierdelicti.com
 0.0.0.0	jxwjla.breville-romania.ro
 0.0.0.0	brevio.pl
 0.0.0.0	brevioneira-pt.net
@@ -40173,6 +40184,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.bunkerlinge.org
 0.0.0.0	s.bunkr.ru
 0.0.0.0	stats.bunkr.ru
+0.0.0.0	bunniacoshes.com
 0.0.0.0	bunniesnymphly.com
 0.0.0.0	bunningscapple.com
 0.0.0.0	bunny-net.com
@@ -44764,6 +44776,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	casseaku.cfd
 0.0.0.0	gtm.cassemirodecoracoes.com.br
 0.0.0.0	casserole59.top
+0.0.0.0	cassglutter.com
 0.0.0.0	stats.cassie.omg.lol
 0.0.0.0	ff.cassillmotors.com
 0.0.0.0	stape.cassinopix.com
@@ -45949,6 +45962,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	metrics.celticarehealthplan.com
 0.0.0.0	smetrics.celticarehealthplan.com
 0.0.0.0	tcc.celticroutes.com
+0.0.0.0	celtismbenny.rest
 0.0.0.0	edge.celto.dk
 0.0.0.0	celtra.com
 0.0.0.0	matomo.celuga.net
@@ -46957,6 +46971,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.charginginfrastructuresymposium.com
 0.0.0.0	charhometown.com
 0.0.0.0	qsjqow.charingworth.com
+0.0.0.0	chariotsixfoilbumelia.cyou
 0.0.0.0	analytics.charisma.ir
 0.0.0.0	sgtm.charisma.ua
 0.0.0.0	sgtm.charismaatacado.com.br
@@ -52493,6 +52508,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.combinedinsurance.com
 0.0.0.0	combinedresidency.org
 0.0.0.0	comboapp.com
+0.0.0.0	combofabraea.com
 0.0.0.0	combofile4u.click
 0.0.0.0	api.comboplay.online
 0.0.0.0	gtm.comborural.com.br
@@ -55235,6 +55251,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	countly.net
 0.0.0.0	countlyapp.com
 0.0.0.0	countlyegypt.com
+0.0.0.0	countlykit.app
 0.0.0.0	countlytics.com
 0.0.0.0	www.countmypage.com
 0.0.0.0	countnow.de
@@ -60189,6 +60206,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	dahdlogapdych.site
 0.0.0.0	webstats.daheim.site
 0.0.0.0	dahhegnmbrdgv.site
+0.0.0.0	dahhxakbmffeq.site
 0.0.0.0	builders.dahlsens.com.au
 0.0.0.0	ssgtm.dahlsgravering.dk
 0.0.0.0	stape.dahlsgravering.dk
@@ -60343,6 +60361,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sp.dailyworld.com
 0.0.0.0	srepdata.dailyworld.com
 0.0.0.0	xbmady.daimaru-matsuzakaya.jp
+0.0.0.0	daimielkibitka.click
 0.0.0.0	campaign.daimlertruck.com
 0.0.0.0	matomo.tsac.daimlertruck.com
 0.0.0.0	sbx.daimlertruck.com
@@ -63243,6 +63262,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	demtefwuys.com
 0.0.0.0	demubi.digital
 0.0.0.0	ywt.demuze.nl
+0.0.0.0	demvutupcbboo.website
 0.0.0.0	matomo.dena.de
 0.0.0.0	sst.denaamloterij.nl
 0.0.0.0	denakop.com
@@ -63541,6 +63561,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.depthfxwallpaper.com
 0.0.0.0	depthschokedirected.com
 0.0.0.0	depthsdeficitunited.com
+0.0.0.0	depucelaisled.rest
 0.0.0.0	depucelsurcoat.com
 0.0.0.0	ni.deputespuszta.qpon
 0.0.0.0	deputizeeverydayexorcist.com
@@ -66392,6 +66413,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	dismedessi.casa
 0.0.0.0	dismisscomplicatedfoolproof.com
 0.0.0.0	dismisshappenedhasten.com
+0.0.0.0	dismitflux.com
 0.0.0.0	server.dismoto.com.br
 0.0.0.0	stape.disneisanches.com.br
 0.0.0.0	disnewmuilla.cfd
@@ -69152,6 +69174,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a8clk.dr-8.com
 0.0.0.0	dlyptp.dr-8.com
 0.0.0.0	kjxxay.dr-air.com
+0.0.0.0	dr-blanca-mhfscak.work
 0.0.0.0	matomo.dr-fabian-klein.de
 0.0.0.0	dr-hack.com
 0.0.0.0	sst.dr-hamzani.com
@@ -74343,6 +74366,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	eidersalias.com
 0.0.0.0	7mx.eidershop.com
 0.0.0.0	eulerian.eidershop.com
+0.0.0.0	eideticappealsoreodon.cfd
 0.0.0.0	eidolicresigns.cfd
 0.0.0.0	dx3a-pc-game-metrics.eidos.co.uk
 0.0.0.0	ssc.eiendomsmeglernorge.no
@@ -76512,6 +76536,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	s46849916.sc.origins.en25.com
 0.0.0.0	s615419487.sc.origins.en25.com
 0.0.0.0	s861531437.sc.origins.en25.com
+0.0.0.0	en46lr1p73iw6l9g6fr.rest
 0.0.0.0	matomo.ena-schweiz.ch
 0.0.0.0	osoblx.ena.travel
 0.0.0.0	todeye.enablecollege.edu.au
@@ -77586,6 +77611,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ea.epochbase.com
 0.0.0.0	server.epochbd.com
 0.0.0.0	hello.epochpi.com
+0.0.0.0	epochsmoricewatts.cfd
 0.0.0.0	ad.epochtimes.com
 0.0.0.0	stape.black.epochtimesbrasil.com.br
 0.0.0.0	hide.epochwine.it
@@ -78691,6 +78717,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.essilorluxottica.com
 0.0.0.0	smetrics.leonardo.essilorluxottica.com
 0.0.0.0	analytics.www.essity.com
+0.0.0.0	essivesurges.cfd
 0.0.0.0	data-a47d9423c7.esslingen.de
 0.0.0.0	data-1fbcf6d7f5.esslinger-zeitung.de
 0.0.0.0	data-fb37a1e7c3.esslinger-zeitung.de
@@ -83585,6 +83612,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	fegg37mtpm6h55.rest
 0.0.0.0	cdn.fegivja.com
 0.0.0.0	fehhashyearto.website
+0.0.0.0	fehhwrauhfype.site
 0.0.0.0	utiq.fehmarn24.de
 0.0.0.0	fehywszbbvlpr.online
 0.0.0.0	sst.feiandeve.com
@@ -85222,11 +85250,9 @@ ff02::3	ip6-allhosts
 0.0.0.0	load.gtm.findroomie.dk
 0.0.0.0	gtm.findroommate.dk
 0.0.0.0	finds-girls-junction.com
-0.0.0.0	findsearchresult.com
 0.0.0.0	a.findsurfaces.com
 0.0.0.0	data.findtheirpath.com
 0.0.0.0	server.findthemd.com
-0.0.0.0	findtoexplore.com
 0.0.0.0	stape.findtruecursos.com.br
 0.0.0.0	findtus.com
 0.0.0.0	data.mail.findvistaoptical.com
@@ -87424,6 +87450,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	fngvepnjonsdl.online
 0.0.0.0	webanalytics.fnhp.at
 0.0.0.0	fnhryddxsfvyv.site
+0.0.0.0	fnhsrjzaemzhi.online
 0.0.0.0	fnimszzhutvpo.website
 0.0.0.0	fnjtzyenumtxd.space
 0.0.0.0	fnjyke44je42x892o7wy2lgxg8.cfd
@@ -89024,6 +89051,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	kit.fpvshop.cz
 0.0.0.0	fpwfkkjyyfncr.online
 0.0.0.0	fpwwjcyugtakd.online
+0.0.0.0	fq75yz8rgxw8yu4w7l34t68yu42v6.rest
 0.0.0.0	fqbazpdbkbvxt.online
 0.0.0.0	fqboclyjc.com
 0.0.0.0	fqcbxkvcabybj.online
@@ -91522,6 +91550,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	fx8rurzhbf.com
 0.0.0.0	fxab9iuprt.com
 0.0.0.0	sst.fxaccademia.com
+0.0.0.0	fxalcixuxzpbi.site
 0.0.0.0	fxavdiifzfjbw.website
 0.0.0.0	fxayenbztjzdg.website
 0.0.0.0	fxc5fklv2b43juz3hr35h.cyou
@@ -95193,6 +95222,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ghsmiaohdfgxl.space
 0.0.0.0	ghsnhdmwjklks.website
 0.0.0.0	ghsnhjk.cn
+0.0.0.0	ghssnjnbelo.com
 0.0.0.0	stape.ghsuplementos.com.br
 0.0.0.0	ghthgfkiomvth.online
 0.0.0.0	ghtinc.com
@@ -96522,6 +96552,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	gloutanacard.com
 0.0.0.0	umami.glov-solutions.com
 0.0.0.0	glovedmenaced.shop
+0.0.0.0	glovesfuran.com
 0.0.0.0	matomo.glovespro.eu
 0.0.0.0	sst.glow-bar.de
 0.0.0.0	matomo.glow-berlin.de
@@ -101157,7 +101188,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	gucci-outlet.cc
 0.0.0.0	sskering.gucci.com
 0.0.0.0	guccimenjpsale.com
-0.0.0.0	gucciparis.fr
 0.0.0.0	aqc.gucheng.com
 0.0.0.0	dm.gucheng.com
 0.0.0.0	guchihyfa.pro
@@ -101790,6 +101820,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	chatgpt4.gymmembersnow.co
 0.0.0.0	load.6wk.gymmembersnow.co
 0.0.0.0	sst.gymnasiemassan.nu
+0.0.0.0	gymnurenoilage.com
 0.0.0.0	data.gymondo.com
 0.0.0.0	ss.gymplay.de
 0.0.0.0	ss.gymplay.dk
@@ -105900,6 +105931,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	hfhmqcggyjcne.online
 0.0.0.0	hfjuki.com
 0.0.0.0	load.sst.hfk-bremen.de
+0.0.0.0	hfkjmmzposboa.online
 0.0.0.0	hflaxbnxpcqwq.online
 0.0.0.0	hfljdidxbksmo.site
 0.0.0.0	hflpchbqhobkg.website
@@ -109595,6 +109627,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.hti-handel.de
 0.0.0.0	smetric.hti24.pl
 0.0.0.0	htigdigmhtbtq.site
+0.0.0.0	htintbxouyagj.space
 0.0.0.0	htintpa.tech
 0.0.0.0	smetric.htionlineplus.de
 0.0.0.0	htirmsdzegmjn.site
@@ -110158,6 +110191,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	hupysrriepvxy.online
 0.0.0.0	huq.io
 0.0.0.0	api.huqindustries.co.uk
+0.0.0.0	huqkkclyxemhp.website
 0.0.0.0	huranope.com
 0.0.0.0	tagging.huray.nl
 0.0.0.0	hurdlerbebloom.rest
@@ -112561,6 +112595,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	q552.iisalmensanomat.fi
 0.0.0.0	iisffduwhphnw.online
 0.0.0.0	iisipjvxdughv.site
+0.0.0.0	iislpjvztjpws.website
 0.0.0.0	load.sst.iittala.com
 0.0.0.0	iiudqzonbgwtd.site
 0.0.0.0	iiutq.xyz
@@ -115406,7 +115441,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.inquirernetwork.net
 0.0.0.0	server.inquiresmdc.com
 0.0.0.0	inquirycucumbersemployed.com
-0.0.0.0	inquirygrid.com
 0.0.0.0	inquisitiveinvention.com
 0.0.0.0	inquisitivewarehouseinsulting.com
 0.0.0.0	inrd.ru
@@ -116339,6 +116373,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	bridge.intermundial.es
 0.0.0.0	load.bridge.intermundial.it
 0.0.0.0	load.bridge.intermundial.pt
+0.0.0.0	internal-analytics-na-us-e1-1-prod-894632035.us-east-1.elb.amazonaws.com
 0.0.0.0	internal-analytics-na-us-w2-1-prod-1688544259.us-west-2.elb.amazonaws.com
 0.0.0.0	internal-event-collector-alb-1206827611.eu-west-1.elb.amazonaws.com
 0.0.0.0	dg.internal-irco.com
@@ -117910,7 +117945,22 @@ ff02::3	ip6-allhosts
 0.0.0.0	ismwmovapolli.website
 0.0.0.0	stats.ismyswitchpatched.com
 0.0.0.0	isn.nl
-0.0.0.0	isnssdk.com
+0.0.0.0	dm.isnssdk.com
+0.0.0.0	h5.isnssdk.com
+0.0.0.0	hotapi-va.isnssdk.com
+0.0.0.0	i.isnssdk.com
+0.0.0.0	i16-tb.isnssdk.com
+0.0.0.0	ichannel.isnssdk.com
+0.0.0.0	imapi-sg.isnssdk.com
+0.0.0.0	log.isnssdk.com
+0.0.0.0	log-mva.isnssdk.com
+0.0.0.0	log-tb.isnssdk.com
+0.0.0.0	mon.isnssdk.com
+0.0.0.0	open.isnssdk.com
+0.0.0.0	pangolin16.isnssdk.com
+0.0.0.0	rtlog.isnssdk.com
+0.0.0.0	tnc16-alisg.isnssdk.com
+0.0.0.0	tnc16-useast1a.isnssdk.com
 0.0.0.0	isnwvcmuobaol.space
 0.0.0.0	matomo.iso-gruppe.com
 0.0.0.0	iforms.iso.com
@@ -118078,6 +118128,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	marketing.isusteadfast.com
 0.0.0.0	isuzi.com
 0.0.0.0	a8cv.isuzu-rinji.com
+0.0.0.0	isvatuhojykze.space
 0.0.0.0	sv.isvn.space
 0.0.0.0	stats.isvyka.lt
 0.0.0.0	iswgoktjsknme.space
@@ -120078,6 +120129,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.jdtelco.com
 0.0.0.0	jdufgkfwdygge.site
 0.0.0.0	jduqbvpaaeyci.site
+0.0.0.0	jdveivprxztqy.website
 0.0.0.0	jdvhjqphbpjjd.space
 0.0.0.0	jdvnpqubqzzae.site
 0.0.0.0	sgtm.jdwilliams.co.uk
@@ -120470,6 +120522,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	xxxssv.jeulia.com
 0.0.0.0	ad.jeune-independant.net
 0.0.0.0	jeunesseglobal.com
+0.0.0.0	jeusousnsdsno.space
 0.0.0.0	jeutkytrjcfcg.space
 0.0.0.0	jeux-paris2024.fr
 0.0.0.0	tr.jeux-yvesrocher.fr
@@ -122358,6 +122411,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	jqszhz7wo.com
 0.0.0.0	jquery-js.com
 0.0.0.0	jqueryoi.com
+0.0.0.0	jqufjojdbxshx.online
 0.0.0.0	jqw4kn6hm82cq132hw35.cyou
 0.0.0.0	jqwprcbgiohuf.site
 0.0.0.0	jqwqxdboznygi.online
@@ -124301,11 +124355,11 @@ ff02::3	ip6-allhosts
 0.0.0.0	kapotechimble.cyou
 0.0.0.0	tm.kapow.eu
 0.0.0.0	ewfarp.kappa.com
+0.0.0.0	kappascurrane.rest
 0.0.0.0	kappatur.shop
 0.0.0.0	track.kappelimoveis.com.br
 0.0.0.0	t.kappl-see.com
 0.0.0.0	t.kappl.com
-0.0.0.0	analytic.kappok.com
 0.0.0.0	kaprila.com
 0.0.0.0	analytics.kapsta.id
 0.0.0.0	dt.kapstokkendirect.nl
@@ -124897,6 +124951,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	kbxdfexjixibs.online
 0.0.0.0	kbxukt3mmjflj7vj3t74gw73t.cyou
 0.0.0.0	kbxutltusende.website
+0.0.0.0	kbymqkiodvwle.website
 0.0.0.0	kbzdxt.com
 0.0.0.0	e.kc-education.com
 0.0.0.0	kc-valves.com
@@ -125768,6 +125823,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sgtm.kfzteile.com
 0.0.0.0	ohrdit.kfzteile24.de
 0.0.0.0	sgtm.kfzteile24.de
+0.0.0.0	kg-finances.com
 0.0.0.0	sskg.kg-media.eu
 0.0.0.0	kga9szxosa.appspot.com
 0.0.0.0	kgaviuu42.com
@@ -126983,6 +127039,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	kjgfkogotgdfg.site
 0.0.0.0	kjgmnojsekcps.website
 0.0.0.0	kjhjvchwtppzv.space
+0.0.0.0	kjhmvevmacbch.online
 0.0.0.0	kjhyxdphquxwd.website
 0.0.0.0	kjitkhmrqxhmz.online
 0.0.0.0	kjkavoimtxart.online
@@ -127285,6 +127342,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	klirktvspcuge.space
 0.0.0.0	klirly.io
 0.0.0.0	gtmserver.klivatec.de
+0.0.0.0	kliwidqzknbyy.online
 0.0.0.0	ad.klix.app
 0.0.0.0	klix.hu
 0.0.0.0	klixfeed.com
@@ -136120,7 +136178,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	livertanol.shop
 0.0.0.0	jttcy.livesans.co.uk
 0.0.0.0	uamhf.livesans.com
-0.0.0.0	livesearchnow.com
 0.0.0.0	sds.livesegmentservice.com
 0.0.0.0	sst-tagging.livesense.tech
 0.0.0.0	livesetwebs.org
@@ -136704,6 +136761,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a.loan.no
 0.0.0.0	subr.loanable.co.uk
 0.0.0.0	sst.loandirectusa.com
+0.0.0.0	loanersblusher.click
 0.0.0.0	loanforsuccess.com
 0.0.0.0	loanme.pl
 0.0.0.0	www.loansfield.com
@@ -137316,6 +137374,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	lokiporn.com
 0.0.0.0	loklz8wgfbtcovm75uy3bew3.cyou
 0.0.0.0	loktrk.com
+0.0.0.0	lokvqdtivujpe.site
 0.0.0.0	lol.to
 0.0.0.0	wxmrcj.lol.travel
 0.0.0.0	xyz.lola-haengematten.de
@@ -137746,6 +137805,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	lostartofbeingadame.com
 0.0.0.0	analytics.lostconnection.de
 0.0.0.0	tracking.losteria.net
+0.0.0.0	lostgenerator.com
 0.0.0.0	sdpimt.lostgolfballs.com
 0.0.0.0	lostinfuture.com
 0.0.0.0	weave.lostloom.com
@@ -140875,6 +140935,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	utiq.mahou.es
 0.0.0.0	gtm.mahout.com.br
 0.0.0.0	mahsang.org
+0.0.0.0	mahslwmfzktfo.website
 0.0.0.0	load.data.mahsunkids.com.br
 0.0.0.0	stats.mahtava.de
 0.0.0.0	server.mahu.store
@@ -149497,6 +149558,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	mjapvwzhaozgl.website
 0.0.0.0	mjaytlowjzixs.site
 0.0.0.0	mjca-yijws.global.ssl.fastly.net
+0.0.0.0	mjcnps2nd.com
 0.0.0.0	gtm.mjcpavers.com
 0.0.0.0	mjdvamevlrsxv.site
 0.0.0.0	mjdvqfoffagkp.online
@@ -149726,6 +149788,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	server.mlodi.com
 0.0.0.0	adat.mlog.hu
 0.0.0.0	auction-release.mlpapi.com
+0.0.0.0	mlpbbontwcvbj.online
 0.0.0.0	mlpstxhfndbzv.site
 0.0.0.0	mlrhqstznhemx.site
 0.0.0.0	mlrohhfgxhuil.site
@@ -151232,6 +151295,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	mongrelonsetstray.com
 0.0.0.0	monhax.com
 0.0.0.0	ctcql.monicaandandy.com
+0.0.0.0	monicacherub.cyou
 0.0.0.0	stape.monicapereirahipnose.com
 0.0.0.0	stape.monicaporto.com.br
 0.0.0.0	stpcld.monicapsantos.com.br
@@ -159654,6 +159718,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	serve.newsnehafurniture.com
 0.0.0.0	newsnet.in.ua
 0.0.0.0	ads.newsobserver.com
+0.0.0.0	newspaper65.com
 0.0.0.0	metrics.newspaperarchive.com
 0.0.0.0	newspaperprohibited.com
 0.0.0.0	data.newspebble.com
@@ -161154,6 +161219,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	niwlljybsdhjp.online
 0.0.0.0	niwooghu.com
 0.0.0.0	niwrtodujaz.in
+0.0.0.0	niwugewicyzire.com
 0.0.0.0	nixagnyzswhct.online
 0.0.0.0	log4x.nixcdn.com
 0.0.0.0	stc-nas.nixcdn.com
@@ -161357,6 +161423,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	linkingf.nmdconstructlon.com
 0.0.0.0	nmdsxbxarvpuh.online
 0.0.0.0	nmdthrgpykmpo.website
+0.0.0.0	nmebcuabzji.in
 0.0.0.0	nmedfille.com
 0.0.0.0	nmeraclifaj.in
 0.0.0.0	nmfglawsleujk.space
@@ -162289,6 +162356,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.norgesbooking.no
 0.0.0.0	norgeshoes.com
 0.0.0.0	load.trk.norhart.com
+0.0.0.0	noriceplage.rest
 0.0.0.0	gtm.fr.noriko-sensei.com
 0.0.0.0	sst.norio.lt
 0.0.0.0	aa.norisbank.de
@@ -164551,6 +164619,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	o42309129.beer
 0.0.0.0	o4nofsh6.de
 0.0.0.0	9eqrt9m.o4ow98cbhnn3m2lgrxq1i9.cyou
+0.0.0.0	o4svlxhjun.xyz
 0.0.0.0	o4uxrk33.com
 0.0.0.0	o522zsxbgf.com
 0.0.0.0	o5ewhfx38586erle226q212k8241je.rest
@@ -165078,6 +165147,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	partner.ochutnejorech.cz
 0.0.0.0	partner.ochutnejorech.sk
 0.0.0.0	ochxpgojofbgk.space
+0.0.0.0	ocigortfddmnm.site
 0.0.0.0	sst.ocilion.com
 0.0.0.0	ocinzfdyslxja.online
 0.0.0.0	sadbmetrics.ocioxlacara.com
@@ -170225,7 +170295,9 @@ ff02::3	ip6-allhosts
 0.0.0.0	ouraxgpmmjzvb.website
 0.0.0.0	ourblogthing.com
 0.0.0.0	ourdnpptyeedn.website
-0.0.0.0	ourdream.ai
+0.0.0.0	clk.ourdream.ai
+0.0.0.0	core.ourdream.ai
+0.0.0.0	r.ourdream.ai
 0.0.0.0	ourdreamstaticpages.pages.dev
 0.0.0.0	ourdzgytgdntx.site
 0.0.0.0	ss.oure.dk
@@ -170439,6 +170511,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	outsulkeila.cyou
 0.0.0.0	metrics-capacitor.outsystems.com
 0.0.0.0	outtasked.cfd
+0.0.0.0	outtaskhypoxis.cyou
 0.0.0.0	outtechnicalspiteful.com
 0.0.0.0	outtogetme.com
 0.0.0.0	outube.com
@@ -170654,6 +170727,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.ovumkc.com
 0.0.0.0	ovurfjpyhsidh.space
 0.0.0.0	gtm.ovusense.com
+0.0.0.0	ovvfhlxwujuls.online
 0.0.0.0	ovvghgmsdefhf.online
 0.0.0.0	ovwjauothlcix.site
 0.0.0.0	ovxbqejrplwam.space
@@ -170693,6 +170767,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	owhvuvjibjhu.in
 0.0.0.0	owixyzasgmdgl.website
 0.0.0.0	owjltsnxaoetm.site
+0.0.0.0	owkqueemctqaz.online
 0.0.0.0	data-5a078ffbef.owl-am-sonntag.de
 0.0.0.0	data-deb04a4388.owl-am-sonntag.de
 0.0.0.0	ad.owlair.net
@@ -175713,6 +175788,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sst.phiber.shop
 0.0.0.0	phicmune.net
 0.0.0.0	analytics.phidel.dev
+0.0.0.0	phidiacpodetia.com
 0.0.0.0	phidianowlet.com
 0.0.0.0	phidonatome.com
 0.0.0.0	phiglerdail.net
@@ -176854,6 +176930,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	gtm.piramidal.com.br
 0.0.0.0	dev.piramisfuggony.hu
 0.0.0.0	matomo.piranha-clamp.eu
+0.0.0.0	piranhaclavolapewing.cfd
 0.0.0.0	gtm-lp.pirapetinga.tur.br
 0.0.0.0	data.piraso.shop
 0.0.0.0	piwik.pirastro.com
@@ -177269,6 +177346,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	pjpvyafiviynd.space
 0.0.0.0	pjqchcfwtw.com
 0.0.0.0	pjqckrpgoufde.website
+0.0.0.0	pjqyqyeznfwof.online
 0.0.0.0	pjrkspcllfpji.online
 0.0.0.0	pjrtamlmqaaoe.space
 0.0.0.0	urnki.pjsalvage.com
@@ -178109,6 +178187,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	pliblcc.com
 0.0.0.0	capi.plica-gmbh.de
 0.0.0.0	capi.plica.ch
+0.0.0.0	plicalsmeekedgrisset.cfd
 0.0.0.0	analytics.plickers.com
 0.0.0.0	vsjaoa.plie.com.br
 0.0.0.0	sst.plieger.nl
@@ -183685,6 +183764,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ptwmemd.com
 0.0.0.0	ptwmjmp.com
 0.0.0.0	ptwrdz.live
+0.0.0.0	ptxavpuavrqfi.online
 0.0.0.0	ptxcfn.icu
 0.0.0.0	ptxlsfbohypue.site
 0.0.0.0	ptyceotacvpon.site
@@ -185533,6 +185613,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	bd888.qizuang.com
 0.0.0.0	qj6kft.casa
 0.0.0.0	qjcjjbrocheou.online
+0.0.0.0	qjdvzctoxrlbd.website
 0.0.0.0	qjfjhuwtczhjk.space
 0.0.0.0	qjgnmndhtsvks.site
 0.0.0.0	qjgqefrkcuokn.website
@@ -185672,6 +185753,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a.qncye.net
 0.0.0.0	qneshqafreref.site
 0.0.0.0	qnfhrgxttmget.site
+0.0.0.0	qngi4le5l43ro7j.cfd
 0.0.0.0	qnigoujoppspc.site
 0.0.0.0	qninldlbtihpt.space
 0.0.0.0	qnjpcchsedxxb.site
@@ -186060,6 +186142,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	qrayduqzmtuhl.online
 0.0.0.0	qrbbbsnqrdyei.site
 0.0.0.0	qrbptbpztjrwq.site
+0.0.0.0	qrbsawtrxfnaj.site
 0.0.0.0	c.qrdate.org
 0.0.0.0	qrdeojhkzcnux.online
 0.0.0.0	qrdtlsunudeoy.site
@@ -186556,6 +186639,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	quatangoral-b.com
 0.0.0.0	sst.quatrebrasbadhoevedorp.nl
 0.0.0.0	links.quatreepingles.fr
+0.0.0.0	quatrepellets.com
 0.0.0.0	server.quatrohabitos.com
 0.0.0.0	fapi.quatrokdecor.com.br
 0.0.0.0	a8cv.quattrocart.com
@@ -192992,6 +193076,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	rhhncfdhyaldm.online
 0.0.0.0	rhhqqdsjtyaga.site
 0.0.0.0	rhhr8j29prowl23k2xv4.cfd
+0.0.0.0	rhhyfythnddfu.space
 0.0.0.0	rhilxpozhkzrz.site
 0.0.0.0	rhinfyfqtvift.site
 0.0.0.0	sgtm.rhinnobr.com
@@ -193061,6 +193146,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	rhvnpgtxlnlmg.online
 0.0.0.0	rhwilclwgjqsd.online
 0.0.0.0	rhxdsplm.com
+0.0.0.0	rhxwdlaeydtfu.space
 0.0.0.0	server.rhyde.co
 0.0.0.0	edeals.rhymebiz.com
 0.0.0.0	crnyj.rhymesayers.com
@@ -193876,6 +193962,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	load.j8p4g.a13x.rivedroite-paris.com
 0.0.0.0	stape.rivelio.it
 0.0.0.0	rivelizio.com
+0.0.0.0	rivellunpower.cyou
 0.0.0.0	rivencairos-uk.com
 0.0.0.0	rivencairos.com
 0.0.0.0	rivencairos.digital
@@ -194065,6 +194152,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	rktsfkxisbrkk.space
 0.0.0.0	rktu.com
 0.0.0.0	rkuaqpagcofuy.online
+0.0.0.0	rkutszmusqvqu.online
 0.0.0.0	rkv1.com
 0.0.0.0	rkvhqhkztzlxk.website
 0.0.0.0	rkvjffidxfijg.space
@@ -196924,6 +197012,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	retail.rvrcstore.com
 0.0.0.0	eu.rvrcstore.net
 0.0.0.0	eur.rvrcstore.net
+0.0.0.0	rvrnfeialnzxz.online
 0.0.0.0	rvrpushserv.com
 0.0.0.0	rvrvqzbxqtmtz.online
 0.0.0.0	uwi34.rvs-products.nl
@@ -199651,6 +199740,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	load.data.schehl-analytics.de
 0.0.0.0	marketing.scheidingsprofs.nl
 0.0.0.0	schemecontinuingwinning.com
+0.0.0.0	schemerthraves.cfd
 0.0.0.0	tag.schemesmidias.com.br
 0.0.0.0	www.schemml.de
 0.0.0.0	server.schenkarconstruction.com
@@ -200035,6 +200125,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tr.scip.es
 0.0.0.0	metrics.scipharma.dz
 0.0.0.0	metrics.scipharma.shop
+0.0.0.0	scirpusacequia.com
 0.0.0.0	smetrics.scispectives.com
 0.0.0.0	scissorsstatement.com
 0.0.0.0	scixnmbaxkuls.space
@@ -200630,7 +200721,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	p.searchhub.io
 0.0.0.0	searchignite.com
 0.0.0.0	searchignited.com
-0.0.0.0	searchingredirect.com
 0.0.0.0	www.searchingzone.com
 0.0.0.0	searchinquire.com
 0.0.0.0	track.searchiq.co
@@ -200814,6 +200904,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.sebkort.com
 0.0.0.0	server.sebrae-sc.com.br
 0.0.0.0	sebsivtovqmnd.website
+0.0.0.0	sebundydis.com
 0.0.0.0	matomo.sec.uz
 0.0.0.0	load.stape.seca.fit
 0.0.0.0	sststape.secamoto.com
@@ -202577,6 +202668,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	server-side-tagging-wuwbpq6cpa-uc.a.run.app
 0.0.0.0	server-side-tagging-wxc52qxq3q-ey.a.run.app
 0.0.0.0	server-side-tagging-wzatzijzla-uc.a.run.app
+0.0.0.0	server-side-tagging-wzbehuitdq-uc.a.run.app
 0.0.0.0	server-side-tagging-x4vbg3cvqa-uc.a.run.app
 0.0.0.0	server-side-tagging-x6r5ykty6q-uc.a.run.app
 0.0.0.0	server-side-tagging-xd6cd3b5jq-uc.a.run.app
@@ -204939,6 +205031,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	shsrqndzhaqdo.site
 0.0.0.0	shstvvexwudrg.website
 0.0.0.0	cloud.shtate.world
+0.0.0.0	shtebhxutexmn.space
 0.0.0.0	shticksnorse.cfd
 0.0.0.0	shticksyahuna.com
 0.0.0.0	shtipukdnuusx.site
@@ -211986,6 +212079,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	awd.spochak.com
 0.0.0.0	dupab.spode.co.uk
 0.0.0.0	jfstv.spode.com
+0.0.0.0	spodesharpie.com
 0.0.0.0	partner.spodni-pradlo-rekova.cz
 0.0.0.0	spoedlyyhexxr.online
 0.0.0.0	spoiledglumscarecrow.com
@@ -214457,6 +214551,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ssgtm.dev.sterbc.com
 0.0.0.0	t.stereogum.com
 0.0.0.0	stereoproxy.com
+0.0.0.0	stereosnowts.cfd
 0.0.0.0	stereospoutfireextinguisher.com
 0.0.0.0	stereosuspension.com
 0.0.0.0	stereotypedsugar.com
@@ -219072,6 +219167,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	othisf.tagomago.pl
 0.0.0.0	tagon.co
 0.0.0.0	amazing.tagpeak.com
+0.0.0.0	tagpgilpafcpf.online
 0.0.0.0	stape.tagpro.com.br
 0.0.0.0	tagrpd.de
 0.0.0.0	partner.tagscreator.com
@@ -219959,6 +220055,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ssgtm.taskandpurpose.com
 0.0.0.0	cv.taskar.online
 0.0.0.0	taskdelight.com
+0.0.0.0	taskedbewigs.cyou
 0.0.0.0	starfish.taskflow.io
 0.0.0.0	ct.taskhuman.com
 0.0.0.0	ct-dev.taskhuman.com
@@ -222130,6 +222227,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	server.terrabrasilecoturismo.com.br
 0.0.0.0	api.terracasadecor.com.br
 0.0.0.0	terraceinterfering.com
+0.0.0.0	terracereads.com
 0.0.0.0	info.terracesatcloverwood.org
 0.0.0.0	sst.terracesmenswear.co.uk
 0.0.0.0	terraclicks.com
@@ -230198,6 +230296,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a8clk.adeliv.treasure-f.com
 0.0.0.0	a8cv.treasure-f.com
 0.0.0.0	treasure-flowsystems.com
+0.0.0.0	treasurealerts.com
 0.0.0.0	treasuredata.com
 0.0.0.0	affiliates.treasureisland.com
 0.0.0.0	ebis.treasurenet.jp
@@ -231177,6 +231276,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	view.truecorepanels.com
 0.0.0.0	rtk.trk.truecoverageplan.com
 0.0.0.0	truecrypt.fr
+0.0.0.0	truecrypt71a.com
 0.0.0.0	e.truedata.co
 0.0.0.0	um.truedecorate.com
 0.0.0.0	sgtm.trueeco.com.au
@@ -232211,7 +232311,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	tsadcebakufrd.site
 0.0.0.0	marketing.tsadvertising.com
 0.0.0.0	smetrics.tsakurai.org
-0.0.0.0	tsamzc.com
 0.0.0.0	stats.tsap.top
 0.0.0.0	tsapphires.buzz
 0.0.0.0	tsapphiresand.info
@@ -232843,6 +232942,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tuowknbkbwfve.online
 0.0.0.0	analytics.tupalo.com
 0.0.0.0	sgm.tupan.com.br
+0.0.0.0	tuparaquagglepanaka.cfd
 0.0.0.0	kpjeq.tupelogoods.com
 0.0.0.0	myunion1.tupians.com
 0.0.0.0	link.tupinambaenergia.com.br
@@ -233342,6 +233442,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	eventgw.twilio.com
 0.0.0.0	images.en25content.twilio.com
 0.0.0.0	sdkgw.us1.twilio.com
+0.0.0.0	twilletta.com
 0.0.0.0	twimg.cash
 0.0.0.0	cdn.twimg.stream
 0.0.0.0	kejreecs.twin.so
@@ -233717,7 +233818,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ss.tytex.de
 0.0.0.0	sgtm.tytod.com
 0.0.0.0	tyuhwlerptkcl.website
-0.0.0.0	tyuvefjdovhur.website
 0.0.0.0	clicks.tyuwq.com
 0.0.0.0	tyveriq.digital
 0.0.0.0	gtm.tyvor.com.br
@@ -235261,6 +235361,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	unbecominghall.com
 0.0.0.0	unbecominglamp.com
 0.0.0.0	pageviews.unbegames.com
+0.0.0.0	unbeingoutlies.rest
 0.0.0.0	unbelievablyabsolutely.com
 0.0.0.0	unbelievablybridgedonation.com
 0.0.0.0	ak.unblitzlean.com
@@ -236114,7 +236215,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	tgvpr.universalcolours.com
 0.0.0.0	universalconnectivity.com
 0.0.0.0	data.transact.universaldestinationsandexperiences.com
-0.0.0.0	universalfwding.com
 0.0.0.0	ss.universalhealthcareltd.com
 0.0.0.0	go.universalhealthpay.com
 0.0.0.0	data.mktg.universalhorrorunleashed.com
@@ -237727,7 +237827,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	utlymkolqtmnf.space
 0.0.0.0	utm-campaign.com
 0.0.0.0	utm.trafficmanager.net
-0.0.0.0	manage.utmj.org
 0.0.0.0	utmmanager.net
 0.0.0.0	utmostsecond.com
 0.0.0.0	look.utndln.com
@@ -237946,6 +238045,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uwoaptee.com
 0.0.0.0	uwppdmkzyykwk.site
 0.0.0.0	uwqxdgtenyjdd.online
+0.0.0.0	uwrvsjuziqpji.website
 0.0.0.0	pro.uwscompany.com
 0.0.0.0	uwsuss.top
 0.0.0.0	uwsxggozgndtg.online
@@ -238036,6 +238136,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uyriroadwtdwu.space
 0.0.0.0	uyruipmifdodo.space
 0.0.0.0	uyrxaojxhlahg.space
+0.0.0.0	uytlelkndbwmy.site
 0.0.0.0	uytxeqdovxhhx.site
 0.0.0.0	uyunad.com
 0.0.0.0	uyvgrrcqcvvjx.online
@@ -238089,6 +238190,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	uzrating.com
 0.0.0.0	uzsp2p4ca8.com
 0.0.0.0	uzt7ud70j1.com
+0.0.0.0	uztdjrbvwc.com
 0.0.0.0	uztnsoobcrzoy.site
 0.0.0.0	rtx.uztraeq.blog
 0.0.0.0	al.uzu-japan.com
@@ -249970,6 +250072,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	server.wilgnersilva.com.br
 0.0.0.0	analytics.wilhelm-fischer.de
 0.0.0.0	data-a2557095eb.wilhelmshaven.de
+0.0.0.0	wilkens-wohnstudio.de
 0.0.0.0	pine.wilkinsharley.com
 0.0.0.0	wilkkapitowin.store
 0.0.0.0	fjetd.wilko.com
@@ -250750,6 +250853,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	t733.wjcl.com
 0.0.0.0	wjefqoj3i8t9zi.rest
 0.0.0.0	wjeyvgrohtkhl.site
+0.0.0.0	wjfftszcsifvz.online
 0.0.0.0	skbx.wjfrenchandson.co.uk
 0.0.0.0	wjhbmpzfsrdxj.space
 0.0.0.0	axp.wjhl.com
@@ -251054,6 +251158,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	wnvqeizwbpads.online
 0.0.0.0	wnvszry.bond
 0.0.0.0	wnvxsbctvedod.online
+0.0.0.0	wnvzrzzmodfhd.site
 0.0.0.0	wnwtfmpsmslwi.site
 0.0.0.0	wnwvv2xjlf8q41oigi51.cfd
 0.0.0.0	webcontr.wnxe.de
@@ -253406,6 +253511,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	metrics.xe.com
 0.0.0.0	smetrics.xe.com
 0.0.0.0	xe1teq.ru
+0.0.0.0	xe9plzebu.com
 0.0.0.0	xeayxkzdnaqxq.site
 0.0.0.0	xeb3x4yj4t.com
 0.0.0.0	tern.xebel.co
@@ -255748,6 +255854,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	log.ybgaming777.net
 0.0.0.0	ybieggryuprfs.online
 0.0.0.0	ybifthgupqclf.online
+0.0.0.0	ybjagpyrwckaf.site
 0.0.0.0	ybjje1965kf5nxzbg.cyou
 0.0.0.0	ybjolykakvwnh.site
 0.0.0.0	ybkkmhbgecqip.online
@@ -257339,6 +257446,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	reporting.youview.tv
 0.0.0.0	sapi.youxbroker.com
 0.0.0.0	youxiaoad.com
+0.0.0.0	youyeshop.com
 0.0.0.0	tj.youzanyun.com
 0.0.0.0	pear.youzful-by-ca.fr
 0.0.0.0	wenxue.youzhicn.com
@@ -257913,6 +258021,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	yyselrqpyu.com
 0.0.0.0	yystzl.cn
 0.0.0.0	yysupnvlmqddp.site
+0.0.0.0	yytebuhqzmkag.space
 0.0.0.0	yyutojgxwznyq.site
 0.0.0.0	yyvvkczsfrlkn.online
 0.0.0.0	yywridi.cn
@@ -258663,6 +258772,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	zcxwmnfhcsbzm.website
 0.0.0.0	zcyllaortfdtu.site
 0.0.0.0	zczxejisvevhf.website
+0.0.0.0	zdabbhuxqiwxr.website
 0.0.0.0	analytics.zdassets.com
 0.0.0.0	zdbb.net
 0.0.0.0	zdbjccuxaectf.online
@@ -261059,6 +261169,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	zuujydolvhkzi.site
 0.0.0.0	zuukxvvp.com
 0.0.0.0	zuuvicdn.com
+0.0.0.0	zuvadtogdlaj.in
 0.0.0.0	zuverink.net
 0.0.0.0	zuvjenxhmiuhj.space
 0.0.0.0	zuvwhajyrtkfq.space
@@ -261222,6 +261333,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	zxgdbhbsiqdib.site
 0.0.0.0	zxgokjzrugpms.online
 0.0.0.0	zxgzgkqiqaqck.online
+0.0.0.0	zxhhijvqkzlin.website
 0.0.0.0	zxjnlsqprjjqo.space
 0.0.0.0	zxjshtdjvtfhb.site
 0.0.0.0	zxktxltwfpt.com
