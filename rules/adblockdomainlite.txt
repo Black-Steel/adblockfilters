@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261220103918
-! Last modified: 2026/12/20 10:39:18
-! Blocked domains: 5411
+! Version: 20261220215422
+! Last modified: 2026/12/20 21:54:22
+! Blocked domains: 5407
 !
 kwflvcdn.000dn.com
 img.0279.net
@@ -123,6 +123,7 @@ d1.1ppt.com
 1s8zfj6p4.com
 1tlm.cn
 1tvg524vih.com
+1wkg.cn
 www.wowjs.1www.cn
 20091222.com
 210189.com
@@ -267,6 +268,7 @@ a.52zxw.com
 54kefu.net
 55.la
 555sq.com.cn
+5566333.cn
 55726zubo56686.com
 acs.56.com
 acs.agent.56.com
@@ -397,7 +399,6 @@ ad-scope.com.cn
 ad7.com
 adbxb.com
 adcome.cn
-addsoprtoutlet.shop
 adfunlink.com
 adfuture.cn
 xadsmartget.adgain.cn
@@ -939,7 +940,6 @@ data.bilibili.com
 interface.bilibili.com
 miniapp.bilibili.com
 line1-log.biligame.net
-line3-adscore-api.biligame.net
 httpdns.bilivideo.com
 mcdn.bilivideo.com
 ai.bioon.com
@@ -953,7 +953,6 @@ bjmantis.net
 bjvvqu.cn
 bjzksj.com.cn
 gg.blueidea.com
-track.bluexad.ai
 bncqucpia.com
 smetrics.boehringer-ingelheim.cn
 click.bokecc.com
@@ -1425,7 +1424,6 @@ p2perrorlog.douyucdn.cn
 p2plive-ali.douyucdn.cn
 p2plive-ws.douyucdn.cn
 p2plog.douyucdn.cn
-rtbapi.douyucdn.cn
 stun.douyucdn.cn
 stun1.douyucdn.cn
 dotcounter.douyutv.com
@@ -1660,7 +1658,6 @@ log3-applog-lf.fqnovel.com
 mon11-misc.fqnovel.com
 mon11-misc-lf.fqnovel.com
 mon11-misc-lq.fqnovel.com
-mon3-misc.fqnovel.com
 mon3-misc-lf.fqnovel.com
 rtlog5-applog-lf.fqnovel.com
 fqxkj.cn
@@ -2048,7 +2045,6 @@ api-4know-em.hismarttv.com
 api-cloudfalcon.hismarttv.com
 api-dynhost.hismarttv.com
 api-gps.hismarttv.com
-api-gps-em.hismarttv.com
 api-gps-eu.hismarttv.com
 api-gps-na.hismarttv.com
 api-gps-sa.hismarttv.com
@@ -2128,7 +2124,6 @@ hpiekt.cn
 hpplay.cn
 cdn.hpplay.com.cn
 h5.hpplay.com.cn
-leboapi.hpplay.com.cn
 hqcqz2.cn
 supertest.hqsmartcloud.com
 support.hqts.com
@@ -3143,7 +3138,6 @@ niuk12020gi.com
 njzyjy.cn
 nkscdn.com
 ad.nmjsjs.com
-nnuc.cn
 analytics.notegen.top
 web.novogene.com
 grow.nowcoder.com
@@ -3287,7 +3281,6 @@ open.play.cn
 bdx.playnext.cn
 pmensrl.cn
 pmvlwjy.cn
-po1c0tw4b2.com
 dluat.pokerbros.net
 i.pokerbros.net
 polyfill-js.cn
@@ -3350,6 +3343,7 @@ qf51ho9qtz.com
 qfcdgy.cn
 qguwoq.cn
 qh7ptb6mc.com
+qhdjhsc.com
 jspassport.ssl.qhimg.com
 qhkxs.cn
 c.qiandao.cn
@@ -3974,6 +3968,7 @@ show.ssports.com
 3.ssqzj.com
 sssxwsry.com
 star8.net
+stargame.com
 static-resources.workers.dev
 staticfile.net
 staticfile.org
@@ -4161,7 +4156,6 @@ adexpo.tencentmusic.com
 adstats.tencentmusic.com
 report.tencentmusic.com
 answers.teradata.com.cn
-tgfyq.cn
 th7.cn
 thecouriergy.cc
 rudtrack.theepochtimes.com
@@ -4258,6 +4252,7 @@ transplantation.org.cn
 ubt-sin.tripcdn.com
 ta.trs.cn
 truly0-nisi31.cfd
+truly0-sit7.cfd
 truly1-aut11.cfd
 truly1-quam7.cfd
 truly2-est68.cfd
@@ -4271,6 +4266,7 @@ truly5-voluptates46.cfd
 truly6-sequi12.cfd
 truly7-rerum96.cfd
 truly8-alias34.cfd
+truly8-aut75.cfd
 truly8-et66.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
@@ -4770,7 +4766,7 @@ perfsight.wetest.net
 htrace.wetvinfo.com
 intl-sdklog.whyrtc.com
 log.wifi.com
-wifi33.com
+a.wifi33.com
 stats.wiirhan.top
 winads.cn
 winbaicai.com
