@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261225114129
-! Last modified: 2026/12/25 11:41:29
-! Blocked domains: 5622
+! Version: 20261225231908
+! Last modified: 2026/12/25 23:19:08
+! Blocked domains: 5671
 !
 kwflvcdn.000dn.com
 008k.com
@@ -146,7 +146,6 @@ bd-retrieval1.2345.com
 bdcode.2345.com
 ggcode.2345.com
 25662zubo23739.com
-258zw.com
 25t9uxgnx.com
 2607.cn
 26zsd.cn
@@ -188,6 +187,7 @@ papi.look.360.cn
 pscan.f.360.cn
 pub.se.360.cn
 qurl.f.360.cn
+s.360.cn
 s.f.360.cn
 soft.data.weather.360.cn
 softdl4.360.cn
@@ -460,6 +460,7 @@ adreal.cn
 ads234.com
 ads360.cn
 adsage.cn
+adsaide.cn
 adsame.com
 adseye.com
 logrcv.adseyeservice.com
@@ -549,6 +550,11 @@ akrwi.cn
 akydw.com
 tracker-prd.aldi.com.cn
 smetrics.alfalaval.cn
+ali-vg-track.algogear.com
+alisg-agg-track.algogear.com
+fk-track.algogear.com
+gcpnl-track.algogear.com
+vg-track.algogear.com
 dsp.ali213.net
 jpay.aliapp.com
 cdn.ynuf.aliapp.org
@@ -789,7 +795,6 @@ collect.babybus.com
 tjinit-event.babybus.com
 tjinit-global-register.babybus.com
 qmlog.baertt.com
-bagletantle.top
 advertise.baicizhan.com
 events.baicizhan.com
 a.baidinet.com
@@ -932,6 +937,7 @@ znsv.baidu.com
 httpdns.baidubce.com
 baidustatic.com
 baifendian.com
+ad.baihemob.com
 pic.baihuawen.cn
 baihuwang.com
 baixing.com
@@ -1030,6 +1036,7 @@ bjvvqu.cn
 bjzksj.com.cn
 bjzm365.com
 bkujqma.cn
+data.2ask.blue.com.hk
 gg.blueidea.com
 fpbbdx2.bmcx.com
 bncqucpia.com
@@ -1109,6 +1116,7 @@ v2-feed-ad.ap4r.com.w.cdngslb.com
 sgtm.dhgate.com.cdngtm.com
 httpdns.c.cdnhwc2.com
 httpdns1.cc.cdnhwc5.com
+adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 ad.cdnjm.cn
 syh-imp.cdnjtzy.com
 cdnmaster.cn
@@ -1456,7 +1464,9 @@ dhlrsstoaw.cc
 dhlrsttoaw.cc
 diannaodian.com
 catfront.dianping.com
+mlog.dianping.com
 dianru.com
+ads.didiglobal.com
 omgup.didiglobal.com
 digibizhub.com
 digital-control.com.cn
@@ -1611,7 +1621,6 @@ jge342-dp9vrjz24m7e.edgeone.dev
 logical-azure-prshdbmj.edgeone.dev
 omo231-dpec6u22tol4.edgeone.dev
 outlookdformocummentorder-dpd1m72zp826.edgeone.dev
-portalportalportalportalportal.edgeone.dev
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 rdghjhktgn-dprbztzfr2ic.edgeone.dev
 suldan-dpgdx8ln8j5x.edgeone.dev
@@ -1924,6 +1933,7 @@ cpux.gmud.top
 ad.gmw.cn
 channel-analysis-js.gmw.cn
 i1.go2yd.com
+si1.go2yd.com
 godloveme.cn
 goforandroid.com
 gojunkclean.cn
@@ -2022,6 +2032,7 @@ hanlanad.com
 s1.hanlinzhijia.com
 as1.m.hao123.com
 mini.hao123.com
+api.haobird.site
 2.haoxue360.com
 log.dc.cn.happyelements.com
 hapying.com
@@ -2094,6 +2105,7 @@ dragate-sg.dc.heytapmobi.com
 epoch-id.cdo.heytapmobi.com
 httpdns.ocloud.heytapmobi.com
 i-sg01a.ocloud.heytapmobi.com
+iot-earbuds-cn.heytapmobi.com
 mdp-usertrace-cn.heytapmobi.com
 obus-cn.dc.heytapmobi.com
 obus-conf-cn.heytapmobi.com
@@ -2263,6 +2275,7 @@ hpiekt.cn
 hpplay.cn
 cdn.hpplay.com.cn
 h5.hpplay.com.cn
+leboapi.hpplay.com.cn
 hqcqz2.cn
 supertest.hqsmartcloud.com
 support.hqts.com
@@ -2447,6 +2460,7 @@ ipinyou.com.cn
 iplogger.cn
 ibd-as-api.iq.com
 act.vip.iqiyi.com
+api.cupid.iqiyi.com
 apisgame.iqiyi.com
 c.uaa.iqiyi.com
 cards-css.iqiyi.com
@@ -2611,6 +2625,7 @@ app-analytics.jtexpress.com.cn
 lm10111.jtrincc.cn
 juandou.com
 jubaoke.cn
+analytics.julebu.co
 junshi8181.com
 y1.junshitt.com
 css.juqingba.cn
@@ -2893,6 +2908,7 @@ s-webp2p.letv.com
 static.app.m.letv.com
 i0.letvimg.com
 i3.letvimg.com
+posthog.levacp.com
 lfjtiuy.cn
 lgygy.cn
 lhgwcvw.cn
@@ -3060,6 +3076,7 @@ by.tv.global.mi.com
 ca.tv.global.mi.com
 ch.tv.global.mi.com
 cl.tv.global.mi.com
+cr.tv.global.mi.com
 d.g.mi.com
 de.tv.global.mi.com
 eg.tv.global.mi.com
@@ -3238,6 +3255,7 @@ cdnovs.multiopen.cn
 mto.multiopen.cn
 a.munters.cn
 mvamnng.cn
+my-hr.cn
 apiyd.my91app.com
 mya2pg8cdg.com
 sqdd.myapp.com
@@ -3398,6 +3416,7 @@ oqyiapj.cn
 orcaslicer.cn
 visit.oschina.net
 ad.otomedream.com
+oupeng.com
 ad.ourgame.com
 ourl.cn
 ad.ourplay.com.cn
@@ -3413,6 +3432,7 @@ oyz61nhz8.com
 p0yixb3wfv.com
 p2cdn.com
 p74ugyuur.com
+paddlewaver.com
 pagechoice.com
 pagechoice.net
 paime.com
@@ -3488,6 +3508,7 @@ as.aplus.pptv.com
 de.as.pptv.com
 jp.as.pptv.com
 pp2.pptv.com
+pub.aplus.pptv.com
 pqjprom.cn
 notify.pray.com
 prdohgp.cn
@@ -3561,6 +3582,7 @@ kf.qingwk.com
 log.qiniuapi.com
 kbae.qiqqh.cn
 qishui-douyln.com.cn
+qishui-vip.com.cn
 qishui.bj.cn
 stats.qiumibao.com
 webstat.qiumibao.com
@@ -3826,6 +3848,7 @@ rcqmvmq.cn
 rdbousn.cn
 reachmax.cn
 in-ilockcardf.realme.com
+iot-cn-logser.realme.com
 iot-eu-logser.realme.com
 iot-in-logser.realme.com
 iot-logser.realme.com
@@ -3850,6 +3873,7 @@ info.revvity.com.cn
 track.msadcenter.rfjq.com
 richh.cn
 ad.richmob.cn
+river-pine-cdn-57.workers.dev
 bi-tracker-global.rivergame.net
 rkcfmfm97.com
 apm-fe.rnote.com
@@ -3942,6 +3966,9 @@ shenshiads.com
 hm.e.shifen.com
 httpdns.n.shifen.com
 jpaasne.e.shifen.com
+mobads-logs.e.shifen.com
+shihuo-new.log.shihuocdn.cn
+shihuo.log.shihuocdn.cn
 statichf.shihuocdn.cn
 shilian168.cn
 metrics-v1.shiyue.com
@@ -4027,6 +4054,7 @@ static-us-img.skywork.ai
 analytics.skywt.cn
 fpa-events.slate.com
 track.slideshare.net
+sm-tc.cn
 c.sm.cn
 hc-ssp.sm.cn
 huichuan.sm.cn
@@ -4264,6 +4292,7 @@ huodong.m.taobao.com
 hybrid.miniapp.taobao.com
 m-adash.m.taobao.com
 m.simba.taobao.com
+mclick.simba.taobao.com
 nbsdk-baichuan.taobao.com
 openjmacs.m.taobao.com
 pcookie.taobao.com
@@ -4309,8 +4338,8 @@ tracking.tdk.cn
 tdlop7tsme.com
 log.tec73.com
 tongji.techweb.com.cn
-lpbhnv.telemundolasvegas.com
 data.tempersyi.com
+inland-sdklog.trtc.tencent-cloud.com
 apd-pcdnvodstat.teg.tencent-cloud.net
 apd-pcdnwxlogin.teg.tencent-cloud.net
 apd-pcdnwxnat.teg.tencent-cloud.net
@@ -4398,6 +4427,7 @@ site-p2p-ads.tngdigital.com.my
 tnjvz.cn
 pxx.tnklrs.cn
 hbv.tobeacon.cn
+tobidad.com
 abtest.todesk.com
 st.todesk.com
 todesk-log-upload.todesk.com
@@ -4451,11 +4481,15 @@ ta.trs.cn
 truly0-nisi31.cfd
 truly0-sit7.cfd
 truly1-aut11.cfd
+truly1-excepturi91.cfd
 truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
+truly3-enim14.cfd
 truly3-tempore86.cfd
+truly4-aut93.cfd
 truly4-enim72.cfd
+truly4-modi90.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
 truly5-nulla49.cfd
@@ -4468,6 +4502,7 @@ truly8-ad24.cfd
 truly8-alias34.cfd
 truly8-aut75.cfd
 truly8-et66.cfd
+truly8-illum97.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
 truly9-id80.cfd
@@ -4787,11 +4822,20 @@ in-vpushonrt-stsdk.vivoglobal.com
 in-vpushort-stsdk.vivoglobal.com
 kz-cname-sin01-bigdata.vivoglobal.com
 kz-cota.vivoglobal.com
+kz-err-up.vivoglobal.com
 kz-onrt-stsdk.vivoglobal.com
+kz-ort-stsdk.vivoglobal.com
 kz-p.vivoglobal.com
+kz-pnrt-stsdk.vivoglobal.com
 kz-prt-stsdk.vivoglobal.com
+kz-romsp-unifyconfig.vivoglobal.com
+kz-st-exappupgrade.vivoglobal.com
+kz-st-sl.vivoglobal.com
+kz-stsdk.vivoglobal.com
 kz-timesync.vivoglobal.com
+kz-vcode-api.vivoglobal.com
 kz-vcode-od.vivoglobal.com
+kz-vcode-or.vivoglobal.com
 mx-album-api.vivoglobal.com
 mx-cota.vivoglobal.com
 mx-domaincfg.vivoglobal.com
@@ -4967,6 +5011,7 @@ count.west263.com
 perfsight.wetest.net
 htrace.wetvinfo.com
 w.whydqy.cn
+intl-sdklog.whyrtc.com
 log.wifi.com
 stats.wiirhan.top
 winads.cn
@@ -5210,6 +5255,7 @@ xinbo-lora.cn
 ip.xindong.com
 logc-sg.tsd.xindong.com
 ichc1.xinglinpukang.com
+www.xingpingmaoyi.cn
 reactor.xingye.work
 a2.xinhuanet.com
 xinlimaoyi2.xinlimaoyi.cn
@@ -5337,6 +5383,7 @@ yitongwl.cn
 yiwk.com
 wr.yiyouliao.com
 js.yjbys.com
+qpb1.sohu.com.cname209.yjs-cdn.com
 l.ykimg.com
 yklfg.cn
 ykotyeo.cn
@@ -5560,6 +5607,7 @@ mssdk5-normal-lq.zijieapi.com
 os-mon.zijieapi.com
 pc-mon.zijieapi.com
 polaris.zijieapi.com
+polaris3-normal-gl2.zijieapi.com
 polaris3-normal-hl.zijieapi.com
 polaris3-normal-lf.zijieapi.com
 polaris3-normal-lq.zijieapi.com
@@ -5625,6 +5673,7 @@ httpdns.zybang.com
 syh.zybang.com
 stats.zynreel.com
 zyxyfy.com
+zzisnvb.cn
 cfgc.zztfly.com
 log-auth.zztfly.com
 upc.zztfly.com
