@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261226113953
-# Last modified: 2026/12/26 11:39:53
-# Blocked domains: 5666
+# Version: 20261226223209
+# Last modified: 2026/12/26 22:32:09
+# Blocked domains: 5662
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -232,7 +232,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	softdl.360tpcdn.com
 0.0.0.0	365dmp.com
 0.0.0.0	adx.36kr.com
-0.0.0.0	ad.2ocx.60.37.cn
 0.0.0.0	mail1.371.net
 0.0.0.0	37cs.com
 0.0.0.0	37rk0rihje.com
@@ -301,7 +300,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	54kefu.net
 0.0.0.0	55.la
 0.0.0.0	555sq.com.cn
-0.0.0.0	5566333.cn
 0.0.0.0	55726zubo56686.com
 0.0.0.0	win.down.55kantu.com
 0.0.0.0	acs.56.com
@@ -538,6 +536,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	brc2.aigrammar.net
 0.0.0.0	aihaoduo.cn
 0.0.0.0	ailvgo.com
+0.0.0.0	ainb12251zh.com
 0.0.0.0	atiws.aipai.com
 0.0.0.0	mlog.aipai.com
 0.0.0.0	metrics.airasia.com
@@ -737,6 +736,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	app-analytics-services.com
 0.0.0.0	app-measurement.com
 0.0.0.0	mobile.appchina.com
+0.0.0.0	appdriver.cn
 0.0.0.0	feedbackws.fe.apple-dns.cn
 0.0.0.0	metrics.fe.apple-dns.cn
 0.0.0.0	iadcontent.apple.com
@@ -1819,7 +1819,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	fugetech.com
 0.0.0.0	adm.funshion.com
 0.0.0.0	jobsfe.funshion.com
-0.0.0.0	neirong.funshion.com
 0.0.0.0	po.funshion.com
 0.0.0.0	pub.funshion.com
 0.0.0.0	pv.funshion.com
@@ -3004,7 +3003,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	euadsapi.manhuaren.com
 0.0.0.0	manyou.com
 0.0.0.0	umami.mao.fan
-0.0.0.0	ad.maoyan.com
 0.0.0.0	adx.maplehaze.cn
 0.0.0.0	sdk.markmedia.com.cn
 0.0.0.0	mathtype.cn
@@ -3887,7 +3885,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.msadcenter.rfjq.com
 0.0.0.0	richh.cn
 0.0.0.0	ad.richmob.cn
-0.0.0.0	river-pine-cdn-57.workers.dev
 0.0.0.0	bi-tracker-global.rivergame.net
 0.0.0.0	rkcfmfm97.com
 0.0.0.0	apm-fe.rnote.com
@@ -3986,7 +3983,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	statichf.shihuocdn.cn
 0.0.0.0	shilian168.cn
 0.0.0.0	metrics-v1.shiyue.com
-0.0.0.0	ad.shobo.cn
 0.0.0.0	1.shopit.cn
 0.0.0.0	shoppkk.com
 0.0.0.0	ads-shopping.shouqianba.com
@@ -4050,7 +4046,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	saxn.sina.com.cn
 0.0.0.0	sbeacon.sina.com.cn
 0.0.0.0	slog.sina.com.cn
-0.0.0.0	woocall.sina.com.cn
 0.0.0.0	s3.pfp.sina.net
 0.0.0.0	ad.us.sinaimg.cn
 0.0.0.0	newspush.sinajs.cn
@@ -4201,6 +4196,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	show.ssports.com
 0.0.0.0	3.ssqzj.com
 0.0.0.0	star8.net
+0.0.0.0	img.starpc.cn
 0.0.0.0	static-resources.workers.dev
 0.0.0.0	staticfile.net
 0.0.0.0	staticfile.org
@@ -4964,6 +4960,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	w97nv5ibv4.com
 0.0.0.0	tongdun-fingerprint.walmartmobile.cn
 0.0.0.0	analytics.med.wanfangdata.com.cn
+0.0.0.0	medad.med.wanfangdata.com.cn
 0.0.0.0	mlog.wangsu.com
 0.0.0.0	analytics.wangzhanmao.com
 0.0.0.0	analytics.wanmei.com
@@ -5306,7 +5303,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.xtdrug.com
 0.0.0.0	xtianqi.com.cn
 0.0.0.0	xtjpdfr.cn
-0.0.0.0	ad.xuanheng03.cn
 0.0.0.0	xueaaaw.cn
 0.0.0.0	dove.xueqiu.com
 0.0.0.0	ghghgf.xuexiwa.com

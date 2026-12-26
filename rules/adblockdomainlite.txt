@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261226113953
-! Last modified: 2026/12/26 11:39:53
-! Blocked domains: 5666
+! Version: 20261226223209
+! Last modified: 2026/12/26 22:32:09
+! Blocked domains: 5662
 !
 kwflvcdn.000dn.com
 008k.com
@@ -217,7 +217,6 @@ hot.m.shouji.360tpcdn.com
 softdl.360tpcdn.com
 365dmp.com
 adx.36kr.com
-ad.2ocx.60.37.cn
 mail1.371.net
 37cs.com
 37rk0rihje.com
@@ -286,7 +285,6 @@ a.52zxw.com
 54kefu.net
 55.la
 555sq.com.cn
-5566333.cn
 55726zubo56686.com
 win.down.55kantu.com
 acs.56.com
@@ -523,6 +521,7 @@ brc.aigrammar.net
 brc2.aigrammar.net
 aihaoduo.cn
 ailvgo.com
+ainb12251zh.com
 atiws.aipai.com
 mlog.aipai.com
 metrics.airasia.com
@@ -722,6 +721,7 @@ app-analytics-services-att.com
 app-analytics-services.com
 app-measurement.com
 mobile.appchina.com
+appdriver.cn
 feedbackws.fe.apple-dns.cn
 metrics.fe.apple-dns.cn
 iadcontent.apple.com
@@ -1804,7 +1804,6 @@ fucnm.com
 fugetech.com
 adm.funshion.com
 jobsfe.funshion.com
-neirong.funshion.com
 po.funshion.com
 pub.funshion.com
 pv.funshion.com
@@ -2989,7 +2988,6 @@ bi.manhuaren.com
 euadsapi.manhuaren.com
 manyou.com
 umami.mao.fan
-ad.maoyan.com
 adx.maplehaze.cn
 sdk.markmedia.com.cn
 mathtype.cn
@@ -3872,7 +3870,6 @@ info.revvity.com.cn
 track.msadcenter.rfjq.com
 richh.cn
 ad.richmob.cn
-river-pine-cdn-57.workers.dev
 bi-tracker-global.rivergame.net
 rkcfmfm97.com
 apm-fe.rnote.com
@@ -3971,7 +3968,6 @@ shihuo.log.shihuocdn.cn
 statichf.shihuocdn.cn
 shilian168.cn
 metrics-v1.shiyue.com
-ad.shobo.cn
 1.shopit.cn
 shoppkk.com
 ads-shopping.shouqianba.com
@@ -4035,7 +4031,6 @@ sax.sina.com.cn
 saxn.sina.com.cn
 sbeacon.sina.com.cn
 slog.sina.com.cn
-woocall.sina.com.cn
 s3.pfp.sina.net
 ad.us.sinaimg.cn
 newspush.sinajs.cn
@@ -4186,6 +4181,7 @@ data.ssports.com
 show.ssports.com
 3.ssqzj.com
 star8.net
+img.starpc.cn
 static-resources.workers.dev
 staticfile.net
 staticfile.org
@@ -4949,6 +4945,7 @@ w8.com.cn
 w97nv5ibv4.com
 tongdun-fingerprint.walmartmobile.cn
 analytics.med.wanfangdata.com.cn
+medad.med.wanfangdata.com.cn
 mlog.wangsu.com
 analytics.wangzhanmao.com
 analytics.wanmei.com
@@ -5291,7 +5288,6 @@ xt8esrr.com
 ad.xtdrug.com
 xtianqi.com.cn
 xtjpdfr.cn
-ad.xuanheng03.cn
 xueaaaw.cn
 dove.xueqiu.com
 ghghgf.xuexiwa.com

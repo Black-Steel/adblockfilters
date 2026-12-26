@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261226113953
-# Last modified: 2026/12/26 11:39:53
-# Blocked domains: 5666
+# Version: 20261226223210
+# Last modified: 2026/12/26 22:32:10
+# Blocked domains: 5662
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -217,7 +217,6 @@ hot.m.shouji.360tpcdn.com @ads
 softdl.360tpcdn.com @ads
 365dmp.com @ads
 adx.36kr.com @ads
-ad.2ocx.60.37.cn @ads
 mail1.371.net @ads
 37cs.com @ads
 37rk0rihje.com @ads
@@ -286,7 +285,6 @@ a.52zxw.com @ads
 54kefu.net @ads
 55.la @ads
 555sq.com.cn @ads
-5566333.cn @ads
 55726zubo56686.com @ads
 win.down.55kantu.com @ads
 acs.56.com @ads
@@ -523,6 +521,7 @@ brc.aigrammar.net @ads
 brc2.aigrammar.net @ads
 aihaoduo.cn @ads
 ailvgo.com @ads
+ainb12251zh.com @ads
 atiws.aipai.com @ads
 mlog.aipai.com @ads
 metrics.airasia.com @ads
@@ -722,6 +721,7 @@ app-analytics-services-att.com @ads
 app-analytics-services.com @ads
 app-measurement.com @ads
 mobile.appchina.com @ads
+appdriver.cn @ads
 feedbackws.fe.apple-dns.cn @ads
 metrics.fe.apple-dns.cn @ads
 iadcontent.apple.com @ads
@@ -1804,7 +1804,6 @@ fucnm.com @ads
 fugetech.com @ads
 adm.funshion.com @ads
 jobsfe.funshion.com @ads
-neirong.funshion.com @ads
 po.funshion.com @ads
 pub.funshion.com @ads
 pv.funshion.com @ads
@@ -2989,7 +2988,6 @@ bi.manhuaren.com @ads
 euadsapi.manhuaren.com @ads
 manyou.com @ads
 umami.mao.fan @ads
-ad.maoyan.com @ads
 adx.maplehaze.cn @ads
 sdk.markmedia.com.cn @ads
 mathtype.cn @ads
@@ -3872,7 +3870,6 @@ info.revvity.com.cn @ads
 track.msadcenter.rfjq.com @ads
 richh.cn @ads
 ad.richmob.cn @ads
-river-pine-cdn-57.workers.dev @ads
 bi-tracker-global.rivergame.net @ads
 rkcfmfm97.com @ads
 apm-fe.rnote.com @ads
@@ -3971,7 +3968,6 @@ shihuo.log.shihuocdn.cn @ads
 statichf.shihuocdn.cn @ads
 shilian168.cn @ads
 metrics-v1.shiyue.com @ads
-ad.shobo.cn @ads
 1.shopit.cn @ads
 shoppkk.com @ads
 ads-shopping.shouqianba.com @ads
@@ -4035,7 +4031,6 @@ sax.sina.com.cn @ads
 saxn.sina.com.cn @ads
 sbeacon.sina.com.cn @ads
 slog.sina.com.cn @ads
-woocall.sina.com.cn @ads
 s3.pfp.sina.net @ads
 ad.us.sinaimg.cn @ads
 newspush.sinajs.cn @ads
@@ -4186,6 +4181,7 @@ data.ssports.com @ads
 show.ssports.com @ads
 3.ssqzj.com @ads
 star8.net @ads
+img.starpc.cn @ads
 static-resources.workers.dev @ads
 staticfile.net @ads
 staticfile.org @ads
@@ -4949,6 +4945,7 @@ w8.com.cn @ads
 w97nv5ibv4.com @ads
 tongdun-fingerprint.walmartmobile.cn @ads
 analytics.med.wanfangdata.com.cn @ads
+medad.med.wanfangdata.com.cn @ads
 mlog.wangsu.com @ads
 analytics.wangzhanmao.com @ads
 analytics.wanmei.com @ads
@@ -5291,7 +5288,6 @@ xt8esrr.com @ads
 ad.xtdrug.com @ads
 xtianqi.com.cn @ads
 xtjpdfr.cn @ads
-ad.xuanheng03.cn @ads
 xueaaaw.cn @ads
 dove.xueqiu.com @ads
 ghghgf.xuexiwa.com @ads

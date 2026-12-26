@@ -3,9 +3,9 @@
 # Description: 适用于 DNSMasq 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnsmasqlite.txt
-# Version: 20261226113953
-# Last modified: 2026/12/26 11:39:53
-# Blocked domains: 5666
+# Version: 20261226223209
+# Last modified: 2026/12/26 22:32:09
+# Blocked domains: 5662
 #
 local=/kwflvcdn.000dn.com/
 local=/008k.com/
@@ -217,7 +217,6 @@ local=/hot.m.shouji.360tpcdn.com/
 local=/softdl.360tpcdn.com/
 local=/365dmp.com/
 local=/adx.36kr.com/
-local=/ad.2ocx.60.37.cn/
 local=/mail1.371.net/
 local=/37cs.com/
 local=/37rk0rihje.com/
@@ -286,7 +285,6 @@ local=/53kf.com/
 local=/54kefu.net/
 local=/55.la/
 local=/555sq.com.cn/
-local=/5566333.cn/
 local=/55726zubo56686.com/
 local=/win.down.55kantu.com/
 local=/acs.56.com/
@@ -523,6 +521,7 @@ local=/brc.aigrammar.net/
 local=/brc2.aigrammar.net/
 local=/aihaoduo.cn/
 local=/ailvgo.com/
+local=/ainb12251zh.com/
 local=/atiws.aipai.com/
 local=/mlog.aipai.com/
 local=/metrics.airasia.com/
@@ -722,6 +721,7 @@ local=/app-analytics-services-att.com/
 local=/app-analytics-services.com/
 local=/app-measurement.com/
 local=/mobile.appchina.com/
+local=/appdriver.cn/
 local=/feedbackws.fe.apple-dns.cn/
 local=/metrics.fe.apple-dns.cn/
 local=/iadcontent.apple.com/
@@ -1804,7 +1804,6 @@ local=/fucnm.com/
 local=/fugetech.com/
 local=/adm.funshion.com/
 local=/jobsfe.funshion.com/
-local=/neirong.funshion.com/
 local=/po.funshion.com/
 local=/pub.funshion.com/
 local=/pv.funshion.com/
@@ -2989,7 +2988,6 @@ local=/bi.manhuaren.com/
 local=/euadsapi.manhuaren.com/
 local=/manyou.com/
 local=/umami.mao.fan/
-local=/ad.maoyan.com/
 local=/adx.maplehaze.cn/
 local=/sdk.markmedia.com.cn/
 local=/mathtype.cn/
@@ -3872,7 +3870,6 @@ local=/info.revvity.com.cn/
 local=/track.msadcenter.rfjq.com/
 local=/richh.cn/
 local=/ad.richmob.cn/
-local=/river-pine-cdn-57.workers.dev/
 local=/bi-tracker-global.rivergame.net/
 local=/rkcfmfm97.com/
 local=/apm-fe.rnote.com/
@@ -3971,7 +3968,6 @@ local=/shihuo.log.shihuocdn.cn/
 local=/statichf.shihuocdn.cn/
 local=/shilian168.cn/
 local=/metrics-v1.shiyue.com/
-local=/ad.shobo.cn/
 local=/1.shopit.cn/
 local=/shoppkk.com/
 local=/ads-shopping.shouqianba.com/
@@ -4035,7 +4031,6 @@ local=/sax.sina.com.cn/
 local=/saxn.sina.com.cn/
 local=/sbeacon.sina.com.cn/
 local=/slog.sina.com.cn/
-local=/woocall.sina.com.cn/
 local=/s3.pfp.sina.net/
 local=/ad.us.sinaimg.cn/
 local=/newspush.sinajs.cn/
@@ -4186,6 +4181,7 @@ local=/data.ssports.com/
 local=/show.ssports.com/
 local=/3.ssqzj.com/
 local=/star8.net/
+local=/img.starpc.cn/
 local=/static-resources.workers.dev/
 local=/staticfile.net/
 local=/staticfile.org/
@@ -4949,6 +4945,7 @@ local=/w8.com.cn/
 local=/w97nv5ibv4.com/
 local=/tongdun-fingerprint.walmartmobile.cn/
 local=/analytics.med.wanfangdata.com.cn/
+local=/medad.med.wanfangdata.com.cn/
 local=/mlog.wangsu.com/
 local=/analytics.wangzhanmao.com/
 local=/analytics.wanmei.com/
@@ -5291,7 +5288,6 @@ local=/xt8esrr.com/
 local=/ad.xtdrug.com/
 local=/xtianqi.com.cn/
 local=/xtjpdfr.cn/
-local=/ad.xuanheng03.cn/
 local=/xueaaaw.cn/
 local=/dove.xueqiu.com/
 local=/ghghgf.xuexiwa.com/
