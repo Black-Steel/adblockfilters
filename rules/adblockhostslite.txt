@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261227110931
-# Last modified: 2026/12/27 11:09:31
-# Blocked domains: 5641
+# Version: 20261227225633
+# Last modified: 2026/12/27 22:56:33
+# Blocked domains: 5669
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -232,6 +232,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	softdl.360tpcdn.com
 0.0.0.0	365dmp.com
 0.0.0.0	adx.36kr.com
+0.0.0.0	ad.2ocx.60.37.cn
 0.0.0.0	mail1.371.net
 0.0.0.0	37cs.com
 0.0.0.0	37rk0rihje.com
@@ -573,7 +574,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	jpay.aliapp.com
 0.0.0.0	cdn.ynuf.aliapp.org
 0.0.0.0	umdc.aliapp.org
-0.0.0.0	us.ynuf.aliapp.org
 0.0.0.0	abtest.alibaba.com
 0.0.0.0	adashx.ut.alibaba.com
 0.0.0.0	aplus.alibaba.com
@@ -796,8 +796,10 @@ ff02::3	ip6-allhosts
 0.0.0.0	awyyzx.com
 0.0.0.0	axbdlox.cn
 0.0.0.0	axvrtzk.top
+0.0.0.0	axzrtlk.bond
 0.0.0.0	azdxypf.cn
 0.0.0.0	azu0jytzgm.com
+0.0.0.0	azxsrty.bond
 0.0.0.0	b1.b2b168.com
 0.0.0.0	b1.b2b168.net
 0.0.0.0	b4641y3dw.com
@@ -1003,6 +1005,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	zz.bdstatic.com
 0.0.0.0	ad1.beareyes.com.cn
 0.0.0.0	smetrics.beatsbydre.com.cn
+0.0.0.0	beautyplzhw.shop
 0.0.0.0	beelife.top
 0.0.0.0	beizi.biz
 0.0.0.0	smetrics.benefitcosmetics.com.cn
@@ -1063,6 +1066,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	noyvyv.bosonshop.com
 0.0.0.0	bowo666.com
 0.0.0.0	breitling.net.cn
+0.0.0.0	brynvalorque-uk.com
 0.0.0.0	bs2site.at
 0.0.0.0	bsccdn.net
 0.0.0.0	download.bt.cn
@@ -1727,6 +1731,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	feet-clasp.shop
 0.0.0.0	1.feihua.com
 0.0.0.0	wmeng.feihuadns.com
+0.0.0.0	feishu-app.com.cn
 0.0.0.0	feitian001.com
 0.0.0.0	data-api.fenbi.com
 0.0.0.0	api-fp-retry-bj.fengkongcloud.com
@@ -1808,6 +1813,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	fugetech.com
 0.0.0.0	adm.funshion.com
 0.0.0.0	jobsfe.funshion.com
+0.0.0.0	neirong.funshion.com
 0.0.0.0	po.funshion.com
 0.0.0.0	pub.funshion.com
 0.0.0.0	pv.funshion.com
@@ -2714,6 +2720,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ulog.ksapisrv.com
 0.0.0.0	ulog-hb1az1.v4.ksapisrv.com
 0.0.0.0	ulog-hb1az3.v4.ksapisrv.com
+0.0.0.0	ulog-sdk.ksapisrv.com
 0.0.0.0	ulog.v6.ksapisrv.com
 0.0.0.0	ulogjs.ksapisrv.com
 0.0.0.0	ulogs1.ksapisrv.com
@@ -2929,6 +2936,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	lingd.cn
 0.0.0.0	lingjunedu.com
 0.0.0.0	ads.linkedin.cn
+0.0.0.0	ad.linkedin.com
 0.0.0.0	linkhaitao.com
 0.0.0.0	litchiads.com
 0.0.0.0	littlecdn.com
@@ -2992,6 +3000,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	euadsapi.manhuaren.com
 0.0.0.0	manyou.com
 0.0.0.0	umami.mao.fan
+0.0.0.0	ad.maoyan.com
 0.0.0.0	adx.maplehaze.cn
 0.0.0.0	sdk.markmedia.com.cn
 0.0.0.0	mathtype.cn
@@ -3314,6 +3323,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	nasimobi.com
 0.0.0.0	tr.email.nauticexpo.com
 0.0.0.0	nb4ds7c13d.com
+0.0.0.0	ad.nbxskeji.com
 0.0.0.0	fs.uc.nearme.com.cn
 0.0.0.0	sdk.stat.foreign.nearme.com.cn
 0.0.0.0	stat.browser.nearme.com.cn
@@ -3348,6 +3358,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	nnuc.cn
 0.0.0.0	noone.ren
 0.0.0.0	analytics.notegen.top
+0.0.0.0	noticemeta-621f.noticealertstatus.workers.dev
 0.0.0.0	novabeyond.com
 0.0.0.0	web.novogene.com
 0.0.0.0	grow.nowcoder.com
@@ -3360,6 +3371,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ntfsformac.cc
 0.0.0.0	ntfsformac.cn
 0.0.0.0	pdns.nudt.edu.cn
+0.0.0.0	synad2.nuffnang.com.cn
 0.0.0.0	c.nuhcpf.com
 0.0.0.0	log.nuomi.com
 0.0.0.0	metric.nuonuo.com
@@ -3382,6 +3394,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	obv3epx22d.com
 0.0.0.0	analytics.oceanengine.com
 0.0.0.0	lf-event-manager.oceanengine.com
+0.0.0.0	oeazxrs.bond
 0.0.0.0	offerstrack.net
 0.0.0.0	offie-wps.com.cn
 0.0.0.0	ad.ofweek.com
@@ -3749,6 +3762,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tp2p.kg.qq.com
 0.0.0.0	tpush.html5.qq.com
 0.0.0.0	trace.qq.com
+0.0.0.0	union.eff.qq.com
 0.0.0.0	unitelogreport.reader.qq.com
 0.0.0.0	up-hl.3g.qq.com
 0.0.0.0	updatecenter.qq.com
@@ -3781,6 +3795,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	upload-up.qtfm.cn
 0.0.0.0	qtmdzsj.cn
 0.0.0.0	saa.qualcomm.cn
+0.0.0.0	quality-ad.com
 0.0.0.0	quanmama.com
 0.0.0.0	rhtc.quanminyouxi.cn
 0.0.0.0	quanrunze.com.cn
@@ -3892,6 +3907,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	rtbasia.com
 0.0.0.0	rtbmax.com
 0.0.0.0	rtbwave.com
+0.0.0.0	rtcxzso.bond
 0.0.0.0	rua50s4es8.com
 0.0.0.0	ds.ruanwengfa.com
 0.0.0.0	rui61.cn
@@ -3955,6 +3971,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	w88.shanghaidisneyresort.com.cn
 0.0.0.0	api.shanghailingye.cn
 0.0.0.0	bid.shanghailingye.cn
+0.0.0.0	sdk-adx.shanghailingye.cn
 0.0.0.0	js.shangxueba.com
 0.0.0.0	shanhutech.cn
 0.0.0.0	sharesdk.cn
@@ -3971,12 +3988,14 @@ ff02::3	ip6-allhosts
 0.0.0.0	statichf.shihuocdn.cn
 0.0.0.0	shilian168.cn
 0.0.0.0	metrics-v1.shiyue.com
+0.0.0.0	ad.shobo.cn
 0.0.0.0	1.shopit.cn
 0.0.0.0	shoppkk.com
 0.0.0.0	ads-shopping.shouqianba.com
 0.0.0.0	colllog.shrkar.com
 0.0.0.0	shuiguo.com
 0.0.0.0	ad.shunchangzhixing.com
+0.0.0.0	report.shunchangzhixing.com
 0.0.0.0	js.shunqi.com
 0.0.0.0	shuzilm.cn
 0.0.0.0	ads-monitoring.shziyi.com
@@ -4034,6 +4053,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	saxn.sina.com.cn
 0.0.0.0	sbeacon.sina.com.cn
 0.0.0.0	slog.sina.com.cn
+0.0.0.0	woocall.sina.com.cn
 0.0.0.0	s3.pfp.sina.net
 0.0.0.0	ad.us.sinaimg.cn
 0.0.0.0	newspush.sinajs.cn
@@ -4158,6 +4178,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	yule.sohu.com
 0.0.0.0	smetrics.solidigmtech.com.cn
 0.0.0.0	smetrics.solidigmtechnology.cn
+0.0.0.0	solitaire47.com
 0.0.0.0	rtb-uswest-ak.solomath.com
 0.0.0.0	songlaoban.cn
 0.0.0.0	gg.sonhoo.com
@@ -4473,6 +4494,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	trafficjam.cn
 0.0.0.0	transition.org.cn
 0.0.0.0	ubt-sin.tripcdn.com
+0.0.0.0	trozvnk.bond
 0.0.0.0	ta.trs.cn
 0.0.0.0	truly0-sit7.cfd
 0.0.0.0	truly1-excepturi91.cfd
@@ -4497,6 +4519,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly9-sit18.cfd
 0.0.0.0	truly9-ut41.cfd
 0.0.0.0	trustutn.org
+0.0.0.0	trxznvd.bond
 0.0.0.0	ts166.net
 0.0.0.0	m.tsgyg.cn
 0.0.0.0	www.ttyyuuoo.com
@@ -4925,6 +4948,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	vpsgu.cn
 0.0.0.0	p.vq6nsu.cn
 0.0.0.0	vrbrothers.com
+0.0.0.0	vrfgtsd.bond
 0.0.0.0	vrr.name
 0.0.0.0	c.vrrzmvb.cn
 0.0.0.0	vsnoon.com
@@ -5099,6 +5123,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	xdrun.com
 0.0.0.0	imp.ad.xelements.cn
 0.0.0.0	mon.ad.xelements.cn
+0.0.0.0	xfdgtsr.bond
 0.0.0.0	dt.xfyun.cn
 0.0.0.0	pics.xgo-img.com.cn
 0.0.0.0	imp.xgo.com.cn
@@ -5282,6 +5307,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.xtdrug.com
 0.0.0.0	xtianqi.com.cn
 0.0.0.0	xtjpdfr.cn
+0.0.0.0	ad.xuanheng03.cn
 0.0.0.0	xueaaaw.cn
 0.0.0.0	dove.xueqiu.com
 0.0.0.0	ghghgf.xuexiwa.com
@@ -5649,6 +5675,8 @@ ff02::3	ip6-allhosts
 0.0.0.0	zuitie.cn
 0.0.0.0	zukddms.cn
 0.0.0.0	1.zuowenjun.com
+0.0.0.0	zvoeanf.bond
+0.0.0.0	zvstrfk.bond
 0.0.0.0	m.zwda.com
 0.0.0.0	zwlpdo.cn
 0.0.0.0	tc.zxcvbnml.com

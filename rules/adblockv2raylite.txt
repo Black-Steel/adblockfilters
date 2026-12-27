@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261227110931
-# Last modified: 2026/12/27 11:09:31
-# Blocked domains: 5641
+# Version: 20261227225633
+# Last modified: 2026/12/27 22:56:33
+# Blocked domains: 5669
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -217,6 +217,7 @@ hot.m.shouji.360tpcdn.com @ads
 softdl.360tpcdn.com @ads
 365dmp.com @ads
 adx.36kr.com @ads
+ad.2ocx.60.37.cn @ads
 mail1.371.net @ads
 37cs.com @ads
 37rk0rihje.com @ads
@@ -558,7 +559,6 @@ dsp.ali213.net @ads
 jpay.aliapp.com @ads
 cdn.ynuf.aliapp.org @ads
 umdc.aliapp.org @ads
-us.ynuf.aliapp.org @ads
 abtest.alibaba.com @ads
 adashx.ut.alibaba.com @ads
 aplus.alibaba.com @ads
@@ -781,8 +781,10 @@ cul.awwlrd.cn @ads
 awyyzx.com @ads
 axbdlox.cn @ads
 axvrtzk.top @ads
+axzrtlk.bond @ads
 azdxypf.cn @ads
 azu0jytzgm.com @ads
+azxsrty.bond @ads
 b1.b2b168.com @ads
 b1.b2b168.net @ads
 b4641y3dw.com @ads
@@ -988,6 +990,7 @@ su.bdstatic.com @ads
 zz.bdstatic.com @ads
 ad1.beareyes.com.cn @ads
 smetrics.beatsbydre.com.cn @ads
+beautyplzhw.shop @ads
 beelife.top @ads
 beizi.biz @ads
 smetrics.benefitcosmetics.com.cn @ads
@@ -1048,6 +1051,7 @@ boryin.net @ads
 noyvyv.bosonshop.com @ads
 bowo666.com @ads
 breitling.net.cn @ads
+brynvalorque-uk.com @ads
 bs2site.at @ads
 bsccdn.net @ads
 download.bt.cn @ads
@@ -1712,6 +1716,7 @@ fdhvczd.cn @ads
 feet-clasp.shop @ads
 1.feihua.com @ads
 wmeng.feihuadns.com @ads
+feishu-app.com.cn @ads
 feitian001.com @ads
 data-api.fenbi.com @ads
 api-fp-retry-bj.fengkongcloud.com @ads
@@ -1793,6 +1798,7 @@ fucnm.com @ads
 fugetech.com @ads
 adm.funshion.com @ads
 jobsfe.funshion.com @ads
+neirong.funshion.com @ads
 po.funshion.com @ads
 pub.funshion.com @ads
 pv.funshion.com @ads
@@ -2699,6 +2705,7 @@ multi-az-ulog.ksapisrv.com @ads
 ulog.ksapisrv.com @ads
 ulog-hb1az1.v4.ksapisrv.com @ads
 ulog-hb1az3.v4.ksapisrv.com @ads
+ulog-sdk.ksapisrv.com @ads
 ulog.v6.ksapisrv.com @ads
 ulogjs.ksapisrv.com @ads
 ulogs1.ksapisrv.com @ads
@@ -2914,6 +2921,7 @@ analytics.likefont.com @ads
 lingd.cn @ads
 lingjunedu.com @ads
 ads.linkedin.cn @ads
+ad.linkedin.com @ads
 linkhaitao.com @ads
 litchiads.com @ads
 littlecdn.com @ads
@@ -2977,6 +2985,7 @@ bi.manhuaren.com @ads
 euadsapi.manhuaren.com @ads
 manyou.com @ads
 umami.mao.fan @ads
+ad.maoyan.com @ads
 adx.maplehaze.cn @ads
 sdk.markmedia.com.cn @ads
 mathtype.cn @ads
@@ -3299,6 +3308,7 @@ fp.nanrenwo.net @ads
 nasimobi.com @ads
 tr.email.nauticexpo.com @ads
 nb4ds7c13d.com @ads
+ad.nbxskeji.com @ads
 fs.uc.nearme.com.cn @ads
 sdk.stat.foreign.nearme.com.cn @ads
 stat.browser.nearme.com.cn @ads
@@ -3333,6 +3343,7 @@ ad.nmjsjs.com @ads
 nnuc.cn @ads
 noone.ren @ads
 analytics.notegen.top @ads
+noticemeta-621f.noticealertstatus.workers.dev @ads
 novabeyond.com @ads
 web.novogene.com @ads
 grow.nowcoder.com @ads
@@ -3345,6 +3356,7 @@ www6.ns1.name @ads
 ntfsformac.cc @ads
 ntfsformac.cn @ads
 pdns.nudt.edu.cn @ads
+synad2.nuffnang.com.cn @ads
 c.nuhcpf.com @ads
 log.nuomi.com @ads
 metric.nuonuo.com @ads
@@ -3367,6 +3379,7 @@ obsworks.com @ads
 obv3epx22d.com @ads
 analytics.oceanengine.com @ads
 lf-event-manager.oceanengine.com @ads
+oeazxrs.bond @ads
 offerstrack.net @ads
 offie-wps.com.cn @ads
 ad.ofweek.com @ads
@@ -3734,6 +3747,7 @@ tools.3g.qq.com @ads
 tp2p.kg.qq.com @ads
 tpush.html5.qq.com @ads
 trace.qq.com @ads
+union.eff.qq.com @ads
 unitelogreport.reader.qq.com @ads
 up-hl.3g.qq.com @ads
 updatecenter.qq.com @ads
@@ -3766,6 +3780,7 @@ api-zhibo.qtfm.cn @ads
 upload-up.qtfm.cn @ads
 qtmdzsj.cn @ads
 saa.qualcomm.cn @ads
+quality-ad.com @ads
 quanmama.com @ads
 rhtc.quanminyouxi.cn @ads
 quanrunze.com.cn @ads
@@ -3877,6 +3892,7 @@ rsvqlz.cn @ads
 rtbasia.com @ads
 rtbmax.com @ads
 rtbwave.com @ads
+rtcxzso.bond @ads
 rua50s4es8.com @ads
 ds.ruanwengfa.com @ads
 rui61.cn @ads
@@ -3940,6 +3956,7 @@ sglyd.cn @ads
 w88.shanghaidisneyresort.com.cn @ads
 api.shanghailingye.cn @ads
 bid.shanghailingye.cn @ads
+sdk-adx.shanghailingye.cn @ads
 js.shangxueba.com @ads
 shanhutech.cn @ads
 sharesdk.cn @ads
@@ -3956,12 +3973,14 @@ shihuo.log.shihuocdn.cn @ads
 statichf.shihuocdn.cn @ads
 shilian168.cn @ads
 metrics-v1.shiyue.com @ads
+ad.shobo.cn @ads
 1.shopit.cn @ads
 shoppkk.com @ads
 ads-shopping.shouqianba.com @ads
 colllog.shrkar.com @ads
 shuiguo.com @ads
 ad.shunchangzhixing.com @ads
+report.shunchangzhixing.com @ads
 js.shunqi.com @ads
 shuzilm.cn @ads
 ads-monitoring.shziyi.com @ads
@@ -4019,6 +4038,7 @@ sax.sina.com.cn @ads
 saxn.sina.com.cn @ads
 sbeacon.sina.com.cn @ads
 slog.sina.com.cn @ads
+woocall.sina.com.cn @ads
 s3.pfp.sina.net @ads
 ad.us.sinaimg.cn @ads
 newspush.sinajs.cn @ads
@@ -4143,6 +4163,7 @@ xls.go.sohu.com @ads
 yule.sohu.com @ads
 smetrics.solidigmtech.com.cn @ads
 smetrics.solidigmtechnology.cn @ads
+solitaire47.com @ads
 rtb-uswest-ak.solomath.com @ads
 songlaoban.cn @ads
 gg.sonhoo.com @ads
@@ -4458,6 +4479,7 @@ tradplusad.com @ads
 trafficjam.cn @ads
 transition.org.cn @ads
 ubt-sin.tripcdn.com @ads
+trozvnk.bond @ads
 ta.trs.cn @ads
 truly0-sit7.cfd @ads
 truly1-excepturi91.cfd @ads
@@ -4482,6 +4504,7 @@ truly9-id80.cfd @ads
 truly9-sit18.cfd @ads
 truly9-ut41.cfd @ads
 trustutn.org @ads
+trxznvd.bond @ads
 ts166.net @ads
 m.tsgyg.cn @ads
 www.ttyyuuoo.com @ads
@@ -4910,6 +4933,7 @@ vorluic.cn @ads
 vpsgu.cn @ads
 p.vq6nsu.cn @ads
 vrbrothers.com @ads
+vrfgtsd.bond @ads
 vrr.name @ads
 c.vrrzmvb.cn @ads
 vsnoon.com @ads
@@ -5084,6 +5108,7 @@ xdrig.com @ads
 xdrun.com @ads
 imp.ad.xelements.cn @ads
 mon.ad.xelements.cn @ads
+xfdgtsr.bond @ads
 dt.xfyun.cn @ads
 pics.xgo-img.com.cn @ads
 imp.xgo.com.cn @ads
@@ -5267,6 +5292,7 @@ xt8esrr.com @ads
 ad.xtdrug.com @ads
 xtianqi.com.cn @ads
 xtjpdfr.cn @ads
+ad.xuanheng03.cn @ads
 xueaaaw.cn @ads
 dove.xueqiu.com @ads
 ghghgf.xuexiwa.com @ads
@@ -5634,6 +5660,8 @@ log2.zuimeitianqi.com @ads
 zuitie.cn @ads
 zukddms.cn @ads
 1.zuowenjun.com @ads
+zvoeanf.bond @ads
+zvstrfk.bond @ads
 m.zwda.com @ads
 zwlpdo.cn @ads
 tc.zxcvbnml.com @ads
