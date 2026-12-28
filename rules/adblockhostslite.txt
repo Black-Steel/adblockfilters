@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261228114212
-# Last modified: 2026/12/28 11:42:12
-# Blocked domains: 5669
+# Version: 20261229021649
+# Last modified: 2026/12/29 02:16:49
+# Blocked domains: 5670
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -92,6 +92,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	clientlog3.music.163.com
 0.0.0.0	clientlogdep.music.163.com
 0.0.0.0	clientlogsf.music.163.com
+0.0.0.0	clientlogusf.music.163.com
 0.0.0.0	count.mail.163.com
 0.0.0.0	countly.mail.163.com
 0.0.0.0	crash.163.com
@@ -135,7 +136,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	1l1.cc
 0.0.0.0	1mpi.com
 0.0.0.0	1nevsf92q.com
-0.0.0.0	ssp.1nmob.com
 0.0.0.0	1o057bolbb.com
 0.0.0.0	d1.1ppt.com
 0.0.0.0	1rtb.com
@@ -210,6 +210,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	stat.sd.360.cn
 0.0.0.0	tf.360.cn
 0.0.0.0	tr.p.360.cn
+0.0.0.0	u.360.cn
 0.0.0.0	wan.360.cn
 0.0.0.0	360ads.com
 0.0.0.0	cps.360buy.com
@@ -264,8 +265,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	a.4aqq.com
 0.0.0.0	4d0m.cn
 0.0.0.0	4nfesm3itf.com
-0.0.0.0	ad-api.4pyun.com
-0.0.0.0	ad-files.4pyun.com
 0.0.0.0	4uitrrt700.com
 0.0.0.0	4xr7sy3gu.com
 0.0.0.0	1.5000yan.com
@@ -574,6 +573,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	jpay.aliapp.com
 0.0.0.0	cdn.ynuf.aliapp.org
 0.0.0.0	umdc.aliapp.org
+0.0.0.0	us.ynuf.aliapp.org
 0.0.0.0	abtest.alibaba.com
 0.0.0.0	adashx.ut.alibaba.com
 0.0.0.0	aplus.alibaba.com
@@ -616,11 +616,16 @@ ff02::3	ip6-allhosts
 0.0.0.0	alipansou.com
 0.0.0.0	openmonitor.alipay-eco.com
 0.0.0.0	amdc.alipay.com
+0.0.0.0	amdc-thirdparty.alipay.com
 0.0.0.0	collect.alipay.com
+0.0.0.0	imdap-sea.alipay.com
 0.0.0.0	loggw.alipay.com
 0.0.0.0	loggw-ex.alipay.com
 0.0.0.0	loggw-exsdk.alipay.com
 0.0.0.0	openmonitor.alipay.com
+0.0.0.0	amdc.alipay.com.cn
+0.0.0.0	amdc-sibling.alipay.com.cn
+0.0.0.0	amdc-tb.alipay.com.cn
 0.0.0.0	loggw.alipay.com.cn
 0.0.0.0	loggw.alipaydns.com
 0.0.0.0	alipaylog.com
@@ -655,6 +660,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	log-cfg.oss-accelerate.aliyuncs.com
 0.0.0.0	logl.oss-us-east-1.aliyuncs.com
 0.0.0.0	logserversavedata-de.oss-eu-central-1.aliyuncs.com
+0.0.0.0	mdap.mpaas.cn-hangzhou.aliyuncs.com
 0.0.0.0	mm2027.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0	mmns.oss-me-east-1.aliyuncs.com
 0.0.0.0	mobantong.oss-cn-hangzhou.aliyuncs.com
@@ -668,7 +674,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	swwwxww.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0	tci.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0	tmea116.oss-cn-beijing.aliyuncs.com
-0.0.0.0	union-record.oss-cn-zhangjiakou.aliyuncs.com
 0.0.0.0	video231.oss-cn-beijing.aliyuncs.com
 0.0.0.0	weco2.oss-me-east-1.aliyuncs.com
 0.0.0.0	windo.oss-cn-hongkong.aliyuncs.com
@@ -710,7 +715,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	metrics.americanairlines.cn
 0.0.0.0	user-event-log.aminer.cn
 0.0.0.0	amino-cn.com
-0.0.0.0	3p.ampproject.net
 0.0.0.0	aa.analog.com
 0.0.0.0	abtest.analog.com
 0.0.0.0	images.h.analog.com
@@ -1010,7 +1014,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	beizi.biz
 0.0.0.0	smetrics.benefitcosmetics.com.cn
 0.0.0.0	benyuanbaina.com
-0.0.0.0	ads.bestads.com
 0.0.0.0	bestnameshop.cn
 0.0.0.0	bridge.beteen.tech
 0.0.0.0	betylife.com
@@ -1037,8 +1040,11 @@ ff02::3	ip6-allhosts
 0.0.0.0	interface.bilibili.com
 0.0.0.0	miniapp.bilibili.com
 0.0.0.0	tracker.chat.bilibili.com
+0.0.0.0	game-attribute.biligame.com
+0.0.0.0	impression.biligame.com
 0.0.0.0	line1-log.biligame.net
 0.0.0.0	line3-adscore-api.biligame.net
+0.0.0.0	data.biliintl.com
 0.0.0.0	httpdns.bilivideo.com
 0.0.0.0	mcdn.bilivideo.com
 0.0.0.0	ai.bioon.com
@@ -1134,7 +1140,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	sgtm.dhgate.com.cdngtm.com
 0.0.0.0	httpdns.c.cdnhwc2.com
 0.0.0.0	httpdns1.cc.cdnhwc5.com
-0.0.0.0	adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 0.0.0.0	ad.cdnjm.cn
 0.0.0.0	syh-imp.cdnjtzy.com
 0.0.0.0	cdnmaster.cn
@@ -1250,6 +1255,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	clickcount.cnool.net
 0.0.0.0	ad.cnr.cn
 0.0.0.0	phpstat.cntcm.com.cn
+0.0.0.0	cnxad.com
 0.0.0.0	cnzz.cn
 0.0.0.0	cnzz.com
 0.0.0.0	codenow.cn
@@ -1540,8 +1546,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	doumob.com
 0.0.0.0	wan.douyu.com
 0.0.0.0	bjfesdk.douyucdn.cn
-0.0.0.0	dotcounter.douyucdn.cn
-0.0.0.0	dotserver.douyucdn.cn
 0.0.0.0	dyp2p-ali.douyucdn.cn
 0.0.0.0	dyp2p-hw.douyucdn.cn
 0.0.0.0	p2pchunk-hw.douyucdn.cn
@@ -1551,7 +1555,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	p2plive-ali.douyucdn.cn
 0.0.0.0	p2plive-ws.douyucdn.cn
 0.0.0.0	p2plog.douyucdn.cn
-0.0.0.0	rtbapi.douyucdn.cn
 0.0.0.0	stun.douyucdn.cn
 0.0.0.0	stun1.douyucdn.cn
 0.0.0.0	dotcounter.douyutv.com
@@ -1568,7 +1571,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	duapps.com
 0.0.0.0	duba.com
 0.0.0.0	img.dubyc.com
-0.0.0.0	ad.duoduo.link
 0.0.0.0	picture.duokan.com
 0.0.0.0	fm.duokanbox.com
 0.0.0.0	stat.duokanbox.com
@@ -1630,10 +1632,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	edgeone.app
 0.0.0.0	balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
 0.0.0.0	flyaairlogis-dp1f8pq5osbp.edgeone.dev
+0.0.0.0	index-lic-dp0yrbvzncv7.edgeone.dev
 0.0.0.0	interiaplzerostore.edgeone.dev
 0.0.0.0	jge342-dp9vrjz24m7e.edgeone.dev
 0.0.0.0	omo231-dpec6u22tol4.edgeone.dev
 0.0.0.0	profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
+0.0.0.0	pureloginconfirmtiomtomovemessage-dpbwnbwn0obd.edgeone.dev
 0.0.0.0	suldan-dpgdx8ln8j5x.edgeone.dev
 0.0.0.0	sympathetic-harlequin-vakttgsh.edgeone.dev
 0.0.0.0	tisworldglobal-mercyglobals.edgeone.dev
@@ -2162,14 +2166,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	events-dra.op.hicloud.com
 0.0.0.0	events-dre.op.hicloud.com
 0.0.0.0	events-drru.op.hicloud.com
-0.0.0.0	events.op.hicloud.com
 0.0.0.0	grs.hicloud.com
 0.0.0.0	logbak.hicloud.com
 0.0.0.0	logservice.hicloud.com
 0.0.0.0	logservice-dra.platform.hicloud.com
 0.0.0.0	logservice-dre.platform.hicloud.com
 0.0.0.0	logservice1.hicloud.com
-0.0.0.0	sdkserver-dra.op.hicloud.com
 0.0.0.0	apm-ap.yun.hihonor.com
 0.0.0.0	apm-eu.yun.hihonor.com
 0.0.0.0	apm-ru.yun.hihonor.com
@@ -2531,6 +2533,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	search3-search.ixigua.com
 0.0.0.0	search5-search.ixigua.com
 0.0.0.0	search5-search-hl.ixigua.com
+0.0.0.0	ssp.iytcdn.com
 0.0.0.0	dev.iyuba.cn
 0.0.0.0	wan.ngx.bdy.gray.jcss.iyunxiao.com
 0.0.0.0	adapi.izuiyou.com
@@ -2733,6 +2736,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	pgapi.ksmobile.com
 0.0.0.0	ups.ksmobile.net
 0.0.0.0	ws.ksmobile.net
+0.0.0.0	ap-dw-collect.ksord.com
 0.0.0.0	us-dw-collect.ksord.com
 0.0.0.0	ic.ksosoft.com
 0.0.0.0	api.kingdata.ksyun.com
@@ -2810,7 +2814,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	deliver.kuwo.cn
 0.0.0.0	g.kuwo.cn
 0.0.0.0	kwmsg.kuwo.cn
-0.0.0.0	kwpush.kuwo.cn
 0.0.0.0	log.kuwo.cn
 0.0.0.0	mobilead.kuwo.cn
 0.0.0.0	updatepage.kuwo.cn
@@ -3024,6 +3027,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	meihu56.cn
 0.0.0.0	meinuovip.com
 0.0.0.0	eco-api.meiqia.com
+0.0.0.0	api-1.data.meitu.com
 0.0.0.0	corp.meitu.com
 0.0.0.0	gg.meitu.com
 0.0.0.0	message.meitu.com
@@ -3274,6 +3278,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	adcs-ue.myappsget.com
 0.0.0.0	umami.mybizbuddy.cn
 0.0.0.0	mycleanmymac.com
+0.0.0.0	trace.mydramawave.com
 0.0.0.0	ceshi127722.obs.cn-north-4.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
 0.0.0.0	nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
@@ -3330,7 +3335,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	storedl4f.nearme.com.cn
 0.0.0.0	tracking.nesox.com
 0.0.0.0	sea.net.edu.cn
-0.0.0.0	ad.bn.netease.com
 0.0.0.0	analytics.mpay.netease.com
 0.0.0.0	da.netease.com
 0.0.0.0	httpdns-sdk.n.netease.com
@@ -3358,7 +3362,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	nnuc.cn
 0.0.0.0	noone.ren
 0.0.0.0	analytics.notegen.top
-0.0.0.0	noticemeta-621f.noticealertstatus.workers.dev
 0.0.0.0	novabeyond.com
 0.0.0.0	web.novogene.com
 0.0.0.0	grow.nowcoder.com
@@ -3467,7 +3470,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	a8.jp.peacebird.com
 0.0.0.0	eloqua.pearsonvue.com.cn
 0.0.0.0	ad.data.peasun.net
-0.0.0.0	penaikaucmu.net
 0.0.0.0	pengauto.cn
 0.0.0.0	adver.pengyou.com
 0.0.0.0	penxiangge.com
@@ -3638,7 +3640,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	analy.qq.com
 0.0.0.0	analytics.map.qq.com
 0.0.0.0	api.youtu.qq.com
-0.0.0.0	apikey.map.qq.com
 0.0.0.0	appcfg.v.qq.com
 0.0.0.0	applog.reader.qq.com
 0.0.0.0	appsupport.qq.com
@@ -3795,7 +3796,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	upload-up.qtfm.cn
 0.0.0.0	qtmdzsj.cn
 0.0.0.0	saa.qualcomm.cn
-0.0.0.0	quality-ad.com
 0.0.0.0	quanmama.com
 0.0.0.0	rhtc.quanminyouxi.cn
 0.0.0.0	quanrunze.com.cn
@@ -3890,6 +3890,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.richmob.cn
 0.0.0.0	bi-tracker-global.rivergame.net
 0.0.0.0	rkcfmfm97.com
+0.0.0.0	rljjt.cn
 0.0.0.0	apm-fe.rnote.com
 0.0.0.0	tags.roberthalf.cn
 0.0.0.0	a.rohde-schwarz.com.cn
@@ -4056,6 +4057,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	woocall.sina.com.cn
 0.0.0.0	s3.pfp.sina.net
 0.0.0.0	ad.us.sinaimg.cn
+0.0.0.0	ads.sinaimg.cn
 0.0.0.0	newspush.sinajs.cn
 0.0.0.0	rs.sinajs.cn
 0.0.0.0	tjs.sjs.sinajs.cn
@@ -4201,6 +4203,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	spst2.com
 0.0.0.0	srbzw.cn
 0.0.0.0	srqxnvjdd.com
+0.0.0.0	tracking.ssab.cn
 0.0.0.0	data.ssports.com
 0.0.0.0	show.ssports.com
 0.0.0.0	3.ssqzj.com
@@ -4509,6 +4512,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly5-praesentium82.cfd
 0.0.0.0	truly5-voluptates46.cfd
 0.0.0.0	truly6-sequi12.cfd
+0.0.0.0	truly7-aliquam59.cfd
 0.0.0.0	truly7-perferendis75.cfd
 0.0.0.0	truly8-ad24.cfd
 0.0.0.0	truly8-aut75.cfd
@@ -4518,6 +4522,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly9-id80.cfd
 0.0.0.0	truly9-sit18.cfd
 0.0.0.0	truly9-ut41.cfd
+0.0.0.0	truly9-veritatis44.cfd
 0.0.0.0	trustutn.org
 0.0.0.0	trxznvd.bond
 0.0.0.0	ts166.net
@@ -4950,7 +4955,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	vrbrothers.com
 0.0.0.0	vrfgtsd.bond
 0.0.0.0	vrr.name
-0.0.0.0	c.vrrzmvb.cn
 0.0.0.0	vsnoon.com
 0.0.0.0	vujzkkz.cn
 0.0.0.0	vungle.cn
@@ -5370,7 +5374,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	yhcu.cn
 0.0.0.0	yhdm.hl.cn
 0.0.0.0	yhz18.com
-0.0.0.0	ad.yicai.com
 0.0.0.0	analytics.yicai.com
 0.0.0.0	yicha.cn
 0.0.0.0	applog.yiche.com
@@ -5394,7 +5397,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	yiwk.com
 0.0.0.0	wr.yiyouliao.com
 0.0.0.0	js.yjbys.com
-0.0.0.0	qpb1.sohu.com.cname209.yjs-cdn.com
 0.0.0.0	l.ykimg.com
 0.0.0.0	yklfg.cn
 0.0.0.0	ykotyeo.cn
@@ -5591,7 +5593,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ads5-normal-jj.zijieapi.com
 0.0.0.0	ads5-normal-lf.zijieapi.com
 0.0.0.0	ads5-normal-lq.zijieapi.com
-0.0.0.0	ads5-normal-xh.zijieapi.com
 0.0.0.0	ads5-normal-zjg.zijieapi.com
 0.0.0.0	applog.zijieapi.com
 0.0.0.0	feedback-c.zijieapi.com
