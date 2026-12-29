@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261229021649
-# Last modified: 2026/12/29 02:16:49
-# Blocked domains: 5670
+# Version: 20261229130748
+# Last modified: 2026/12/29 13:07:48
+# Blocked domains: 5665
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -1459,7 +1459,6 @@ d1.dhgate.com @ads
 sgtm.dhgate.com @ads
 dhgdp.cn @ads
 dhilrstoaw.cc @ads
-dhl-pl.xyz @ads
 dhlecers.cc @ads
 dhlepicers.cc @ads
 dhlepscers.cc @ads
@@ -1618,13 +1617,10 @@ edgeone.app @ads
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev @ads
 flyaairlogis-dp1f8pq5osbp.edgeone.dev @ads
 index-lic-dp0yrbvzncv7.edgeone.dev @ads
-interiaplzerostore.edgeone.dev @ads
 jge342-dp9vrjz24m7e.edgeone.dev @ads
 omo231-dpec6u22tol4.edgeone.dev @ads
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev @ads
 pureloginconfirmtiomtomovemessage-dpbwnbwn0obd.edgeone.dev @ads
-suldan-dpgdx8ln8j5x.edgeone.dev @ads
-sympathetic-harlequin-vakttgsh.edgeone.dev @ads
 tisworldglobal-mercyglobals.edgeone.dev @ads
 ediuschina.com @ads
 ee99654712225.com @ads
@@ -3935,7 +3931,6 @@ dm.sanwen.net @ads
 saxysec.com @ads
 sbird.xyz @ads
 mobile.sccom.cn @ads
-smetrics.schindler.cn @ads
 scjpqut.cn @ads
 statscollector.sd-rtn.com @ads
 sd6hon.cn @ads
